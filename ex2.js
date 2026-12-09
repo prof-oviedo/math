@@ -1,4 +1,4 @@
-// Modelos de examen de 2.º año (formato explicado en notes.js; # pregunta + T 738:2,3,6|... = cuadro de divisibilidad)
+// Modelos de evaluación de 2.º año (formato explicado en notes.js; # pregunta + T 738:2,3,6|... = cuadro de divisibilidad)
 window.EX2=String.raw`
 % m1 | Modelo 1
 @ Números naturales

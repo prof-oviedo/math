@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matemática Prof. Oviedo</title>
-<meta name="claude:search" content="Sitio de una profesora de matemática con el material para preparar las mesas de examen de 1.º, 2.º, 4.º y 5.º año: programa, temas para aprender y practicar, modelos de examen con autocorrección y videos. Los temas se leen en la página, con temas desplegables, ejemplos resueltos paso a paso y ejercicios con soluciones para autocorregirse. Estilo de hoja de carpeta cuadriculada con tinta azul y margen rojo.">
+<meta name="claude:search" content="Sitio de una profesora de matemática con el material para prepararse y acreditar Matemática de 1.º, 2.º, 4.º y 5.º año: programa, temas para aprender y practicar, modelos de evaluación con autocorrección y videos. Los temas se leen en la página, con temas desplegables, ejemplos resueltos paso a paso y ejercicios con soluciones para autocorregirse. Estilo de hoja de carpeta cuadriculada con tinta azul y margen rojo.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <link rel="stylesheet" href="notes.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, cercano y claro para alumnos que preparan una mesa
+/* VOICE everyday, cercano y claro para alumnos que se preparan para acreditar
    IDEA una hoja de carpeta cuadriculada, con margen rojo, tinta azul y resaltador
    PICTURE una parábola graficada a mano sobre la cuadrícula, con raíces y vértice anotados
    COLOUR papel blanco cuadriculado, tinta azul #1d3fa6, margen rojo #d8342c, resaltador amarillo #ffe14d; de noche, pizarrón azul oscuro
    TYPE Archivo 800 para títulos + Archivo para texto, Caveat para las anotaciones a mano
-   LAYOUT título y próxima mesa sobre la hoja, gráfico ancho al lado; en el teléfono título, gráfico, selector de año */
+   LAYOUT título sobre la hoja, gráfico ancho al lado; en el teléfono título, gráfico, selector de año */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1529);--paper:light-dark(#ffffff,#111a33);--grid:light-dark(#d9e3f5,#1f2b4d);--ink:light-dark(#141a2e,#e9eefb);--soft:light-dark(#4a5470,#a9b4d0);--blue:light-dark(#1d3fa6,#8fb0ff);--red:light-dark(#d8342c,#ff7a70);--hl:light-dark(#ffe14d,#ffe14d);--card:light-dark(#f4f7fd,#16213f);--line:light-dark(#cfd8ea,#2a3760)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -136,8 +136,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <header class="band paper">
  <div class="wrap hero">
   <div>
-   <h1>Todo para preparar tu mesa de <mark>matemática</mark></h1>
-   <p class="lead">Acá vas a encontrar el material de mis cursos de 1.º, 2.º, 4.º y 5.º año: programa, temas explicados para aprender y practicar, modelos de examen para autocorregirte y videos. Lo voy subiendo de a poco. Marcá lo que ya repasaste y llegá tranquilo a la mesa.</p>
+   <h1>Todo para prepararte para <mark>matemática</mark></h1>
+   <p class="lead">Acá vas a encontrar el material de mis cursos de 1.º, 2.º, 4.º y 5.º año: programa, temas explicados para aprender y practicar, modelos de evaluación para autocorregirte y videos. Lo voy subiendo de a poco. Marcá lo que ya repasaste y llegá tranquilo el día que vayas a acreditar.</p>
    <div class="stats" id="stats"></div>
   </div>
   <div class="fig" aria-label="Gráfico de la parábola f(x) = x² − 4x + 3 con sus raíces en 1 y 3 y el vértice en (2, −1)" role="img"><svg id="plot"></svg></div>
@@ -160,8 +160,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <ol class="steps">
    <li><h3>Leé el programa</h3>Mirá las unidades de tu año y marcá las que te cuestan. Ahí empezás.</li>
    <li><h3>Aprendé cada tema</h3>En “Aprendé y practicá” leé la explicación y seguí los ejemplos paso a paso. Anotá las fórmulas en una hoja aparte.</li>
-   <li><h3>Practicá</h3>Resolvé los ejercicios de cada tema, de a uno por día, y controlá con las soluciones. Es la mejor práctica para la mesa.</li>
-   <li><h3>Simulá la mesa</h3>Resolvé un modelo de examen con reloj, sin mirar apuntes, y corregilo. Lo que falla, lo volvés a repasar.</li>
+   <li><h3>Practicá</h3>Resolvé los ejercicios de cada tema, de a uno por día, y controlá con las soluciones. Es la mejor forma de prepararte.</li>
+   <li><h3>Ponete a prueba</h3>Resolvé un modelo de evaluación con reloj, sin mirar apuntes, y corregilo. Lo que falla, lo volvés a repasar.</li>
   </ol>
  </div>
 </section>
@@ -169,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <section class="band paper" id="consultas">
  <div class="wrap two">
   <div class="box">
-   <h2>Qué llevar el día de la mesa</h2>
+   <h2>Qué llevar el día que vayas a acreditar Matemática</h2>
    <ul class="check">
     <li>DNI o documento que te identifique</li>
     <li>Lapicera azul o negra, lápiz y goma</li>
@@ -179,7 +179,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   </div>
   <div class="box">
    <h2>Consultas</h2>
-   <p>Si tenés dudas con algún tema antes de la mesa, consultame en clase o dejame tu consulta en preceptoría.</p>
+   <p>Si tenés dudas con algún tema antes de acreditar, consultame en clase o dejame tu consulta en preceptoría.</p>
    <p>Si un archivo no abre o falta material, avisame y lo subo.</p>
   </div>
  </div>
@@ -255,7 +255,7 @@ function render(){
  const ntp=y.tps.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
  const mods=y.modelos||[];const nmo=mods.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
  const nex=NT&&y.exams&&y.exams.length?y.exams.length:nmo;
- const T=[['programa','Programa',y.units.length?units.length:1],['apuntes','Aprendé y practicá',nap],['modelos','Modelos de examen',nex],['videos','Videos',nvid]];
+ const T=[['programa','Programa',y.units.length?units.length:1],['apuntes','Aprendé y practicá',nap],['modelos','Modelos de evaluación',nex],['videos','Videos',nvid]];
  
  const pct=y.units.length?Math.round(done.length/y.units.length*100):0;
  let body='';
@@ -265,13 +265,13 @@ function render(){
    <p style="margin:0 0 6px;color:var(--soft);font-size:15px">Repasaste ${done.length} de ${y.units.length} unidades</p>
    ${units.length?`<ul class="units">${units.map(o=>`<li class="${done.includes(o.i)?'done':''}"><input type="checkbox" id="u${cur}-${o.i}" data-i="${o.i}" ${done.includes(o.i)?'checked':''}><label for="u${cur}-${o.i}"><span class="u">Unidad ${o.i+(y.u0??1)}</span> ${esc(o.u[0])}<span class="t">${esc(o.u[1])}</span></label></li>`).join('')}</ul>`:`<p class="empty">Ninguna unidad coincide con “${esc(q.value)}”. Mirá las otras pestañas o borrá la búsqueda.</p>`}
   </div><div class="box"><h3>Mi curso de ${esc(y.name)}</h3><ul class="profs"><li><b>${esc(y.name.replace(' año',''))} ${esc(y.curso)}</b> · Prof. Cintia Oviedo</li></ul>
-   <h3 style="margin-top:22px">Para tu mesa</h3><p style="margin:0;color:var(--soft)">Repasá unidad por unidad y marcá las que ya estudiaste. Si algo no te sale, consultame en clase.</p></div></div>`
+   <h3 style="margin-top:22px">Para prepararte</h3><p style="margin:0;color:var(--soft)">Repasá unidad por unidad y marcá las que ya estudiaste. Si algo no te sale, consultame en clase.</p></div></div>`
   :!y.programa?`<div class="box"><h3>Programa de ${esc(y.name)}</h3><p class="empty">Muy pronto voy a subir acá el programa de ${esc(y.name)} (${esc(y.name.replace(' año',''))} ${esc(y.curso)}).</p></div>`
   :`<div class="grid"><div class="box"><h3>Programa de ${esc(y.name)}</h3><div class="files">${fileCard(['',y.programa[0],y.programa[1],y.programa[2]])}</div></div><div class="box"><h3>Profe</h3><ul class="profs">${y.profs.map(p=>`<li><b>${esc(y.sub)} ${esc(p[0])}</b> · Prof. ${esc(p[1])}</li>`).join('')}</ul></div></div>`;
  }
  if(tab==='apuntes')body=NT&&y.notes&&y.notes.length?NT.body(y):groups(y.apuntes,term,term?`Ningún apunte coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá los apuntes de este año.');
  if(tab==='tps')body=groups(y.tps,term,term?`Ningún trabajo coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá el trabajo de orientación de este año.');
- if(tab==='modelos')body=NT&&y.exams&&y.exams.length?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de examen para practicar. Resolvelos con reloj y sin apuntes, como en la mesa.');
+ if(tab==='modelos')body=NT&&y.exams&&y.exams.length?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de evaluación para practicar. Resolvelos con reloj y sin apuntes.');
  if(tab==='videos')body=vids.length?vids.map(g=>`<div class="vg"><h4>${esc(g[0])}</h4><ul class="vlist">${g[1].map(v=>`<li><a href="${ytUrl(v[1])}" target="_blank" rel="noopener"><i class="play" aria-hidden="true"></i><span>${esc(v[0])}</span></a></li>`).join('')}</ul></div>`).join(''):`<p class="empty">${term?'Ningún video coincide con “'+esc(q.value)+'”.':'Muy pronto voy a subir acá videos explicativos de cada tema.'}</p>`;
  const subj=false?`<div class="years" role="group" aria-label="Materia de 4.º año" style="margin:4px 0 0">${[['4','Matemática'],['fis','Introducción a la Física']].map(s=>`<button type="button" data-s="${s[0]}" aria-pressed="${String(cur)===s[0]}" style="min-height:44px;font-size:15px">${s[1]}</button>`).join('')}</div>`:'';
  panel.innerHTML=subj+`<div class="tabs" role="tablist">${T.map(t=>`<button type="button" role="tab" id="t-${t[0]}" data-t="${t[0]}" aria-selected="${t[0]===tab}">${t[1]}<b>${t[0]==='programa'?'':t[2]}</b></button>`).join('')}</div><div class="pane" role="tabpanel">${body}</div>`;
