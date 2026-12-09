@@ -81,13 +81,22 @@ R: 5 :: Para comprobar: la recta tiene que cortar al eje \(x\) justo en la raíz
 E: Graficar \(y = 2x + 1\)
 P: La ordenada al origen es \(b = 1\): marcamos el punto \((0;\ 1)\).
 P: La pendiente es \(m = 2 = \frac{2}{1}\): desde \((0;\ 1)\) avanzamos 1 hacia la derecha y subimos 2, y llegamos a \((1;\ 3)\).
-P: Trazamos la recta por \((0;\ 1)\) y \((1;\ 3)\). Comprobamos: la raíz es \(x = -\frac{1}{2}\) y la recta corta al eje \(x\) ahí. {poly:2;-0.5:1;y = 2x + 1}
+P: Trazamos la recta que pasa por \((0;\ 1)\) y \((1;\ 3)\). Comprobamos: la raíz es \(2x + 1 = 0 \Rightarrow x = -\frac{1}{2}\), y la recta corta al eje \(x\) justo ahí.
+G: x -3..3 y -2..5 | 1:pt 0,1 (0; 1) | 2:mv 0,1,1,2 | 2:pt 1,3 | 3:fn 2,1 | 3:pt -1/2,0 raíz
 A: Una recta que sube (pendiente positiva), corta al eje \(y\) en 1 y al eje \(x\) en \(-\frac{1}{2}\).
+E: Graficar \(y = -\frac{2}{3}x + 2\)
+P: La ordenada al origen es \(b = 2\): marcamos el punto \((0;\ 2)\).
+P: La pendiente es \(m = -\frac{2}{3}\): desde \((0;\ 2)\) **avanzamos 3** hacia la derecha y **bajamos 2** (porque es negativa), y llegamos a \((3;\ 0)\).
+P: Trazamos la recta por los dos puntos. Comprobamos la raíz: \(-\frac{2}{3}x + 2 = 0 \Rightarrow x = 3\) ✓
+G: x -2..5 y -2..4 | 1:pt 0,2 (0; 2) | 2:mv 0,2,3,-2 | 2:pt 3,0 | 3:fn -2/3,2 | 3:pt 3,0 raíz
+A: Una recta que baja (pendiente negativa), corta al eje \(y\) en 2 y al eje \(x\) en 3.
 X: Grafiquen estas rectas en sus carpetas y comprueben que cada una corte al eje \(x\) en su raíz.
-I: \(y = 3x + 7\) || Corta al eje \(y\) en \(7\) y al eje \(x\) en \(- \frac{7}{3}\). Es una recta que sube (pendiente positiva).
-I: \(y = 3x - 1\) || Corta al eje \(y\) en \(-1\) y al eje \(x\) en \(\frac{1}{3}\). Es una recta que sube (pendiente positiva).
-I: \(y = 4x - 5\) || Corta al eje \(y\) en \(-5\) y al eje \(x\) en \(\frac{5}{4}\). Es una recta que sube (pendiente positiva).
-I: \(y = - \frac{1}{2}x + 3\) || Corta al eje \(y\) en \(3\) y al eje \(x\) en \(6\). Es una recta que baja (pendiente negativa).
+I: \(y = 3x - 1\) || Marcamos \((0;\ -1)\); desde ahí avanzamos 1 y subimos 3. Corta al eje \(x\) en \(\frac{1}{3}\). {plot:x -2..3 y -3..4 | 0:pt 0,-1 (0; -1) | 0:mv 0,-1,1,3 | 0:pt 1,2 | 0:fn 3,-1 | 0:pt 1/3,0 raíz}
+I: \(y = -2x + 5\) || Marcamos \((0;\ 5)\); desde ahí avanzamos 1 y bajamos 2. Corta al eje \(x\) en \(\frac{5}{2}\). {plot:x -2..5 y -2..7 | 0:pt 0,5 (0; 5) | 0:mv 0,5,1,-2 | 0:pt 1,3 | 0:fn -2,5 | 0:pt 5/2,0 raíz}
+I: \(y = \frac{1}{2}x - 2\) || Marcamos \((0;\ -2)\); desde ahí avanzamos 2 y subimos 1. Corta al eje \(x\) en \(4\). {plot:x -2..6 y -4..2 | 0:pt 0,-2 (0; -2) | 0:mv 0,-2,2,1 | 0:pt 2,-1 | 0:fn 1/2,-2 | 0:pt 4,0 raíz}
+I: \(y = -x + 3\) || Marcamos \((0;\ 3)\); desde ahí avanzamos 1 y bajamos 1. Corta al eje \(x\) en \(3\). {plot:x -2..5 y -2..5 | 0:pt 0,3 (0; 3) | 0:mv 0,3,1,-1 | 0:pt 1,2 | 0:fn -1,3 | 0:pt 3,0 raíz}
+I: \(y = \frac{3}{4}x + 1\) || Marcamos \((0;\ 1)\); desde ahí avanzamos 4 y subimos 3. Corta al eje \(x\) en \(- \frac{4}{3}\). {plot:x -4..6 y -2..6 | 0:pt 0,1 (0; 1) | 0:mv 0,1,4,3 | 0:pt 4,4 | 0:fn 3/4,1 | 0:pt -4/3,0 raíz}
+I: \(y = - \frac{1}{3}x + 2\) || Marcamos \((0;\ 2)\); desde ahí avanzamos 3 y bajamos 1. Corta al eje \(x\) en \(6\). {plot:x -2..8 y -2..4 | 0:pt 0,2 (0; 2) | 0:mv 0,2,3,-1 | 0:pt 3,1 | 0:fn -1/3,2 | 0:pt 6,0 raíz}
 # sis | Unidad 1 | Sistemas de ecuaciones
 > Para repasar y practicar cómo resolver **sistemas de ecuaciones lineales** con dos incógnitas por los tres métodos (sustitución, igualación y suma y resta), cómo plantear problemas y cómo comprobar la solución con el gráfico. Cada tema tiene una explicación paso a paso, ejemplos resueltos y ejercicios con sus soluciones, para que puedas autocorregirte.
 ## Método de sustitución
@@ -158,9 +167,16 @@ R: 1 :: Despejar \(y\) en cada ecuación, para que queden de la forma \(y = mx +
 R: 2 :: Graficar las dos rectas en el mismo sistema de ejes (con la ordenada al origen y la pendiente, o con una tabla de 2 o 3 puntos).
 R: 3 :: Marcar el punto donde se cruzan: el **punto de intersección**.
 T: El punto de intersección tiene que coincidir **exactamente** con el par \((x;\ y)\) que obtuviste al resolver el sistema. Si no coincide, hay un error en el gráfico o en las cuentas: conviene revisar ambos.
+E: Graficar \(\begin{cases} x + y = 10 \\ x - y = 2 \end{cases}\) y comprobar la solución \((6;\ 4)\)
+P: Despejamos \(y\) en cada ecuación: \(y = -x + 10\) e \(y = x - 2\).
+P: Primera recta: marcamos \((0;\ 10)\) y, con la pendiente \(-1\), avanzamos 1 y bajamos 1. Trazamos la recta.
+P: Segunda recta: marcamos \((0;\ -2)\) y, con la pendiente \(1\), avanzamos 1 y subimos 1. Trazamos la recta.
+P: Las rectas se cruzan en \((6;\ 4)\): coincide con la solución analítica ✓
+G: x -2..11 y -4..11 | 2:pt 0,10 (0; 10) | 2:mv 0,10,1,-1 | 2:fn -1,10 | 3:pt 0,-2 (0; −2) | 3:mv 0,-2,1,1 | 3:fn 1,-2 #2e8b57 | 4:pt 6,4 (6; 4)
+A: El punto de intersección es \((6;\ 4)\).
 X: Grafiquen en sus carpetas y comprueben con la solución.
-I: \(\begin{cases} x + y = 10 \\ x - y = 2 \end{cases}\) || Despejando: \(y = -x + 10\) e \(y = x - 2\). Las rectas se cruzan en \((6;\ 4)\).
-I: \(\begin{cases} y = 4x - 5 \\ y = -2x + 13 \end{cases}\) || Las rectas se cruzan en \((3;\ 7)\).
+I: \(\begin{cases} x + y = 10 \\ x - y = 2 \end{cases}\) || Despejando: \(y = -x + 10\) e \(y = x - 2\). Las rectas se cruzan en \((6;\ 4)\). {plot:x -2..11 y -4..11 | 0:fn -1,10 | 0:fn 1,-2 #2e8b57 | 0:pt 6,4 (6; 4)}
+I: \(\begin{cases} y = 4x - 5 \\ y = -2x + 13 \end{cases}\) || Las rectas se cruzan en \((3;\ 7)\). {plot:x -2..8 y -6..14 | 0:fn 4,-5 | 0:fn -2,13 #2e8b57 | 0:pt 3,7 (3; 7)}
 # ec2 | Unidad 2 | Ecuaciones de segundo grado
 > Para repasar y practicar cómo resolver **ecuaciones de segundo grado**: las incompletas, las que tienen un cuadrado de un binomio y las completas con la fórmula resolvente, y cómo resolver problemas. Cada tema tiene una explicación paso a paso, ejemplos resueltos y ejercicios con sus soluciones, para que puedas autocorregirte.
 ## Ecuaciones incompletas
@@ -300,15 +316,48 @@ P: Vértice: \(x_v = -\frac{-4}{2\cdot 1} = 2\), \(y_v = f(2) = 4 - 8 - 5 = -9\)
 P: Dominio: \(\mathbb{R}\). Imagen: \([-9;\ +\infty)\) porque \(a = 1 > 0\). Eje de simetría: \(x = 2\). Ordenada al origen: \(-5\).
 P: Decrece en \((-\infty;\ 2)\) y crece en \((2;\ +\infty)\).
 P: \(C^+ = (-\infty;\ -1) \cup (5;\ +\infty)\) y \(C^- = (-1;\ 5)\).
-P: Forma canónica: \((x - 2)^2 - 9\). Forma factorizada: \((x + 1)(x - 5)\). {poly:1;-1:1,5:1;f(x) = x² − 4x − 5}
+P: Forma canónica: \((x - 2)^2 - 9\). Forma factorizada: \((x + 1)(x - 5)\).
+G: x -2..6 y -10..3 | 6:pt -1,0 (-1; 0) | 6:pt 5,0 (5; 0) | 6:pt 2,-9 V(2; -9) | 6:vl 2 eje x = 2 | 6:pt 0,-5 (0; -5) | 6:sg 0,-5,4,-5 | 6:pt 4,-5 (4; -5) | 6:fn 1,-4,-5
 A: Parábola que abre hacia arriba, con vértice \((2;\ -9)\), raíces \(-1\) y \(5\) y ordenada al origen \(-5\).
 X: Analicen completamente cada función.
-I: \(f(x) = x^{2} - 2 x - 24\) || Raíces \(-4\) y \(6\); \(V = (1;\ -25)\); eje \(x = 1\); ordenada \(-24\); Im \(= [-25;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -4) \cup (6;\ +\infty)\), \(C^- = (-4;\ 6)\); canónica \((x - 1)^{2} - 25\); factorizada \((x + 4)(x - 6)\). {poly:1;-4:1,6:1}
-I: \(f(x) = - x^{2} + 6 x + 7\) || Raíces \(-1\) y \(7\); \(V = (3;\ 16)\); eje \(x = 3\); ordenada \(7\); Im \(= (-\infty;\ 16]\); crece en \((-\infty;\ 3)\), decrece en \((3;\ +\infty)\); \(C^+ = (-1;\ 7)\), \(C^- = (-\infty;\ -1) \cup (7;\ +\infty)\); canónica \(-(x - 3)^{2} + 16\); factorizada \(-(x + 1)(x - 7)\). {poly:-1;-1:1,7:1}
-I: \(f(x) = x^{2} - 2 x - 48\) || Raíces \(-6\) y \(8\); \(V = (1;\ -49)\); eje \(x = 1\); ordenada \(-48\); Im \(= [-49;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -6) \cup (8;\ +\infty)\), \(C^- = (-6;\ 8)\); canónica \((x - 1)^{2} - 49\); factorizada \((x + 6)(x - 8)\). {poly:1;-6:1,8:1}
-I: \(f(x) = - x^{2} + 6 x + 27\) || Raíces \(-3\) y \(9\); \(V = (3;\ 36)\); eje \(x = 3\); ordenada \(27\); Im \(= (-\infty;\ 36]\); crece en \((-\infty;\ 3)\), decrece en \((3;\ +\infty)\); \(C^+ = (-3;\ 9)\), \(C^- = (-\infty;\ -3) \cup (9;\ +\infty)\); canónica \(-(x - 3)^{2} + 36\); factorizada \(-(x + 3)(x - 9)\). {poly:-1;-3:1,9:1}
-I: \(f(x) = 2 x^{2} - 4 x - 16\) || Raíces \(-2\) y \(4\); \(V = (1;\ -18)\); eje \(x = 1\); ordenada \(-16\); Im \(= [-18;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -2) \cup (4;\ +\infty)\), \(C^- = (-2;\ 4)\); canónica \(2(x - 1)^{2} - 18\); factorizada \(2(x + 2)(x - 4)\). {poly:2;-2:1,4:1}
-I: \(f(x) = - 2 x^{2} + 8 x + 10\) || Raíces \(-1\) y \(5\); \(V = (2;\ 18)\); eje \(x = 2\); ordenada \(10\); Im \(= (-\infty;\ 18]\); crece en \((-\infty;\ 2)\), decrece en \((2;\ +\infty)\); \(C^+ = (-1;\ 5)\), \(C^- = (-\infty;\ -1) \cup (5;\ +\infty)\); canónica \(-2(x - 2)^{2} + 18\); factorizada \(-2(x + 1)(x - 5)\). {poly:-2;-1:1,5:1}
+I: \(f(x) = x^{2} - 2 x - 24\) || Raíces \(-4\) y \(6\); \(V = (1;\ -25)\); eje \(x = 1\); ordenada \(-24\); Im \(= [-25;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -4) \cup (6;\ +\infty)\), \(C^- = (-4;\ 6)\); canónica \((x - 1)^{2} - 25\); factorizada \((x + 4)(x - 6)\). {plot:x -5..7 y -26..3 | 0:pt -4,0 (-4; 0) | 0:pt 6,0 (6; 0) | 0:pt 1,-25 V(1; -25) | 0:vl 1 eje x = 1 | 0:pt 0,-24 (0; -24) | 0:sg 0,-24,2,-24 | 0:pt 2,-24 (2; -24) | 0:fn 1,-2,-24}
+I: \(f(x) = - x^{2} + 6 x + 7\) || Raíces \(-1\) y \(7\); \(V = (3;\ 16)\); eje \(x = 3\); ordenada \(7\); Im \(= (-\infty;\ 16]\); crece en \((-\infty;\ 3)\), decrece en \((3;\ +\infty)\); \(C^+ = (-1;\ 7)\), \(C^- = (-\infty;\ -1) \cup (7;\ +\infty)\); canónica \(-(x - 3)^{2} + 16\); factorizada \(-(x + 1)(x - 7)\). {plot:x -2..8 y -3..17 | 0:pt -1,0 (-1; 0) | 0:pt 7,0 (7; 0) | 0:pt 3,16 V(3; 16) | 0:vl 3 eje x = 3 | 0:pt 0,7 (0; 7) | 0:sg 0,7,6,7 | 0:pt 6,7 (6; 7) | 0:fn -1,6,7}
+I: \(f(x) = x^{2} - 2 x - 48\) || Raíces \(-6\) y \(8\); \(V = (1;\ -49)\); eje \(x = 1\); ordenada \(-48\); Im \(= [-49;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -6) \cup (8;\ +\infty)\), \(C^- = (-6;\ 8)\); canónica \((x - 1)^{2} - 49\); factorizada \((x + 6)(x - 8)\). {plot:x -7..9 y -50..3 | 0:pt -6,0 (-6; 0) | 0:pt 8,0 (8; 0) | 0:pt 1,-49 V(1; -49) | 0:vl 1 eje x = 1 | 0:pt 0,-48 (0; -48) | 0:sg 0,-48,2,-48 | 0:pt 2,-48 (2; -48) | 0:fn 1,-2,-48}
+I: \(f(x) = - x^{2} + 6 x + 27\) || Raíces \(-3\) y \(9\); \(V = (3;\ 36)\); eje \(x = 3\); ordenada \(27\); Im \(= (-\infty;\ 36]\); crece en \((-\infty;\ 3)\), decrece en \((3;\ +\infty)\); \(C^+ = (-3;\ 9)\), \(C^- = (-\infty;\ -3) \cup (9;\ +\infty)\); canónica \(-(x - 3)^{2} + 36\); factorizada \(-(x + 3)(x - 9)\). {plot:x -4..10 y -3..37 | 0:pt -3,0 (-3; 0) | 0:pt 9,0 (9; 0) | 0:pt 3,36 V(3; 36) | 0:vl 3 eje x = 3 | 0:pt 0,27 (0; 27) | 0:sg 0,27,6,27 | 0:pt 6,27 (6; 27) | 0:fn -1,6,27}
+I: \(f(x) = 2 x^{2} - 4 x - 16\) || Raíces \(-2\) y \(4\); \(V = (1;\ -18)\); eje \(x = 1\); ordenada \(-16\); Im \(= [-18;\ +\infty)\); decrece en \((-\infty;\ 1)\), crece en \((1;\ +\infty)\); \(C^+ = (-\infty;\ -2) \cup (4;\ +\infty)\), \(C^- = (-2;\ 4)\); canónica \(2(x - 1)^{2} - 18\); factorizada \(2(x + 2)(x - 4)\). {plot:x -3..5 y -19..3 | 0:pt -2,0 (-2; 0) | 0:pt 4,0 (4; 0) | 0:pt 1,-18 V(1; -18) | 0:vl 1 eje x = 1 | 0:pt 0,-16 (0; -16) | 0:sg 0,-16,2,-16 | 0:pt 2,-16 (2; -16) | 0:fn 2,-4,-16}
+I: \(f(x) = - 2 x^{2} + 8 x + 10\) || Raíces \(-1\) y \(5\); \(V = (2;\ 18)\); eje \(x = 2\); ordenada \(10\); Im \(= (-\infty;\ 18]\); crece en \((-\infty;\ 2)\), decrece en \((2;\ +\infty)\); \(C^+ = (-1;\ 5)\), \(C^- = (-\infty;\ -1) \cup (5;\ +\infty)\); canónica \(-2(x - 2)^{2} + 18\); factorizada \(-2(x + 1)(x - 5)\). {plot:x -2..6 y -3..19 | 0:pt -1,0 (-1; 0) | 0:pt 5,0 (5; 0) | 0:pt 2,18 V(2; 18) | 0:vl 2 eje x = 2 | 0:pt 0,10 (0; 10) | 0:sg 0,10,4,10 | 0:pt 4,10 (4; 10) | 0:fn -2,8,10}
+## Cómo graficar una función cuadrática
+R: 1 :: Calcular las **raíces** y marcarlas sobre el eje \(x\).
+R: 2 :: Calcular el **vértice** y marcarlo.
+R: 3 :: Trazar el **eje de simetría**: la recta vertical punteada \(x = x_v\).
+R: 4 :: Marcar la **ordenada al origen** \((0;\ c)\).
+R: 5 :: Marcar el **punto simétrico** de la ordenada al origen: está a la misma altura, del otro lado del eje y a la misma distancia.
+R: 6 :: Unir todos los puntos con una curva suave: la **parábola**.
+E: Graficar \(f(x) = x^2 - 2x - 3\)
+P: Raíces: \(x = \frac{2 \pm \sqrt{4 + 12}}{2} = \frac{2 \pm 4}{2}\), o sea \(x_1 = 3\) y \(x_2 = -1\). Las marcamos en el eje \(x\).
+P: Vértice: \(x_v = -\frac{-2}{2\cdot 1} = 1\) y \(y_v = f(1) = 1 - 2 - 3 = -4\). Marcamos \(V = (1;\ -4)\).
+P: Eje de simetría: la recta vertical \(x = 1\), que pasa por el vértice.
+P: Ordenada al origen: \(f(0) = -3\). Marcamos \((0;\ -3)\).
+P: Punto simétrico: \((0;\ -3)\) está a 1 lugar a la izquierda del eje; su simétrico está a 1 lugar a la derecha y a la misma altura: \((2;\ -3)\).
+P: Unimos todos los puntos con una curva suave. Como \(a = 1 > 0\), la parábola abre hacia arriba.
+G: x -2..4 y -5..3 | 1:pt -1,0 (-1; 0) | 1:pt 3,0 (3; 0) | 2:pt 1,-4 V(1; -4) | 3:vl 1 eje x = 1 | 4:pt 0,-3 (0; -3) | 5:sg 0,-3,2,-3 | 5:pt 2,-3 (2; -3) | 6:fn 1,-2,-3
+A: Parábola que abre hacia arriba, con vértice \((1;\ -4)\), raíces \(-1\) y \(3\) y ordenada al origen \(-3\).
+E: Graficar \(f(x) = -x^2 + 4x + 5\)
+P: Raíces: \(x = \frac{-4 \pm \sqrt{16 + 20}}{2\cdot(-1)} = \frac{-4 \pm 6}{-2}\), o sea \(x_1 = -1\) y \(x_2 = 5\).
+P: Vértice: \(x_v = -\frac{4}{2\cdot(-1)} = 2\) y \(y_v = f(2) = -4 + 8 + 5 = 9\). \(V = (2;\ 9)\).
+P: Eje de simetría: \(x = 2\).
+P: Ordenada al origen: \(f(0) = 5\). Marcamos \((0;\ 5)\).
+P: Punto simétrico: \((0;\ 5)\) está a 2 lugares a la izquierda del eje, así que su simétrico es \((4;\ 5)\).
+P: Unimos los puntos. Como \(a = -1 < 0\), la parábola abre hacia abajo.
+G: x -2..6 y -3..10 | 1:pt -1,0 (-1; 0) | 1:pt 5,0 (5; 0) | 2:pt 2,9 V(2; 9) | 3:vl 2 eje x = 2 | 4:pt 0,5 (0; 5) | 5:sg 0,5,4,5 | 5:pt 4,5 (4; 5) | 6:fn -1,4,5
+A: Parábola que abre hacia abajo, con vértice \((2;\ 9)\), raíces \(-1\) y \(5\) y ordenada al origen \(5\).
+X: Grafiquen cada función en sus carpetas marcando raíces, vértice, eje de simetría, ordenada al origen y su simétrico. Después comparen con la solución.
+I: \(f(x) = x^{2} - 6 x + 5\) || Raíces \(1\) y \(5\); \(V = (3;\ -4)\); eje \(x = 3\); ordenada \((0;\ 5)\); simétrico \((6;\ 5)\). {plot:x -1..7 y -5..8 | 0:pt 1,0 (1; 0) | 0:pt 5,0 (5; 0) | 0:pt 3,-4 V(3; -4) | 0:vl 3 eje x = 3 | 0:pt 0,5 (0; 5) | 0:sg 0,5,6,5 | 0:pt 6,5 (6; 5) | 0:fn 1,-6,5}
+I: \(f(x) = x^{2} + 2 x - 8\) || Raíces \(-4\) y \(2\); \(V = (-1;\ -9)\); eje \(x = -1\); ordenada \((0;\ -8)\); simétrico \((-2;\ -8)\). {plot:x -5..3 y -10..3 | 0:pt -4,0 (-4; 0) | 0:pt 2,0 (2; 0) | 0:pt -1,-9 V(-1; -9) | 0:vl -1 eje x = -1 | 0:pt 0,-8 (0; -8) | 0:sg 0,-8,-2,-8 | 0:pt -2,-8 (-2; -8) | 0:fn 1,2,-8}
+I: \(f(x) = - x^{2} + 2 x + 3\) || Raíces \(-1\) y \(3\); \(V = (1;\ 4)\); eje \(x = 1\); ordenada \((0;\ 3)\); simétrico \((2;\ 3)\). {plot:x -2..4 y -3..5 | 0:pt -1,0 (-1; 0) | 0:pt 3,0 (3; 0) | 0:pt 1,4 V(1; 4) | 0:vl 1 eje x = 1 | 0:pt 0,3 (0; 3) | 0:sg 0,3,2,3 | 0:pt 2,3 (2; 3) | 0:fn -1,2,3}
+I: \(f(x) = - x^{2} - 4 x + 5\) || Raíces \(-5\) y \(1\); \(V = (-2;\ 9)\); eje \(x = -2\); ordenada \((0;\ 5)\); simétrico \((-4;\ 5)\). {plot:x -6..2 y -3..10 | 0:pt -5,0 (-5; 0) | 0:pt 1,0 (1; 0) | 0:pt -2,9 V(-2; 9) | 0:vl -2 eje x = -2 | 0:pt 0,5 (0; 5) | 0:sg 0,5,-4,5 | 0:pt -4,5 (-4; 5) | 0:fn -1,-4,5}
+I: \(f(x) = x^{2} - 4 x\) || Raíces \(0\) y \(4\); \(V = (2;\ -4)\); eje \(x = 2\); ordenada \((0;\ 0)\); simétrico \((4;\ 0)\). {plot:x -1..5 y -5..3 | 0:pt 0,0 (0; 0) | 0:pt 4,0 (4; 0) | 0:pt 2,-4 V(2; -4) | 0:vl 2 eje x = 2 | 0:pt 0,0 (0; 0) | 0:sg 0,0,4,0 | 0:pt 4,0 (4; 0) | 0:fn 1,-4,0}
+I: \(f(x) = 2 x^{2} - 4 x - 6\) || Raíces \(-1\) y \(3\); \(V = (1;\ -8)\); eje \(x = 1\); ordenada \((0;\ -6)\); simétrico \((2;\ -6)\). {plot:x -2..4 y -9..3 | 0:pt -1,0 (-1; 0) | 0:pt 3,0 (3; 0) | 0:pt 1,-8 V(1; -8) | 0:vl 1 eje x = 1 | 0:pt 0,-6 (0; -6) | 0:sg 0,-6,2,-6 | 0:pt 2,-6 (2; -6) | 0:fn 2,-4,-6}
 ## Problemas de máximo y mínimo
 T: Muchas situaciones (altura máxima de un objeto, ganancia máxima, área máxima) se resuelven con una función cuadrática. El máximo o el mínimo siempre está en el **vértice**: \(x_v\) dice **cuándo** se alcanza y \(y_v\) dice **cuál** es ese valor.
 E: La altura (en metros) de una pelota es \(h(t) = -t^2 + 10t + 11\) (\(t\) en segundos). ¿Cuándo alcanza la altura máxima y cuál es?
@@ -332,7 +381,8 @@ T: Cuanto mayor es la multiplicidad, **más aplanada** se ve la curva cerca de e
 E: \(f(x) = (x + 3)(x - 1)^2(x - 4)\)
 P: \(x = -3\): multiplicidad 1, corta.
 P: \(x = 1\): multiplicidad 2, toca.
-P: \(x = 4\): multiplicidad 1, corta. {poly:1;-3:1,1:2,4:1}
+P: \(x = 4\): multiplicidad 1, corta.
+G: Q 1;-3:1,1:2,4:1 | 1:rt | 3:cv
 A: Corta en \(-3\) y en \(4\), toca en \(1\).
 ## Comportamiento en los extremos
 T: El **grado** (la suma de todas las multiplicidades) y el **signo del coeficiente principal** dicen hacia dónde va la curva en los extremos:
@@ -349,7 +399,8 @@ E: Graficar \(h(x) = (x + 3)(x - 1)(x - 4)^2\)
 P: Raíces: \(x = -3\) (mult. 1, corta), \(x = 1\) (mult. 1, corta), \(x = 4\) (mult. 2, toca).
 P: Grado 4 (par) y coeficiente positivo: los dos extremos van hacia \(+\infty\).
 P: Ordenada al origen: \(h(0) = 3\cdot(-1)\cdot(-4)^2 = -48\).
-P: Trazamos la curva: {poly:1;-3:1,1:1,4:2;h(x)}
+P: Trazamos la curva de izquierda a derecha: viene de arriba, corta en \(-3\), pasa por \((0;\ -48)\), corta en \(1\), y toca en \(4\) y vuelve a subir.
+G: Q 1;-3:1,1:1,4:2 | 1:rt | 2:ex | 3:oo -48 h(0) = −48 | 4:cv
 A: Viene de arriba, corta en \(-3\), sube y corta en \(1\), baja, toca en \(4\) y vuelve a subir.
 X: Para cada función, indiquen cada raíz con su multiplicidad (si corta o toca) y cómo es la curva en los extremos.
 I: \(f(x) = (x - 4)(x - 1)^{2}(x + 3)\) || \(x = -3\) (mult. 1, corta); \(x = 1\) (mult. 2, toca); \(x = 4\) (mult. 1, corta). Grado 4: los dos extremos hacia \(+\infty\).
@@ -385,7 +436,8 @@ R: 4 :: Graficarla con los pasos del tema anterior.
 E: Grado 5; exactamente 3 raíces distintas; al menos una de multiplicidad impar mayor que 1.
 P: Elegimos las raíces \(-2\), \(1\) y \(3\).
 P: Repartimos: \(-2\) con multiplicidad 3, y \(1\) y \(3\) con multiplicidad 1. Suma: \(3 + 1 + 1 = 5\) ✓
-P: \(h(x) = (x + 2)^3(x - 1)(x - 3)\) {poly:1;-2:3,1:1,3:1}
+P: \(h(x) = (x + 2)^3(x - 1)(x - 3)\). Grado 5 con coeficiente positivo: empieza abajo y termina arriba.
+G: Q 1;-2:3,1:1,3:1 | 3:rt | 3:ex | 3:cv
 A: \(h(x) = (x + 2)^3(x - 1)(x - 3)\) (hay muchas respuestas correctas).
 X: Inventen una función para cada caso, escríbanla factorizada y grafíquenla. Hay muchas respuestas correctas: la solución muestra un ejemplo.
 I: Grado 4; exactamente 2 raíces distintas; las dos de multiplicidad par. || Por ejemplo \(h(x) = (x + 1)^{2}(x - 2)^{2}\). La suma de multiplicidades tiene que dar 4 (2 + 2). Toca el eje en las dos raíces. {poly:1;-1:2,2:2}

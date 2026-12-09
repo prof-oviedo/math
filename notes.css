@@ -99,3 +99,13 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .poly text{font-size:11px;fill:var(--soft);font-family:inherit}
 .poly .ax{font-style:italic}
 .poly .tl{paint-order:stroke;stroke:var(--card);stroke-width:3px}
+.gw{margin:12px 0 4px}
+.plot{width:100%;max-width:360px;height:auto;display:block;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.plot text{font-family:Archivo,sans-serif}
+.plot .tk{font-size:9px;fill:var(--soft)}
+.plot .ax{font-size:12px;font-style:italic;fill:var(--soft)}
+.plot .lb{font-size:11px;font-weight:700;fill:var(--red);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.plot .lbr{font-size:11px;font-weight:700;fill:var(--red)}
+.plot .mvt{font-size:11px;font-weight:700;fill:#e07b00;paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.plot .rtl{font-size:10px;font-weight:700;fill:var(--red);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.so .plot,.ie .plot{margin-top:8px;max-width:300px}
