@@ -19,6 +19,7 @@ const parseNotes=txt=>{const out=[];let ap,sec,blk;
   else if(k==='Q:')blk.q=v;
   else if(k==='P:')blk.steps.push(v);
   else if(k==='A:')blk.a=v;
+  else if(k==='G:')blk.g=v;
   else if(k==='X:'){blk={k:'x',t:v,items:[]};P.push(blk)}
   else if(k==='I:')blk.items.push(v.split('||').map(s=>s.trim()));
   else if(k==='DIV:')P.push({k:'div',cols:v.split('|').map(c=>{const [n,d]=c.split(':');return{n:n.trim(),d:d.split(',').map(Number)}})});
@@ -26,14 +27,62 @@ const parseNotes=txt=>{const out=[];let ap,sec,blk;
  return out};
 const tri=(a,b,c)=>{const lab=(t,x,y,anc)=>`<text x="${x}" y="${y}" text-anchor="${anc}" class="${t==='x'?'tx':''}">${esc(t)}</text>`;
  return `<svg class="tri" viewBox="0 0 220 150" role="img" aria-label="Triángulo rectángulo con catetos ${esc(a)} y ${esc(b)} e hipotenusa ${esc(c)}"><path d="M40 125V20L190 125Z" fill="var(--card)" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M40 111h14v14" fill="none" stroke="var(--red)" stroke-width="2"/>${lab(a,32,78,'end')}${lab(b,115,146,'middle')}${lab(c,124,64,'start')}</svg>`};
+// {poly:a;r:m,r:m;Rótulo} dibuja f(x)=a·(x−r)^m·… (forma cualitativa, como en los gráficos de la profe)
+const poly=spec=>{const [as,rs,cap]=spec.split(';');const a=+as,R=rs.split(',').map(t=>{const [r,m]=t.split(':');return[+r,+(m||1)]});
+ const deg=R.reduce((s,r)=>s+r[1],0),rx=R.map(r=>r[0]),mn=Math.min(...rx,0),mx=Math.max(...rx,0),lo=mn-1.3,hi=mx+1.3,W=220,H=150;
+ const f=x=>R.reduce((p,[r,m])=>p*Math.pow(x-r,m),a),X=x=>10+(x-lo)/(hi-lo)*(W-20),N=260,pts=[];
+ let M=0;for(let i=0;i<=N;i++){const x=Math.min(...rx)+(Math.max(...rx)-Math.min(...rx))*i/N;M=Math.max(M,Math.abs(f(x)))}
+ if(!M)for(let i=0;i<=N;i++)M=Math.max(M,Math.abs(f(lo+(hi-lo)*i/N)));
+ const k=M/3,G=Math.log1p(3),g=deg>=3?y=>Math.sign(y)*Math.log1p(Math.abs(y)/k):y=>y/M*G;
+ const u=(W-20)/(hi-lo),c=deg===1?f(0)/2:0,Y=deg===1?y=>Math.max(-500,Math.min(H+500,H/2-(y-c)*u)):y=>Math.max(-500,Math.min(H+500,H/2-g(y)/G*0.36*H)),y0=Y(0);
+ for(let i=0;i<=N;i++){const x=lo+(hi-lo)*i/N;pts.push(X(x).toFixed(1)+','+Y(f(x)).toFixed(1))}
+ const x0=X(0),tk=rx.map(r=>`<path d="M${X(r).toFixed(1)} ${(y0-4).toFixed(1)}v8" stroke="var(--soft)"/>${Number.isInteger(r)?`<text x="${X(r).toFixed(1)}" y="${(y0+16).toFixed(1)}" text-anchor="middle" class="tl">${String(r).replace('-','−')}</text>`:''}`).join('');
+ return `<span class="pw">${cap?`<b>${esc(cap)}</b>`:''}<svg class="poly" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(cap||'Gráfico')}"><path d="M4 ${y0.toFixed(1)}H${W-4}M${x0.toFixed(1)} 4V${H-4}" stroke="var(--soft)" stroke-width="1.2"/><text x="${W-8}" y="${(y0-6).toFixed(1)}" class="ax">x</text>${deg===1&&Number.isInteger(f(0))?`<path d="M${(x0-4).toFixed(1)} ${Y(f(0)).toFixed(1)}h8" stroke="var(--soft)"/><text x="${(x0-7).toFixed(1)}" y="${(Y(f(0))+4).toFixed(1)}" text-anchor="end" class="tl">${String(f(0)).replace('-','−')}</text>`:''}<text x="${(x0+6).toFixed(1)}" y="14" class="ax">y</text>${tk}<polyline points="${pts.join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linejoin="round"/></svg></span>`};
+// {plot:...} o G: dentro de un ejemplo: gráfico en ejes cartesianos que se va armando con "Siguiente paso".
+// Primer bloque: "x a..b y c..d" (cuadriculado) o "Q a;r:m,r:m" (polinomio, forma cualitativa). Después, separados por |, elementos "paso:tipo datos":
+// pt x,y rótulo · mv x,y,dx,dy (movimiento de la pendiente) · fn coeficientes (de mayor a menor grado) · vl x rótulo (recta vertical punteada) · sg x1,y1,x2,y2 · rt (raíces: corta/toca) · ex (extremos) · oo valor (ordenada al origen) · cv (curva)
+let PID=0;const plot=(spec,hide)=>{const id='p'+(++PID),P=spec.split('|').map(s=>s.trim()),head=P.shift(),W=320,pd=26;let X,Y,H,body='',grid='',lo,hi,R=null,qa=1,f;
+ const num=s=>{s=String(s).trim();if(s.includes('/')){const [a,b]=s.split('/');return +a/+b}return +s};
+ const lab=v=>{const r=Math.round(v*100)/100;return String(r).replace('-','−').replace('.',',')};
+ if(head[0]==='Q'){const [as,rs]=head.slice(1).trim().split(';');qa=+as;R=rs.split(',').map(t=>{const [r,m]=t.split(':');return[+r,+(m||1)]});
+  const rx=R.map(r=>r[0]);lo=Math.min(...rx,0)-1.3;hi=Math.max(...rx,0)+1.3;f=x=>R.reduce((p,[r,m])=>p*Math.pow(x-r,m),qa);H=200;
+  let M=0;for(let i=0;i<=200;i++){const x=Math.min(...rx)+(Math.max(...rx)-Math.min(...rx))*i/200;M=Math.max(M,Math.abs(f(x)))}const k=M/3,G=Math.log1p(3);
+  X=x=>pd+(x-lo)/(hi-lo)*(W-2*pd);Y=y=>Math.max(-500,Math.min(H+500,H/2-Math.sign(y)*Math.log1p(Math.abs(y)/k)/G*0.36*H));
+  grid=`<path d="M6 ${H/2}H${W-6}M${X(0).toFixed(1)} 6V${H-6}" stroke="var(--soft)" stroke-width="1.3"/>`}
+ else{const m=head.match(/x\s*(-?[\d.]+)\.\.(-?[\d.]+)\s*y\s*(-?[\d.]+)\.\.(-?[\d.]+)/),[a,b,c,d]=m.slice(1).map(Number);lo=a;hi=b;
+  const ux=(W-2*pd)/(b-a);let uy=ux;H=(d-c)*uy+2*pd;if(H>420){H=420;uy=(H-2*pd)/(d-c)}if(H<200){H=200;uy=(H-2*pd)/(d-c)}
+  X=x=>pd+(x-a)*ux;Y=y=>Math.max(-500,Math.min(H+500,H-pd-(y-c)*uy));
+  const st=r=>r<=16?1:r<=32?2:r<=80?5:10,sx=st(b-a),sy=st(d-c);
+  for(let v=Math.ceil(a);v<=b;v++)grid+=`<path d="M${X(v).toFixed(1)} ${pd-8}V${H-pd+8}" stroke="var(--grid)"/>`;
+  for(let v=Math.ceil(c);v<=d;v++)if((d-c)<=40||v%sy===0)grid+=`<path d="M${pd-8} ${Y(v).toFixed(1)}H${W-pd+8}" stroke="var(--grid)"/>`;
+  grid+=`<path d="M6 ${Y(0).toFixed(1)}H${W-6}M${X(0).toFixed(1)} 6V${H-6}" stroke="var(--soft)" stroke-width="1.3"/>`;
+  for(let v=Math.ceil(a/sx)*sx;v<=b;v+=sx)if(v)grid+=`<text x="${X(v).toFixed(1)}" y="${(Y(0)+12).toFixed(1)}" text-anchor="middle" class="tk">${lab(v)}</text>`;
+  for(let v=Math.ceil(c/sy)*sy;v<=d;v+=sy)if(v)grid+=`<text x="${(X(0)-4).toFixed(1)}" y="${(Y(v)+3).toFixed(1)}" text-anchor="end" class="tk">${lab(v)}</text>`}
+ grid+=`<text x="${W-10}" y="${(Y(0)-6).toFixed(1)}" class="ax">x</text><text x="${(X(0)+6).toFixed(1)}" y="14" class="ax">y</text>`;
+ const curve=(g,col='var(--blue)')=>{const pts=[];for(let i=0;i<=260;i++){const x=lo+(hi-lo)*i/260;pts.push(X(x).toFixed(1)+','+Y(g(x)).toFixed(1))}return `<polyline points="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="2.6" stroke-linejoin="round"/>`};
+ const txt=(x,y,t,cl='lb',anc='start')=>`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anc}" class="${cl}">${esc(t)}</text>`;
+ const dot=(x,y,c='var(--red)')=>`<circle cx="${X(x).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="4.5" fill="${c}" stroke="var(--paper)" stroke-width="1.5"/>`;
+ for(const e of P){const m=e.match(/^(\d+)\s*:\s*(\w+)\s*(.*)$/);if(!m)continue;const s=+m[1],t=m[2],rest=m[3];let g='';
+  const sp=rest.match(/^(\S*)\s*(.*)$/),nums=(sp[1]||'').split(',').filter(Boolean).map(num),lb=(sp[2]||'').replace(/-(?=\d)/g,'−');
+  if(t==='pt'){const [x,y]=nums;g=dot(x,y)+(lb?txt(X(x)+7,Y(y)-7,lb):'')}
+  else if(t==='mv'){const [x,y,dx,dy]=nums,x1=X(x),y1=Y(y),x2=X(x+dx),y2=Y(y+dy);g=`<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}H${x2.toFixed(1)}V${y2.toFixed(1)}" fill="none" stroke="#e07b00" stroke-width="2.4" stroke-dasharray="5 3" marker-end="url(#${id}a)"/>`+txt((x1+x2)/2,y1+14,`avanza ${Math.abs(dx)}`,'mvt','middle')+txt(x2+5,(y1+y2)/2+4,`${dy>0?'sube':'baja'} ${Math.abs(dy)}`,'mvt')}
+  else if(t==='fn'){const cs=nums;g=curve(x=>cs.reduce((p,c)=>p*x+c,0),lb||undefined)}
+  else if(t==='cv')g=curve(f);
+  else if(t==='vl'){const [x]=nums;g=`<path d="M${X(x).toFixed(1)} 8V${H-8}" stroke="var(--red)" stroke-width="1.8" stroke-dasharray="6 4"/>`+(lb?txt(X(x)+5,20,lb,'lbr'):'')}
+  else if(t==='sg'){const [a,b,c,d]=nums;g=`<path d="M${X(a).toFixed(1)} ${Y(b).toFixed(1)}L${X(c).toFixed(1)} ${Y(d).toFixed(1)}" stroke="#e07b00" stroke-width="1.8" stroke-dasharray="4 3"/>`}
+  else if(t==='rt')g=R.map(([r,mm])=>`<circle cx="${X(r).toFixed(1)}" cy="${Y(0).toFixed(1)}" r="4.5" fill="var(--red)" stroke="var(--paper)" stroke-width="1.5"/>${Number.isInteger(r)?txt(X(r),Y(0)+16,lab(r),'tk','middle'):''}${txt(X(r),Y(0)-9,mm%2?'corta':'toca','rtl','middle')}`).join('');
+  else if(t==='ex'){const deg=R.reduce((s,r)=>s+r[1],0),L=(deg%2?-1:1)*Math.sign(qa),Rr=Math.sign(qa),ar=(x,u)=>`<path d="M${x} ${u>0?60:H-60}V${u>0?14:H-14}" stroke="#2e8b57" stroke-width="3" marker-end="url(#${id}g)"/>`;g=ar(pd-12,L)+ar(W-pd+12,Rr)}
+  else if(t==='oo'){const v=num(nums[0]);g=dot(0,f?f(0):v)+txt(X(0)+7,Y(f?f(0):v)+(f&&f(0)>0?-7:14),lb||('ordenada '+lab(v)))}
+  body+=`<g data-s="${s}"${hide&&s>1?' style="display:none"':''}>${g}</g>`}
+ return `<svg class="plot" viewBox="0 0 ${W} ${H.toFixed(0)}" role="img" aria-label="Gráfico"><defs><marker id="${id}a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e07b00"/></marker><marker id="${id}g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2e8b57"/></marker></defs>${grid}${body}</svg>`};
 const fmt=s=>{let h=esc(s).replace(/\\\((.+?)\\\)/g,(m,t)=>'\\('+t.replace(/(\d),(?=\d|\\overset)/g,'$1{,}').replace(/\\frac/g,'\\dfrac')+'\\)');
- return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{tri:([^,}]+),([^,}]+),([^}]+)\}/g,(m,a,b,c)=>tri(a,b,c))};
+ return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{tri:([^,}]+),([^,}]+),([^}]+)\}/g,(m,a,b,c)=>tri(a,b,c)).replace(/\{poly:([^}]+)\}/g,(m,x)=>poly(x.replace(/&amp;/g,'&'))).replace(/\{plot:([^}]+)\}/g,(m,x)=>plot(x.replace(/&amp;/g,'&'),false))};
 const L='abcdefghijklmnopqrstuvwxyz';
 const part=p=>{
  if(p.k==='t')return `<p>${fmt(p.v)}</p>`;
  if(p.k==='h')return `<h4 class="sh">${fmt(p.v)}</h4>`;
  if(p.k==='r')return `<table class="rules"><tbody>${p.rows.map(r=>`<tr><th scope="row">${fmt(r[0])}</th><td>${fmt(r[1]||'')}</td></tr>`).join('')}</tbody></table>`;
- if(p.k==='e'){const n=p.steps.length;return `<div class="ex" data-n="1"><p class="et">Ejemplo resuelto${p.t?' '+(/^\d/.test(p.t)?p.t:'· '+fmt(p.t)):''}</p>${p.q?`<div class="eq">${fmt(p.q)}</div>`:''}<ol class="ps">${p.steps.map((s,i)=>`<li${i?' hidden':''}>${fmt(s)}</li>`).join('')}</ol>${p.a?`<p class="ea"${n>1?' hidden':''}><b>Resultado final:</b> ${fmt(p.a)}</p>`:''}${n>1?`<div class="eb"><button type="button" class="btn sm" data-step>Siguiente paso <span>(1 de ${n})</span></button><button type="button" class="lnk" data-every>Ver todo el ejemplo</button></div>`:''}</div>`}
+ if(p.k==='e'){const n=p.steps.length;return `<div class="ex" data-n="1"><p class="et">Ejemplo resuelto${p.t?' '+(/^\d/.test(p.t)?p.t:'· '+fmt(p.t)):''}</p>${p.q?`<div class="eq">${fmt(p.q)}</div>`:''}<ol class="ps">${p.steps.map((s,i)=>`<li${i?' hidden':''}>${fmt(s)}</li>`).join('')}</ol>${p.g?`<div class="gw">${plot(p.g,n>1)}</div>`:''}${p.a?`<p class="ea"${n>1?' hidden':''}><b>Resultado final:</b> ${fmt(p.a)}</p>`:''}${n>1?`<div class="eb"><button type="button" class="btn sm" data-step>Siguiente paso <span>(1 de ${n})</span></button><button type="button" class="lnk" data-every>Ver todo el ejemplo</button></div>`:''}</div>`}
  if(p.k==='x')return `<div class="px"><p class="pt">Para practicar</p>${p.t?`<p class="pc">${fmt(p.t)}</p>`:''}${p.items.length?`<ol class="its">${p.items.map((it,j)=>`<li><span class="il">${L[j]}.</span><div class="ie">${fmt(it[0])}</div><button type="button" class="sv" data-sol aria-expanded="false">Ver solución</button><div class="so" hidden>${fmt(it[1]||'')}</div></li>`).join('')}</ol><button type="button" class="lnk" data-sols>Mostrar todas las soluciones</button>`:''}</div>`;
  if(p.k==='div')return `<div class="scroll"><table class="dv"><thead><tr><th scope="col">N.º</th>${p.cols.map(c=>`<th scope="col">${esc(c.n)}</th>`).join('')}</tr></thead><tbody>${[2,3,5,6,10].map(d=>`<tr><th scope="row">${d}</th>${p.cols.map(c=>`<td><input type="checkbox" aria-label="${esc(c.n)} divisible por ${d}" data-dv="${c.d.includes(d)?1:0}"></td>`).join('')}</tr>`).join('')}</tbody></table></div><div class="eb"><button type="button" class="btn sm" data-dvc>Corregir</button><button type="button" class="lnk" data-dvs>Mostrar respuestas</button><span class="dvr" role="status"></span></div>`;
  return ''};
@@ -49,7 +98,7 @@ const notesClick=e=>{const t=e.target.closest('button');if(!t)return false;
  if(t.hasAttribute('data-csec')){const sec=t.closest('.es'),qs=[...sec.querySelectorAll('fieldset.q')],r=grade(qs),s=sec.querySelector('.ss');s.innerHTML=`${stk(r.ok/qs.length,'excelente')}<span>En este tema: ${r.ok} de ${qs.length} bien${r.blank?` (${r.blank} sin responder)`:''}. ${msg(r.ok,qs.length)}</span>`;s.focus();return true}
  if(t.hasAttribute('data-rsec')){const sec=t.closest('.es');sec.querySelectorAll('input').forEach(i=>i.checked=false);sec.querySelectorAll('fieldset.q').forEach(q=>{q.classList.remove('right','wrong');q.querySelector('.exp').hidden=true;q.querySelectorAll('label').forEach(l=>l.classList.remove('isok'));q.querySelectorAll('td').forEach(t=>t.className='')});sec.querySelector('.ss').textContent='';sec.scrollIntoView({block:'start'});return true}
  if(t.dataset.note){curNote=t.dataset.note;store.set('mate-apunte',curNote);render();const b=panel.querySelector(`[data-note="${curNote}"]`);if(b)b.focus();return true}
- if(t.hasAttribute('data-step')||t.hasAttribute('data-every')){const ex=t.closest('.ex'),li=[...ex.querySelectorAll('.ps li')];const n=t.hasAttribute('data-every')?li.length:Math.min(li.length,+ex.dataset.n+1);ex.dataset.n=n;li.forEach((x,i)=>x.hidden=i>=n);const done=n>=li.length;const a=ex.querySelector('.ea');if(a)a.hidden=!done;if(done)ex.querySelector('.eb').remove();else ex.querySelector('[data-step] span').textContent=`(${n} de ${li.length})`;return true}
+ if(t.hasAttribute('data-step')||t.hasAttribute('data-every')){const ex=t.closest('.ex'),li=[...ex.querySelectorAll('.ps li')];const n=t.hasAttribute('data-every')?li.length:Math.min(li.length,+ex.dataset.n+1);ex.dataset.n=n;li.forEach((x,i)=>x.hidden=i>=n);ex.querySelectorAll('.gw [data-s]').forEach(g=>g.style.display=+g.dataset.s<=n?'':'none');const done=n>=li.length;const a=ex.querySelector('.ea');if(a)a.hidden=!done;if(done)ex.querySelector('.eb').remove();else ex.querySelector('[data-step] span').textContent=`(${n} de ${li.length})`;return true}
  if(t.hasAttribute('data-sol')){const s=t.nextElementSibling,o=s.hidden;s.hidden=!o;t.setAttribute('aria-expanded',String(o));t.textContent=o?'Ocultar':'Ver solución';return true}
  if(t.hasAttribute('data-sols')){const px=t.closest('.px'),show=t.textContent.startsWith('Mostrar');px.querySelectorAll('[data-sol]').forEach(b=>{b.nextElementSibling.hidden=!show;b.setAttribute('aria-expanded',String(show));b.textContent=show?'Ocultar':'Ver solución'});t.textContent=show?'Ocultar todas las soluciones':'Mostrar todas las soluciones';return true}
  if(t.dataset.open){const o=t.dataset.open==='1';panel.querySelectorAll('details.sec').forEach(d=>d.open=o);return true}
