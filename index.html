@@ -204,6 +204,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <script src="ex2.js"></script>
 <script src="ap4.js"></script>
 <script src="ex4.js"></script>
+<script src="ap5.js"></script>
+<script src="ex5.js"></script>
 <script src="notes.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="window.__km&&window.__km()"></script>
@@ -250,7 +252,7 @@ const ytUrl=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
 const count=(y,k)=>y[k].reduce((a,g)=>a+g[1].length,0);
 let cur=1,tab='programa';
 const yearsEl=document.getElementById('years'),panel=document.getElementById('panel'),q=document.getElementById('q');
-const NT=window.NOTES;if(NT){NT.init({panel,render});if(window.AP2)DATA.find(y=>y.n===2).notes=NT.parse(window.AP2);if(window.EX2)DATA.find(y=>y.n===2).exams=NT.parseExams(window.EX2);if(window.AP4)DATA.find(y=>y.n===4).notes=NT.parse(window.AP4);if(window.EX4)DATA.find(y=>y.n===4).exams=NT.parseExams(window.EX4)}
+const NT=window.NOTES;if(NT){NT.init({panel,render});if(window.AP2)DATA.find(y=>y.n===2).notes=NT.parse(window.AP2);if(window.EX2)DATA.find(y=>y.n===2).exams=NT.parseExams(window.EX2);if(window.AP4)DATA.find(y=>y.n===4).notes=NT.parse(window.AP4);if(window.EX4)DATA.find(y=>y.n===4).exams=NT.parseExams(window.EX4);if(window.AP5)DATA.find(y=>y.n===5).notes=NT.parse(window.AP5);if(window.EX5)DATA.find(y=>y.n===5).exams=NT.parseExams(window.EX5)}
 yearsEl.innerHTML=DATA.map(y=>`<button type="button" id="y${y.n}" data-n="${y.n}" aria-pressed="false">${esc(y.name)}</button>`).join('');
 
 const ids=new Set();let nf=0,nv=0;
