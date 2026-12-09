@@ -26,8 +26,19 @@ const parseNotes=txt=>{const out=[];let ap,sec,blk;
  return out};
 const tri=(a,b,c)=>{const lab=(t,x,y,anc)=>`<text x="${x}" y="${y}" text-anchor="${anc}" class="${t==='x'?'tx':''}">${esc(t)}</text>`;
  return `<svg class="tri" viewBox="0 0 220 150" role="img" aria-label="Triángulo rectángulo con catetos ${esc(a)} y ${esc(b)} e hipotenusa ${esc(c)}"><path d="M40 125V20L190 125Z" fill="var(--card)" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M40 111h14v14" fill="none" stroke="var(--red)" stroke-width="2"/>${lab(a,32,78,'end')}${lab(b,115,146,'middle')}${lab(c,124,64,'start')}</svg>`};
+// {poly:a;r:m,r:m;Rótulo} dibuja f(x)=a·(x−r)^m·… (forma cualitativa, como en los gráficos de la profe)
+const poly=spec=>{const [as,rs,cap]=spec.split(';');const a=+as,R=rs.split(',').map(t=>{const [r,m]=t.split(':');return[+r,+(m||1)]});
+ const deg=R.reduce((s,r)=>s+r[1],0),rx=R.map(r=>r[0]),mn=Math.min(...rx,0),mx=Math.max(...rx,0),lo=mn-1.3,hi=mx+1.3,W=220,H=150;
+ const f=x=>R.reduce((p,[r,m])=>p*Math.pow(x-r,m),a),X=x=>10+(x-lo)/(hi-lo)*(W-20),N=260,pts=[];
+ let M=0;for(let i=0;i<=N;i++){const x=Math.min(...rx)+(Math.max(...rx)-Math.min(...rx))*i/N;M=Math.max(M,Math.abs(f(x)))}
+ if(!M)for(let i=0;i<=N;i++)M=Math.max(M,Math.abs(f(lo+(hi-lo)*i/N)));
+ const k=M/3,G=Math.log1p(3),g=deg>=3?y=>Math.sign(y)*Math.log1p(Math.abs(y)/k):y=>y/M*G;
+ const u=(W-20)/(hi-lo),c=deg===1?f(0)/2:0,Y=deg===1?y=>Math.max(-500,Math.min(H+500,H/2-(y-c)*u)):y=>Math.max(-500,Math.min(H+500,H/2-g(y)/G*0.36*H)),y0=Y(0);
+ for(let i=0;i<=N;i++){const x=lo+(hi-lo)*i/N;pts.push(X(x).toFixed(1)+','+Y(f(x)).toFixed(1))}
+ const x0=X(0),tk=rx.map(r=>`<path d="M${X(r).toFixed(1)} ${(y0-4).toFixed(1)}v8" stroke="var(--soft)"/>${Number.isInteger(r)?`<text x="${X(r).toFixed(1)}" y="${(y0+16).toFixed(1)}" text-anchor="middle" class="tl">${String(r).replace('-','−')}</text>`:''}`).join('');
+ return `<span class="pw">${cap?`<b>${esc(cap)}</b>`:''}<svg class="poly" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(cap||'Gráfico')}"><path d="M4 ${y0.toFixed(1)}H${W-4}M${x0.toFixed(1)} 4V${H-4}" stroke="var(--soft)" stroke-width="1.2"/><text x="${W-8}" y="${(y0-6).toFixed(1)}" class="ax">x</text>${deg===1&&Number.isInteger(f(0))?`<path d="M${(x0-4).toFixed(1)} ${Y(f(0)).toFixed(1)}h8" stroke="var(--soft)"/><text x="${(x0-7).toFixed(1)}" y="${(Y(f(0))+4).toFixed(1)}" text-anchor="end" class="tl">${String(f(0)).replace('-','−')}</text>`:''}<text x="${(x0+6).toFixed(1)}" y="14" class="ax">y</text>${tk}<polyline points="${pts.join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2.4" stroke-linejoin="round"/></svg></span>`};
 const fmt=s=>{let h=esc(s).replace(/\\\((.+?)\\\)/g,(m,t)=>'\\('+t.replace(/(\d),(?=\d|\\overset)/g,'$1{,}').replace(/\\frac/g,'\\dfrac')+'\\)');
- return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{tri:([^,}]+),([^,}]+),([^}]+)\}/g,(m,a,b,c)=>tri(a,b,c))};
+ return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{tri:([^,}]+),([^,}]+),([^}]+)\}/g,(m,a,b,c)=>tri(a,b,c)).replace(/\{poly:([^}]+)\}/g,(m,x)=>poly(x.replace(/&amp;/g,'&')))};
 const L='abcdefghijklmnopqrstuvwxyz';
 const part=p=>{
  if(p.k==='t')return `<p>${fmt(p.v)}</p>`;
