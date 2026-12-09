@@ -82,6 +82,19 @@ summary{cursor:pointer;padding:12px 14px;font-weight:600;min-height:44px}
 details p{margin:0;padding:0 14px 14px;color:var(--soft)}
 details p b{color:var(--red)}
 .empty{color:var(--soft);padding:12px 0}
+.av{border-radius:50%;background:#fff;border:2px solid var(--line);box-shadow:0 2px 8px rgba(20,30,60,.10);flex:none;display:block}
+.hi{display:flex;align-items:center;gap:14px;margin:0 0 22px}
+.hi .av{width:84px;height:84px}
+.hi p{margin:0;font-size:26px;line-height:1.15;color:var(--red)}
+.emp{display:flex;align-items:center;gap:16px}
+.emp .av{width:72px;height:72px}
+.hh{display:flex;align-items:center;gap:16px}
+.hh .av{width:76px;height:76px}
+.hh h2{margin:0}
+.hh+.lead{margin-top:8px}
+.box .av.fr{float:right;width:72px;height:72px;margin:0 0 8px 12px}
+.av.rs{width:64px;height:64px}
+@media(max-width:600px){.hi .av{width:68px;height:68px}.hi p{font-size:22px}.hh .av,.emp .av{width:60px;height:60px}}
 .sample{font-size:14px;color:var(--soft);margin:10px 0 0}
 .mesas{display:grid;gap:0;max-width:900px}
 .mesa{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:18px 0;border-top:2px solid var(--ink)}
@@ -138,6 +151,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <div>
    <h1>Todo para prepararte para <mark>matemática</mark></h1>
    <p class="lead">Acá vas a encontrar el material de mis cursos de 1.º, 2.º, 4.º y 5.º año: programa, temas explicados para aprender y practicar, modelos de evaluación para autocorregirte y videos. Lo voy subiendo de a poco. Marcá lo que ya repasaste y llegá tranquilo el día que vayas a acreditar.</p>
+   <div class="hi"><img class="av" src="img/lentes.webp" alt="Caricatura de la profe Cintia" width="84" height="84"><p class="hand">¡Hola! Soy la profe Cintia.<br>Vamos paso a paso.</p></div>
    <div class="stats" id="stats"></div>
   </div>
   <div class="fig" aria-label="Gráfico de la parábola f(x) = x² − 4x + 3 con sus raíces en 1 y 3 y el vértice en (2, −1)" role="img"><svg id="plot"></svg></div>
@@ -155,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 
 <section class="band" id="preparar">
  <div class="wrap">
-  <h2>Cómo prepararte en tres semanas</h2>
+  <div class="hh"><img class="av" src="img/idea.webp" alt="" width="76" height="76"><h2>Cómo prepararte en tres semanas</h2></div>
   <p class="lead">Un plan simple que funciona para cualquier año.</p>
   <ol class="steps">
    <li><h3>Leé el programa</h3>Mirá las unidades de tu año y marcá las que te cuestan. Ahí empezás.</li>
@@ -178,7 +192,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
    </ul>
   </div>
   <div class="box">
-   <h2>Consultas</h2>
+   <img class="av fr" src="img/que.webp" alt="" width="72" height="72"><h2>Consultas</h2>
    <p>Si tenés dudas con algún tema antes de acreditar, consultame en clase o dejame tu consulta en preceptoría.</p>
    <p>Si un archivo no abre o falta material, avisame y lo subo.</p>
   </div>
@@ -243,7 +257,8 @@ document.getElementById('stats').hidden=true;0&&`<div><strong>4</strong>años de
 
 const fileCard=f=>`<div class="file"><div><b>${esc(f[1])}</b><span><i class="kind ${f[3]}" style="font-style:normal">${KIND[f[3]]}</i>${f[0]?esc(f[0]):''}</span></div><a class="btn" href="${fileUrl(f[2])}" target="_blank" rel="noopener">Abrir</a></div>`;
 const groups=(list,term,empty)=>{const out=list.map(g=>[g[0],g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term))]).filter(g=>g[1].length);
- return out.length?out.map(g=>`<p class="who">${esc(g[0])}</p><div class="cols">${g[1].map(fileCard).join('')}</div>`).join(''):`<p class="empty">${empty}</p>`};
+ return out.length?out.map(g=>`<p class="who">${esc(g[0])}</p><div class="cols">${g[1].map(fileCard).join('')}</div>`).join(''):emp(empty)};
+const emp=t=>`<div class="emp"><img class="av" src="img/concentrada.webp" alt="" width="72" height="72"><p class="empty">${t}</p></div>`;
 
 function render(){
  const y=DATA.find(v=>String(v.n)===String(cur)),term=norm(q.value.trim()),done=store.get('mate-hechos-'+cur)||[];
@@ -272,7 +287,7 @@ function render(){
  if(tab==='apuntes')body=NT&&y.notes&&y.notes.length?NT.body(y):groups(y.apuntes,term,term?`Ningún apunte coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá los apuntes de este año.');
  if(tab==='tps')body=groups(y.tps,term,term?`Ningún trabajo coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá el trabajo de orientación de este año.');
  if(tab==='modelos')body=NT&&y.exams&&y.exams.length?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de evaluación para practicar. Resolvelos con reloj y sin apuntes.');
- if(tab==='videos')body=vids.length?vids.map(g=>`<div class="vg"><h4>${esc(g[0])}</h4><ul class="vlist">${g[1].map(v=>`<li><a href="${ytUrl(v[1])}" target="_blank" rel="noopener"><i class="play" aria-hidden="true"></i><span>${esc(v[0])}</span></a></li>`).join('')}</ul></div>`).join(''):`<p class="empty">${term?'Ningún video coincide con “'+esc(q.value)+'”.':'Muy pronto voy a subir acá videos explicativos de cada tema.'}</p>`;
+ if(tab==='videos')body=vids.length?vids.map(g=>`<div class="vg"><h4>${esc(g[0])}</h4><ul class="vlist">${g[1].map(v=>`<li><a href="${ytUrl(v[1])}" target="_blank" rel="noopener"><i class="play" aria-hidden="true"></i><span>${esc(v[0])}</span></a></li>`).join('')}</ul></div>`).join(''):emp(term?'Ningún video coincide con “'+esc(q.value)+'”.':'Muy pronto voy a subir acá videos explicativos de cada tema.');
  const subj=false?`<div class="years" role="group" aria-label="Materia de 4.º año" style="margin:4px 0 0">${[['4','Matemática'],['fis','Introducción a la Física']].map(s=>`<button type="button" data-s="${s[0]}" aria-pressed="${String(cur)===s[0]}" style="min-height:44px;font-size:15px">${s[1]}</button>`).join('')}</div>`:'';
  panel.innerHTML=subj+`<div class="tabs" role="tablist">${T.map(t=>`<button type="button" role="tab" id="t-${t[0]}" data-t="${t[0]}" aria-selected="${t[0]===tab}">${t[1]}<b>${t[0]==='programa'?'':t[2]}</b></button>`).join('')}</div><div class="pane" role="tabpanel">${body}</div>`;
  if(NT)NT.mathify(panel);

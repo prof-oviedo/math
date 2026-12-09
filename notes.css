@@ -88,8 +88,8 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .done .opts label.isok{border-color:#2e8b57;background:light-dark(#e2f5e9,#163323)}
 .done .opts label:has(input:checked):not(.isok){border-color:var(--red);background:light-dark(#ffe1de,#3d1a18)}
 .exp{margin-top:12px;padding:8px 12px;background:light-dark(#fff6c2,#2b2a14);border-left:4px solid var(--hl);border-radius:4px;overflow-x:auto;overflow-y:hidden;line-height:1.9}
-.score{font-size:18px;font-weight:800;margin:14px 0 0}
+.score{font-size:18px;font-weight:800;margin:14px 0 0;display:flex;gap:14px;align-items:center}
 .score:empty{display:none}
 .es>.eb{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
-.ss{font-weight:800;margin:8px 0 0}
+.ss{font-weight:800;margin:8px 0 0;display:flex;gap:12px;align-items:center}
 .ss:empty{display:none}
