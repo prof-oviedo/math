@@ -109,3 +109,18 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .plot .mvt{font-size:11px;font-weight:700;fill:#e07b00;paint-order:stroke;stroke:var(--paper);stroke-width:3px}
 .plot .rtl{font-size:10px;font-weight:700;fill:var(--red);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
 .so .plot,.ie .plot{margin-top:8px;max-width:300px}
+.tb{border-collapse:collapse;font-size:15px;margin:10px 0 14px;background:var(--card)}
+.tb th,.tb td{border:1px solid var(--line);padding:6px 10px;text-align:center}
+.tb thead th{background:var(--grid)}
+.tb tbody th{font-weight:600}
+.rw{display:block;margin:8px 0}
+.ruf{border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.ruf td{padding:4px 10px;text-align:right;min-width:34px}
+.ruf td.rr{border-right:2px solid var(--ink);color:var(--red);font-weight:700}
+.ruf td.mb{border-bottom:2px solid var(--ink)}
+.ruf td.rest{color:var(--red);font-weight:700}
+.intv{width:100%;max-width:300px;height:auto;display:block;margin-top:6px}
+.intv .tk2{font-size:13px;fill:var(--ink);font-family:Archivo,sans-serif}
+.fig{width:100%;max-width:200px;height:auto;display:block;margin-top:6px}
+.fig text{font-family:Caveat,cursive;font-size:20px;fill:var(--ink)}
+.fig .ln{fill:var(--blue);font-family:Archivo,sans-serif;font-size:13px;font-weight:700}
