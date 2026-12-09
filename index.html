@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matemática Prof. Oviedo</title>
+<meta name="claude:search" content="Sitio de una profesora de matemática con el material para preparar las mesas de examen de 1.º, 2.º, 4.º y 5.º año: programa, temas para aprender y practicar, modelos de examen con autocorrección y videos. Los temas se leen en la página, con temas desplegables, ejemplos resueltos paso a paso y ejercicios con soluciones para autocorregirse. Estilo de hoja de carpeta cuadriculada con tinta azul y margen rojo.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="notes.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, cercano y claro para alumnos que preparan una mesa
+   IDEA una hoja de carpeta cuadriculada, con margen rojo, tinta azul y resaltador
+   PICTURE una parábola graficada a mano sobre la cuadrícula, con raíces y vértice anotados
+   COLOUR papel blanco cuadriculado, tinta azul #1d3fa6, margen rojo #d8342c, resaltador amarillo #ffe14d; de noche, pizarrón azul oscuro
+   TYPE Archivo 800 para títulos + Archivo para texto, Caveat para las anotaciones a mano
+   LAYOUT título y próxima mesa sobre la hoja, gráfico ancho al lado; en el teléfono título, gráfico, selector de año */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1529);--paper:light-dark(#ffffff,#111a33);--grid:light-dark(#d9e3f5,#1f2b4d);--ink:light-dark(#141a2e,#e9eefb);--soft:light-dark(#4a5470,#a9b4d0);--blue:light-dark(#1d3fa6,#8fb0ff);--red:light-dark(#d8342c,#ff7a70);--hl:light-dark(#ffe14d,#ffe14d);--card:light-dark(#f4f7fd,#16213f);--line:light-dark(#cfd8ea,#2a3760)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.paper{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;position:relative}
+.paper::before{content:"";position:absolute;top:0;bottom:0;left:max(3vw,10px);width:2px;background:var(--red);opacity:.7}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:10px max(5vw,16px)}
+nav b{font-weight:800;margin-right:auto;font-size:17px}
+nav a{color:#fff;text-decoration:none;padding:8px 2px;font-weight:600}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+:root[data-theme=dark] nav,:root:not([data-theme=light]) nav{background:light-dark(#1d3fa6,#1a2a5e)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:stretch}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+h3{font-size:20px;margin:0 0 8px;line-height:1.2}
+.lead{font-size:17px;max-width:34em;color:var(--soft);margin:0 0 22px}
+.hand{font-family:Caveat,cursive;font-weight:600}
+mark{background:linear-gradient(transparent 45%,var(--hl) 45%);color:inherit;padding:0 2px}
+:root[data-theme=dark] mark{color:#141a2e;background:var(--hl)}
+.next{background:var(--hl);color:#141a2e;padding:16px 18px;border-radius:6px;display:grid;gap:2px;max-width:420px;transform:rotate(-1deg);box-shadow:3px 4px 0 rgba(20,26,46,.18)}
+.next small{font-size:14px;font-weight:600}
+.next strong{font-size:clamp(26px,3vw,32px);line-height:1.1}
+.next span{font-size:15px}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:Caveat,cursive;font-size:22px;paint-order:stroke;stroke:var(--paper);stroke-width:5px}
+.years{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.years button{font:600 17px Archivo,sans-serif;min-width:64px;min-height:48px;padding:8px 16px;border:2px solid var(--blue);background:var(--paper);color:var(--blue);border-radius:999px;cursor:pointer}
+.years button[aria-pressed=true]{background:var(--blue);color:var(--paper)}
+.years button:focus-visible,.btn:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.search{display:flex;gap:10px;align-items:center;margin:8px 0 26px;flex-wrap:wrap}
+.search label{font-weight:600}
+.search input{font:16px Archivo,sans-serif;padding:10px 14px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:min(100%,360px)}
+.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,2.4vw,26px)}
+.units{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.units li{display:flex;gap:12px;align-items:flex-start;padding:10px 4px;border-bottom:1px dashed var(--line)}
+.units li:last-child{border-bottom:0}
+.units input{width:22px;height:22px;margin-top:2px;accent-color:var(--blue);flex:none}
+.units label{cursor:pointer}
+.units .u{font-weight:800;color:var(--blue);white-space:nowrap}
+.units .t{display:block;color:var(--soft);font-size:15px}
+.units li.done label{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;background:var(--red);width:0;transition:width .3s}
+.files{display:grid;gap:10px;margin-top:6px}
+.file{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.file b{display:block}
+.file span{font-size:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:8px;background:var(--blue);color:var(--paper);font-weight:600;text-decoration:none;white-space:nowrap}
+.btn.off{background:transparent;color:var(--soft);border:1px dashed var(--line)}
+.formulas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:6px}
+.formulas div{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--hl);border-radius:6px;padding:12px 14px}
+.formulas small{display:block;color:var(--soft);font-size:14px}
+.formulas code{font:600 18px/1.4 "Cambria Math","STIX Two Math",Georgia,serif;color:var(--ink);overflow-wrap:anywhere}
+details{border:1px solid var(--line);border-radius:8px;background:var(--paper);margin-top:10px}
+summary{cursor:pointer;padding:12px 14px;font-weight:600;min-height:44px}
+details p{margin:0;padding:0 14px 14px;color:var(--soft)}
+details p b{color:var(--red)}
+.empty{color:var(--soft);padding:12px 0}
+.sample{font-size:14px;color:var(--soft);margin:10px 0 0}
+.mesas{display:grid;gap:0;max-width:900px}
+.mesa{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;padding:18px 0;border-top:2px solid var(--ink)}
+.mesa .d{font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1;color:var(--red);white-space:nowrap}
+.mesa .d small{display:block;font-size:15px;color:var(--soft);font-weight:600;margin-top:6px}
+.mesa p{margin:4px 0 0;color:var(--soft)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+.steps li::before{content:counter(s);font-family:Caveat,cursive;font-size:40px;line-height:1;color:var(--red);display:block;margin-bottom:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.check{list-style:none;padding:0;margin:0}
+.check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
+.check li::before{content:"✓";position:absolute;left:4px;color:var(--red);font-weight:800}
+footer{background:var(--blue);color:#fff}
+:root:not([data-theme=light]) footer{background:light-dark(#1d3fa6,#1a2a5e)}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.grid,.two{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+@media(max-width:600px){nav b{width:100%}.mesa{grid-template-columns:minmax(0,1fr);gap:6px}.fig text{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}#curve{animation:none!important;stroke-dashoffset:0!important}}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--ink);margin:26px 0 0}
+.tabs button{font:600 16px Archivo,sans-serif;min-height:44px;padding:8px 16px;border:0;background:transparent;color:var(--soft);cursor:pointer;border-radius:8px 8px 0 0}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tabs button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tabs b{font-weight:600;opacity:.7;margin-left:4px}
+.pane{padding-top:20px}
+.who{font-size:15px;font-weight:800;color:var(--red);margin:18px 0 8px}
+.who:first-child{margin-top:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.file b{font-weight:600}
+.kind{display:inline-block;font-size:13px;font-weight:600;padding:1px 7px;border-radius:4px;margin-right:6px;color:#fff;background:#c0392b}
+.kind.doc{background:#2f6fe4}.kind.word{background:#1f4e9c}
+.vg{margin-bottom:18px}
+.vg h4{margin:0 0 8px;font-size:17px}
+.vlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:6px 18px}
+.vlist a{display:flex;gap:10px;align-items:center;padding:8px 4px;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line);min-height:44px}
+.vlist a:hover span{text-decoration:underline}
+.play{flex:none;width:28px;height:20px;border-radius:5px;background:var(--red);position:relative}
+.play::after{content:"";position:absolute;left:11px;top:5px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.profs{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0;list-style:none}
+.profs li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:15px}
+.profs b{color:var(--blue)}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 20px}
+.stats div{font-size:15px;color:var(--soft)}
+.stats strong{display:block;font-size:30px;line-height:1.1;color:var(--ink)}
+.hit{background:var(--hl);color:#141a2e}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Prof. Cintia Oviedo · Matemática</b><a href="#material">Material</a><a href="#preparar">Cómo prepararte</a><a href="#consultas">Consultas</a></div></nav>
+
+<header class="band paper">
+ <div class="wrap hero">
+  <div>
+   <h1>Todo para preparar tu mesa de <mark>matemática</mark></h1>
+   <p class="lead">Acá vas a encontrar el material de mis cursos de 1.º, 2.º, 4.º y 5.º año: programa, temas explicados para aprender y practicar, modelos de examen para autocorregirte y videos. Lo voy subiendo de a poco. Marcá lo que ya repasaste y llegá tranquilo a la mesa.</p>
+   <div class="stats" id="stats"></div>
+  </div>
+  <div class="fig" aria-label="Gráfico de la parábola f(x) = x² − 4x + 3 con sus raíces en 1 y 3 y el vértice en (2, −1)" role="img"><svg id="plot"></svg></div>
+ </div>
+</header>
+
+<section class="band" id="material">
+ <div class="wrap">
+  <h2>Material de mis cursos</h2>
+  <div class="years" id="years" role="group" aria-label="Elegí tu año"></div>
+  <div class="search" hidden><label for="q">Buscar</label><input id="q" type="search" placeholder="Ej.: Ruffini, fracciones, función lineal" autocomplete="off"></div>
+  <div id="panel"></div>
+ </div>
+</section>
+
+<section class="band" id="preparar">
+ <div class="wrap">
+  <h2>Cómo prepararte en tres semanas</h2>
+  <p class="lead">Un plan simple que funciona para cualquier año.</p>
+  <ol class="steps">
+   <li><h3>Leé el programa</h3>Mirá las unidades de tu año y marcá las que te cuestan. Ahí empezás.</li>
+   <li><h3>Aprendé cada tema</h3>En “Aprendé y practicá” leé la explicación y seguí los ejemplos paso a paso. Anotá las fórmulas en una hoja aparte.</li>
+   <li><h3>Practicá</h3>Resolvé los ejercicios de cada tema, de a uno por día, y controlá con las soluciones. Es la mejor práctica para la mesa.</li>
+   <li><h3>Simulá la mesa</h3>Resolvé un modelo de examen con reloj, sin mirar apuntes, y corregilo. Lo que falla, lo volvés a repasar.</li>
+  </ol>
+ </div>
+</section>
+
+<section class="band paper" id="consultas">
+ <div class="wrap two">
+  <div class="box">
+   <h2>Qué llevar el día de la mesa</h2>
+   <ul class="check">
+    <li>DNI o documento que te identifique</li>
+    <li>Lapicera azul o negra, lápiz y goma</li>
+    <li>Regla, escuadra, transportador y compás</li>
+    <li>Calculadora científica</li>
+   </ul>
+  </div>
+  <div class="box">
+   <h2>Consultas</h2>
+   <p>Si tenés dudas con algún tema antes de la mesa, consultame en clase o dejame tu consulta en preceptoría.</p>
+   <p>Si un archivo no abre o falta material, avisame y lo subo.</p>
+  </div>
+ </div>
+</section>
+
+<footer class="band"><div class="wrap"><div><b>Prof. Cintia Oviedo · Matemática</b></div><div><a href="#material">Material</a> · <a href="#preparar">Cómo prepararte</a></div></div></footer>
+<script src="ap2.js"></script>
+<script src="ex2.js"></script>
+<script src="notes.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="window.__km&&window.__km()"></script>
+<script>
+// Sitio personal de la Prof. Oviedo. Arranca vacío: el material se carga de a poco.
+// Formato: units [[título, temas]], apuntes/tps/modelos [[grupo, [[tema, nombre, idDrive, "pdf"|"doc"|"word"]]]], videos [[grupo, [[título, idYouTube]]]]
+const DATA=[1,2,4,5].map(n=>({n,name:n+".º año",curso:{1:"B",2:"B y C",4:"A",5:"A"}[n],profs:[],units:[],apuntes:[],tps:[],modelos:[],videos:[]}));
+DATA.find(y=>y.n===1).units=[
+["Números Naturales","Sistema de numeración decimal. Operaciones y propiedades. Múltiplos y divisores. MCM y DCM"],
+["Ecuaciones","Lenguaje simbólico y coloquial. Resolución de ecuaciones. Resolución de situaciones problemáticas."],
+["Ángulos y triángulos","Concepto. Sistema sexagesimal. Clasificación de ángulos. Operaciones angulares. Ángulos adyacentes y opuestos por el vértice. Ecuaciones. Clasificación de triángulos. Propiedad triangular. Ecuaciones"],
+["Números Racionales","Concepto. Fracciones equivalentes, Pasaje de número decimal a fracción y viceversa. Operaciones (suma, resta, multiplicación, división, potenciación y radicación). Operaciones combinadas. Situaciones problemáticas. Ecuaciones."],
+["Cuadriláteros","Paralelogramos. Construcciones. Trapecios y romboides. Perímetro y área de figuras planas."]];
+DATA.find(y=>y.n===2).units=[
+["Números Enteros","Concepto. Orden y representación. Adición y sustracción. Supresión de paréntesis y sumas algebraicas. Multiplicación y división. Operaciones combinadas I. Potenciación y Radicación, propiedades. Operaciones combinadas II."],
+["Expresiones algebraicas y ecuaciones en Z","Lenguaje simbólico. Expresiones algebraicas. Ecuaciones. Ecuaciones con potenciación y radicación. Problemas con ecuaciones."],
+["Números Racionales","Concepto. Aproximación. Notación científica. Adición y sustracción. Multiplicación y división. Operaciones combinadas I. Potenciación y radicación, propiedades. Operaciones combinadas II. Ecuaciones. Problemas con ecuaciones."],
+["Funciones","Concepto. Representación en el plano. Tablas y gráficos. Función lineal. Función de proporcionalidad directa. Función de proporcionalidad inversa."],
+["Rectas y ángulos","Elementos fundamentales de la Geometría. Circunferencia y círculo. Posiciones relativas de dos rectas. Mediatriz. Ángulos. Sistema sexagesimal. Ángulos congruentes. Bisectriz. Clasificación de ángulos. Ángulos determinados por dos rectas y una transversal. Problemas con ecuaciones."],
+["Triángulos","Triángulos. Propiedades. Puntos notables. Criterios de congruencia. Construcción. Triángulos rectángulos. Teorema de Pitágoras."]];
+DATA.find(y=>y.n===4).units=[
+["Función lineal","Sistema de ecuaciones. Resolución gráfica. Método de sustitución e igualación. Problemas de aplicación."],
+["Función cuadrática","Función cuadrática. Raíces. Discriminante. Distintas expresiones de la función. Gráfico. Problemas de aplicación. Ecuaciones de segundo grado."],
+["Números irracionales","Propiedades de la potenciación y la radicación. Números irracionales. Radicales, adición y sustracción. Multiplicación y división de radicales. Operaciones combinadas. Racionalización de denominadores."],
+["Polinomios","Características. Suma y resta. Multiplicación. División. Regla de Ruffini. Teorema del resto. Raíces de un polinomio. Operaciones combinadas."],
+["Factorización","Factorización. Factor común y factor común por grupos. Trinomio cuadrado perfecto. Cuatrinomio cubo perfecto. Suma y resta de potencias de igual exponente. Teorema de Gauss. Casos combinados de factoreo. Ecuaciones de grado mayor a dos. Estudio de funciones polinómicas. Sistema de ecuaciones mixtos."],
+["Semejanza y trigonometría","Teorema de Thales y sus aplicaciones. Semejanza de triángulos. Trigonometría. Cálculo de razones trigonométricas. Resolución de triángulos rectángulos. Teoremas del seno y del coseno. Resolución de triángulos oblicuángulos."]];
+Object.assign(DATA.find(y=>y.n===5),{u0:0,units:[
+["Funciones","Funciones. Análisis de funciones I. Análisis de funciones II. Función lineal. Ecuación de la recta. Rectas paralelas y perpendiculares."],
+["Función cuadrática","Función cuadrática. Raíces. Discriminante. Distintas expresiones de la función. Gráfico. Análisis. Problemas de aplicación. Ecuaciones de segundo grado."],
+["Polinomios","División. Regla de Ruffini. Teorema del resto. Raíces de un polinomio. Operaciones combinadas. Factorización. Factor común y factor común por grupos. Trinomio cuadrado perfecto. Cuatrinomio cubo perfecto. Suma y resta de potencias de igual exponente. Teorema de Gauss. Casos combinados de factoreo. Ecuaciones de grado mayor a dos."],
+["Función polinómica","Función polinómica. Cálculo de raíces. Orden y multiplicidad de raíces. Teorema de Bolzano. Análisis de función polinómica. Gráfico"],
+["Función racional","Función racional. Cálculo de dominio, raíces y ordenada al origen. Asíntotas. Representación gráfica."],
+["Ecuaciones","Ecuaciones exponenciales. Logaritmo, definición, propiedades. Ecuaciones logarítmicas."],
+["Función exponencial y función logarítmica","Función exponencial. Gráfico. Función logarítmica. Gráfico. Relación entre funciones. Dominio. Imagen. Raíz. Ordenada al origen. Asíntotas. Crecimiento"],
+["Semejanza y trigonometría","Teorema de Thales y sus aplicaciones. Semejanza de triángulos. Trigonometría. Cálculo de razones trigonométricas. Resolución de triángulos rectángulos. Teoremas del seno y del coseno. Resolución de triángulos oblicuángulos."]]});
+{
+const KIND={pdf:"PDF",doc:"Google Docs",word:"Word"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const fileUrl=id=>'https://drive.google.com/open?id='+encodeURIComponent(id);
+const ytUrl=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
+const count=(y,k)=>y[k].reduce((a,g)=>a+g[1].length,0);
+let cur=1,tab='programa';
+const yearsEl=document.getElementById('years'),panel=document.getElementById('panel'),q=document.getElementById('q');
+const NT=window.NOTES;if(NT){NT.init({panel,render});if(window.AP2)DATA.find(y=>y.n===2).notes=NT.parse(window.AP2);if(window.EX2)DATA.find(y=>y.n===2).exams=NT.parseExams(window.EX2)}
+yearsEl.innerHTML=DATA.map(y=>`<button type="button" id="y${y.n}" data-n="${y.n}" aria-pressed="false">${esc(y.name)}</button>`).join('');
+
+const ids=new Set();let nf=0,nv=0;
+DATA.forEach(y=>{['apuntes','tps'].forEach(k=>y[k].forEach(g=>g[1].forEach(f=>{if(!ids.has(f[2])){ids.add(f[2]);nf++}})));y.videos.forEach(g=>g[1].forEach(v=>{if(!ids.has(v[1])){ids.add(v[1]);nv++}}))});
+document.getElementById('stats').hidden=true;0&&`<div><strong>4</strong>años de Matemática</div><div><strong>${nf}</strong>trabajos de orientación</div><div><strong>${nv}</strong>videos</div>`;
+
+const fileCard=f=>`<div class="file"><div><b>${esc(f[1])}</b><span><i class="kind ${f[3]}" style="font-style:normal">${KIND[f[3]]}</i>${f[0]?esc(f[0]):''}</span></div><a class="btn" href="${fileUrl(f[2])}" target="_blank" rel="noopener">Abrir</a></div>`;
+const groups=(list,term,empty)=>{const out=list.map(g=>[g[0],g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term))]).filter(g=>g[1].length);
+ return out.length?out.map(g=>`<p class="who">${esc(g[0])}</p><div class="cols">${g[1].map(fileCard).join('')}</div>`).join(''):`<p class="empty">${empty}</p>`};
+
+function render(){
+ const y=DATA.find(v=>String(v.n)===String(cur)),term=norm(q.value.trim()),done=store.get('mate-hechos-'+cur)||[];
+ yearsEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n===(cur==='fis'?'4':String(cur)))));
+ const units=y.units.map((u,i)=>({u,i})).filter(o=>!term||norm(o.u.join(' ')).includes(term));
+ const vids=y.videos.map(g=>[g[0],g[1].filter(v=>!term||norm(v[0]+' '+g[0]).includes(term))]).filter(g=>g[1].length);
+ const nvid=vids.reduce((a,g)=>a+g[1].length,0);
+ const nap=NT&&y.notes&&y.notes.length?y.notes.length:y.apuntes.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
+ const ntp=y.tps.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
+ const mods=y.modelos||[];const nmo=mods.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
+ const nex=NT&&y.exams&&y.exams.length?y.exams.length:nmo;
+ const T=[['programa','Programa',y.units.length?units.length:1],['apuntes','Aprendé y practicá',nap],['modelos','Modelos de examen',nex],['videos','Videos',nvid]];
+ 
+ const pct=y.units.length?Math.round(done.length/y.units.length*100):0;
+ let body='';
+ if(tab==='programa'){
+  body=y.units.length?`<div class="grid"><div class="box">
+   <div aria-hidden="true" class="prog"><i style="width:${pct}%"></i></div>
+   <p style="margin:0 0 6px;color:var(--soft);font-size:15px">Repasaste ${done.length} de ${y.units.length} unidades</p>
+   ${units.length?`<ul class="units">${units.map(o=>`<li class="${done.includes(o.i)?'done':''}"><input type="checkbox" id="u${cur}-${o.i}" data-i="${o.i}" ${done.includes(o.i)?'checked':''}><label for="u${cur}-${o.i}"><span class="u">Unidad ${o.i+(y.u0??1)}</span> ${esc(o.u[0])}<span class="t">${esc(o.u[1])}</span></label></li>`).join('')}</ul>`:`<p class="empty">Ninguna unidad coincide con “${esc(q.value)}”. Mirá las otras pestañas o borrá la búsqueda.</p>`}
+  </div><div class="box"><h3>Mi curso de ${esc(y.name)}</h3><ul class="profs"><li><b>${esc(y.name.replace(' año',''))} ${esc(y.curso)}</b> · Prof. Cintia Oviedo</li></ul>
+   <h3 style="margin-top:22px">Para tu mesa</h3><p style="margin:0;color:var(--soft)">Repasá unidad por unidad y marcá las que ya estudiaste. Si algo no te sale, consultame en clase.</p></div></div>`
+  :!y.programa?`<div class="box"><h3>Programa de ${esc(y.name)}</h3><p class="empty">Muy pronto voy a subir acá el programa de ${esc(y.name)} (${esc(y.name.replace(' año',''))} ${esc(y.curso)}).</p></div>`
+  :`<div class="grid"><div class="box"><h3>Programa de ${esc(y.name)}</h3><div class="files">${fileCard(['',y.programa[0],y.programa[1],y.programa[2]])}</div></div><div class="box"><h3>Profe</h3><ul class="profs">${y.profs.map(p=>`<li><b>${esc(y.sub)} ${esc(p[0])}</b> · Prof. ${esc(p[1])}</li>`).join('')}</ul></div></div>`;
+ }
+ if(tab==='apuntes')body=NT&&y.notes&&y.notes.length?NT.body(y):groups(y.apuntes,term,term?`Ningún apunte coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá los apuntes de este año.');
+ if(tab==='tps')body=groups(y.tps,term,term?`Ningún trabajo coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá el trabajo de orientación de este año.');
+ if(tab==='modelos')body=NT&&y.exams&&y.exams.length?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de examen para practicar. Resolvelos con reloj y sin apuntes, como en la mesa.');
+ if(tab==='videos')body=vids.length?vids.map(g=>`<div class="vg"><h4>${esc(g[0])}</h4><ul class="vlist">${g[1].map(v=>`<li><a href="${ytUrl(v[1])}" target="_blank" rel="noopener"><i class="play" aria-hidden="true"></i><span>${esc(v[0])}</span></a></li>`).join('')}</ul></div>`).join(''):`<p class="empty">${term?'Ningún video coincide con “'+esc(q.value)+'”.':'Muy pronto voy a subir acá videos explicativos de cada tema.'}</p>`;
+ const subj=false?`<div class="years" role="group" aria-label="Materia de 4.º año" style="margin:4px 0 0">${[['4','Matemática'],['fis','Introducción a la Física']].map(s=>`<button type="button" data-s="${s[0]}" aria-pressed="${String(cur)===s[0]}" style="min-height:44px;font-size:15px">${s[1]}</button>`).join('')}</div>`:'';
+ panel.innerHTML=subj+`<div class="tabs" role="tablist">${T.map(t=>`<button type="button" role="tab" id="t-${t[0]}" data-t="${t[0]}" aria-selected="${t[0]===tab}">${t[1]}<b>${t[0]==='programa'?'':t[2]}</b></button>`).join('')}</div><div class="pane" role="tabpanel">${body}</div>`;
+ if(NT)NT.mathify(panel);
+}
+const go=n=>{cur=n;history.replaceState(null,'','#anio-'+n);store.set('mate-anio',n);render()};
+yearsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.n)});
+panel.addEventListener('click',e=>{if(NT&&NT.click(e))return;const sb=e.target.closest('[data-s]');if(sb){go(sb.dataset.s);return}const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;render();const t=document.getElementById('t-'+tab);if(t)t.focus()});
+panel.addEventListener('change',e=>{if(NT&&NT.change(e))return;const c=e.target;if(!c.matches('input[type=checkbox]'))return;let d=store.get('mate-hechos-'+cur)||[];const i=+c.dataset.i;d=c.checked?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set('mate-hechos-'+cur,d);render();const el=document.getElementById(c.id);if(el)el.focus()});
+q.addEventListener('input',render);
+function fromHash(){const m=location.hash.match(/^#anio-([1245])$/);if(m){cur=m[1];render();return true}return false}
+window.addEventListener('hashchange',fromHash);
+if(!fromHash()){const sv=String(store.get('mate-anio')||1);cur=DATA.some(y=>String(y.n)===sv)?sv:'1';render()}
+
+
+const s=document.getElementById('plot');
+const f=x=>x*x-4*x+3;
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const x0=-1,x1=5,y0=-2,y1=8,pad=24;
+ const X=x=>pad+(x-x0)/(x1-x0)*(W-2*pad),Yp=y=>H-pad-(y-y0)/(y1-y0)*(H-2*pad);
+ let d='';for(let i=0;i<=120;i++){const x=x0+(x1-x0)*i/120;d+=(i?'L':'M')+X(x).toFixed(1)+' '+Yp(f(x)).toFixed(1)}
+ const ticks=[];for(let x=x0;x<=x1;x++)if(x!==0)ticks.push(`<line x1="${X(x)}" x2="${X(x)}" y1="${Yp(0)-5}" y2="${Yp(0)+5}" stroke="var(--ink)" stroke-width="2"/>`);
+ const small=W<520;
+ s.innerHTML=`<line x1="${pad}" x2="${W-pad}" y1="${Yp(0)}" y2="${Yp(0)}" stroke="var(--ink)" stroke-width="2"/>
+  <line x1="${X(0)}" x2="${X(0)}" y1="${pad}" y2="${H-pad}" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M${W-pad-8} ${Yp(0)-6}L${W-pad} ${Yp(0)}L${W-pad-8} ${Yp(0)+6}M${X(0)-6} ${pad+8}L${X(0)} ${pad}L${X(0)+6} ${pad+8}" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  ${ticks.join('')}
+  <line x1="${X(2)}" x2="${X(2)}" y1="${pad}" y2="${H-pad}" stroke="var(--red)" stroke-width="2" stroke-dasharray="6 6"/>
+  <path id="curve" d="${d}" fill="none" stroke="var(--blue)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="${X(1)}" cy="${Yp(0)}" r="7" fill="var(--hl)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="${X(3)}" cy="${Yp(0)}" r="7" fill="var(--hl)" stroke="var(--ink)" stroke-width="2"/>
+  <circle cx="${X(2)}" cy="${Yp(-1)}" r="7" fill="var(--red)"/>
+  <text x="${X(2)}" y="${Yp(5.6)}" fill="var(--blue)" text-anchor="middle">f(x) = x² − 4x + 3</text>
+  <text x="${X(2)+12}" y="${Yp(-1)+8}" fill="var(--red)">vértice (2, −1)</text>
+  <text x="${X(1)-8}" y="${Yp(0)-14}" fill="var(--ink)" text-anchor="end">x = 1</text>
+  <text x="${X(3)+10}" y="${Yp(0)-14}" fill="var(--ink)">x = 3</text>
+  ${small?'':`<text x="${X(2)+10}" y="${pad+20}" fill="var(--red)">eje x = 2</text>`}`;
+ const c=document.getElementById('curve'),L=c.getTotalLength();
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!s.dataset.done){s.dataset.done=1;c.style.strokeDasharray=L;c.style.strokeDashoffset=L;c.getBoundingClientRect();c.style.transition='stroke-dashoffset 1.4s ease-out';c.style.strokeDashoffset=0;setTimeout(()=>{c.style.strokeDasharray='';c.style.transition=''},1500)}
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body></html>

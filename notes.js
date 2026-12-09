@@ -1,0 +1,87 @@
+// Apuntes web de la Prof. Oviedo. Lo usa index.html: NOTES.parse(texto) arma los apuntes; NOTES.body(año) dibuja la pestaña.
+(()=>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let panel=null,render=()=>{};
+// ---- Apuntes web (formato en el bloque <script type="text/plain" id="ap2">) ----
+// # id | unidad | título · > intro · ## tema · T: texto · H: subtítulo · R: izq :: der · E: ejemplo · Q: enunciado · P: paso · A: resultado · X: consigna · I: ejercicio || solución · DIV: 128:2|243:3
+const parseNotes=txt=>{const out=[];let ap,sec,blk;
+ for(const raw of txt.split('\n')){const l=raw.trim();if(!l)continue;
+  const m=l.match(/^(##|#|>|[A-Z]+:)\s*(.*)$/);if(!m)continue;const k=m[1],v=m[2];
+  if(k==='#'){const [id,unit,title]=v.split('|').map(s=>s.trim());ap={id,unit,title,intro:'',secs:[]};out.push(ap);continue}
+  if(k==='>'){ap.intro=v;continue}
+  if(k==='##'){sec={t:v,parts:[]};ap.secs.push(sec);blk=null;continue}
+  const P=sec.parts,last=P[P.length-1];
+  if(k==='T:')P.push({k:'t',v});
+  else if(k==='H:')P.push({k:'h',v});
+  else if(k==='R:'){const r=v.split('::').map(s=>s.trim());if(last&&last.k==='r')last.rows.push(r);else P.push({k:'r',rows:[r]})}
+  else if(k==='E:'){blk={k:'e',t:v,q:'',steps:[],a:''};P.push(blk)}
+  else if(k==='Q:')blk.q=v;
+  else if(k==='P:')blk.steps.push(v);
+  else if(k==='A:')blk.a=v;
+  else if(k==='X:'){blk={k:'x',t:v,items:[]};P.push(blk)}
+  else if(k==='I:')blk.items.push(v.split('||').map(s=>s.trim()));
+  else if(k==='DIV:')P.push({k:'div',cols:v.split('|').map(c=>{const [n,d]=c.split(':');return{n:n.trim(),d:d.split(',').map(Number)}})});
+ }
+ return out};
+const tri=(a,b,c)=>{const lab=(t,x,y,anc)=>`<text x="${x}" y="${y}" text-anchor="${anc}" class="${t==='x'?'tx':''}">${esc(t)}</text>`;
+ return `<svg class="tri" viewBox="0 0 220 150" role="img" aria-label="Triángulo rectángulo con catetos ${esc(a)} y ${esc(b)} e hipotenusa ${esc(c)}"><path d="M40 125V20L190 125Z" fill="var(--card)" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M40 111h14v14" fill="none" stroke="var(--red)" stroke-width="2"/>${lab(a,32,78,'end')}${lab(b,115,146,'middle')}${lab(c,124,64,'start')}</svg>`};
+const fmt=s=>{let h=esc(s).replace(/\\\((.+?)\\\)/g,(m,t)=>'\\('+t.replace(/(\d),(?=\d|\\overset)/g,'$1{,}').replace(/\\frac/g,'\\dfrac')+'\\)');
+ return h.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\{tri:([^,}]+),([^,}]+),([^}]+)\}/g,(m,a,b,c)=>tri(a,b,c))};
+const L='abcdefghijklmnopqrstuvwxyz';
+const part=p=>{
+ if(p.k==='t')return `<p>${fmt(p.v)}</p>`;
+ if(p.k==='h')return `<h4 class="sh">${fmt(p.v)}</h4>`;
+ if(p.k==='r')return `<table class="rules"><tbody>${p.rows.map(r=>`<tr><th scope="row">${fmt(r[0])}</th><td>${fmt(r[1]||'')}</td></tr>`).join('')}</tbody></table>`;
+ if(p.k==='e'){const n=p.steps.length;return `<div class="ex" data-n="1"><p class="et">Ejemplo resuelto${p.t?' '+(/^\d/.test(p.t)?p.t:'· '+fmt(p.t)):''}</p>${p.q?`<div class="eq">${fmt(p.q)}</div>`:''}<ol class="ps">${p.steps.map((s,i)=>`<li${i?' hidden':''}>${fmt(s)}</li>`).join('')}</ol>${p.a?`<p class="ea"${n>1?' hidden':''}><b>Resultado final:</b> ${fmt(p.a)}</p>`:''}${n>1?`<div class="eb"><button type="button" class="btn sm" data-step>Siguiente paso <span>(1 de ${n})</span></button><button type="button" class="lnk" data-every>Ver todo el ejemplo</button></div>`:''}</div>`}
+ if(p.k==='x')return `<div class="px"><p class="pt">Para practicar</p>${p.t?`<p class="pc">${fmt(p.t)}</p>`:''}${p.items.length?`<ol class="its">${p.items.map((it,j)=>`<li><span class="il">${L[j]}.</span><div class="ie">${fmt(it[0])}</div><button type="button" class="sv" data-sol aria-expanded="false">Ver solución</button><div class="so" hidden>${fmt(it[1]||'')}</div></li>`).join('')}</ol><button type="button" class="lnk" data-sols>Mostrar todas las soluciones</button>`:''}</div>`;
+ if(p.k==='div')return `<div class="scroll"><table class="dv"><thead><tr><th scope="col">N.º</th>${p.cols.map(c=>`<th scope="col">${esc(c.n)}</th>`).join('')}</tr></thead><tbody>${[2,3,5,6,10].map(d=>`<tr><th scope="row">${d}</th>${p.cols.map(c=>`<td><input type="checkbox" aria-label="${esc(c.n)} divisible por ${d}" data-dv="${c.d.includes(d)?1:0}"></td>`).join('')}</tr>`).join('')}</tbody></table></div><div class="eb"><button type="button" class="btn sm" data-dvc>Corregir</button><button type="button" class="lnk" data-dvs>Mostrar respuestas</button><span class="dvr" role="status"></span></div>`;
+ return ''};
+let curNote=store.get('mate-apunte')||'';
+const notesBody=y=>{const N=y.notes,a=N.find(n=>n.id===curNote)||N[0],done=store.get('mate-ap-'+a.id)||[],pct=Math.round(done.length/a.secs.length*100);
+ return `<div class="nl" role="group" aria-label="Elegí el apunte">${N.map(n=>{const d=(store.get('mate-ap-'+n.id)||[]).length;return `<button type="button" data-note="${n.id}" aria-pressed="${n===a}"><small>${esc(n.unit)}</small><b>${esc(n.title)}</b><span>${n.secs.length} temas${d?` · ${d} repasado${d>1?'s':''}`:''}</span></button>`}).join('')}</div>
+ <article class="note"><header class="nh"><p class="hand">Material de apoyo · ${esc(y.name)}</p><h3>${esc(a.title)}</h3><p>${fmt(a.intro)}</p><div aria-hidden="true" class="prog"><i style="width:${pct}%"></i></div><div class="nbar"><span>Repasaste ${done.length} de ${a.secs.length} temas</span><button type="button" class="lnk" data-open="1">Abrir todos</button><button type="button" class="lnk" data-open="0">Cerrar todos</button></div></header>
+ ${a.secs.map((s,i)=>`<details class="sec"${i===0?' open':''}><summary><span class="sn">${i+1}</span><span class="st">${fmt(s.t)}</span>${done.includes(i)?'<span class="ok">✓ repasado</span>':''}</summary><div class="sb">${s.parts.map(part).join('')}<label class="mk"><input type="checkbox" data-sec="${i}" data-ap="${a.id}"${done.includes(i)?' checked':''}> Ya repasé este tema</label></div></details>`).join('')}</article>`};
+const mathify=el=>{if(window.renderMathInElement)try{renderMathInElement(el,{delimiters:[{left:'\\(',right:'\\)',display:false}],throwOnError:false})}catch(e){}};
+const notesClick=e=>{const t=e.target.closest('button');if(!t)return false;
+ if(t.dataset.model){curEx=t.dataset.model;store.set('mate-modelo',curEx);render();const b=panel.querySelector(`[data-model="${curEx}"]`);if(b)b.focus();return true}
+ if(t.hasAttribute('data-reset')){const f=t.closest('form');f.reset();f.classList.remove('done');f.querySelectorAll('fieldset.q').forEach(q=>{q.classList.remove('right','wrong');q.querySelector('.exp').hidden=true;q.querySelectorAll('label').forEach(l=>l.classList.remove('isok'));q.querySelectorAll('td').forEach(t=>t.className='')});f.querySelector('.score').textContent='';f.scrollIntoView({block:'start'});return true}
+ if(t.dataset.note){curNote=t.dataset.note;store.set('mate-apunte',curNote);render();const b=panel.querySelector(`[data-note="${curNote}"]`);if(b)b.focus();return true}
+ if(t.hasAttribute('data-step')||t.hasAttribute('data-every')){const ex=t.closest('.ex'),li=[...ex.querySelectorAll('.ps li')];const n=t.hasAttribute('data-every')?li.length:Math.min(li.length,+ex.dataset.n+1);ex.dataset.n=n;li.forEach((x,i)=>x.hidden=i>=n);const done=n>=li.length;const a=ex.querySelector('.ea');if(a)a.hidden=!done;if(done)ex.querySelector('.eb').remove();else ex.querySelector('[data-step] span').textContent=`(${n} de ${li.length})`;return true}
+ if(t.hasAttribute('data-sol')){const s=t.nextElementSibling,o=s.hidden;s.hidden=!o;t.setAttribute('aria-expanded',String(o));t.textContent=o?'Ocultar':'Ver solución';return true}
+ if(t.hasAttribute('data-sols')){const px=t.closest('.px'),show=t.textContent.startsWith('Mostrar');px.querySelectorAll('[data-sol]').forEach(b=>{b.nextElementSibling.hidden=!show;b.setAttribute('aria-expanded',String(show));b.textContent=show?'Ocultar':'Ver solución'});t.textContent=show?'Ocultar todas las soluciones':'Mostrar todas las soluciones';return true}
+ if(t.dataset.open){const o=t.dataset.open==='1';panel.querySelectorAll('details.sec').forEach(d=>d.open=o);return true}
+ if(t.hasAttribute('data-dvc')||t.hasAttribute('data-dvs')){const box=t.closest('.eb').previousElementSibling;let ok=0,all=0;box.querySelectorAll('[data-dv]').forEach(c=>{const want=c.dataset.dv==='1';if(t.hasAttribute('data-dvs'))c.checked=want;all++;const good=c.checked===want;if(good)ok++;c.parentElement.className=t.hasAttribute('data-dvs')?(want?'ok':''):(good?(want?'ok':''):'bad')});t.closest('.eb').querySelector('.dvr').textContent=t.hasAttribute('data-dvs')?'Estas son las respuestas correctas.':(ok===all?'¡Perfecto! Todo bien.':`Tenés ${ok} de ${all} casilleros bien. Revisá los marcados en rojo.`);return true}
+ return false};
+
+// ---- Modelos de examen (window.EX2): % id | título · @ tema · ? pregunta · + correcta · - incorrecta · = resolución ----
+const parseExams=txt=>{const out=[];let m,sec,q;
+ for(const raw of txt.split('\n')){const l=raw.trim();if(!l)continue;const k=l[0],v=l.slice(1).trim();
+  if(k==='%'){const [id,title]=v.split('|').map(s=>s.trim());m={id,title,secs:[]};out.push(m)}
+  else if(k==='@'){sec={t:v,qs:[]};m.secs.push(sec)}
+  else if(k==='?'){q={q:v,opts:[],exp:''};sec.qs.push(q)}
+  else if(k==='#'){q={q:v,opts:[],table:null,exp:''};sec.qs.push(q)}
+  else if(k==='T')q.table=v.split('|').map(c=>{const [n,d]=c.split(':');return{n:n.trim(),d:d.split(',').map(Number)}});
+  else if(k==='+'||k==='-')q.opts.push({v,ok:k==='+'});
+  else if(k==='=')q.exp=v}
+ out.forEach(m=>{let n=0;m.secs.forEach(s=>s.qs.forEach(q=>{n++;let h=0;for(const c of m.id+n)h=(h*31+c.charCodeAt(0))>>>0;const o=q.opts;for(let i=o.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[o[i],o[j]]=[o[j],o[i]]}}));m.n=n});
+ return out};
+let curEx=store.get('mate-modelo')||'';
+const examBody=y=>{const E=y.exams,m=E.find(e=>e.id===curEx)||E[0];let n=0;
+ return `<div class="warn"><b>Importante:</b> estos modelos son para practicar. El examen de la mesa puede ser distinto: pueden cambiar los ejercicios, la cantidad y la forma de preguntar. En la mesa vas a tener que escribir todos los procedimientos, no solo elegir la respuesta.</div>
+ <div class="nl" role="group" aria-label="Elegí el modelo">${E.map(e=>{const b=store.get('mate-nota-'+e.id);return `<button type="button" data-model="${e.id}" aria-pressed="${e===m}"><small>${esc(y.name)}</small><b>${esc(e.title)}</b><span>${e.n} preguntas${b!=null?` · mejor resultado ${b} de ${e.n}`:''}</span></button>`}).join('')}</div>
+ <form class="exam" data-exam="${m.id}" novalidate><header class="nh"><p class="hand">Simulá la mesa</p><h3>${esc(m.title)}</h3><p>Resolvé cada ejercicio en una hoja, como en la mesa, y después marcá la opción que te dio. Cuando termines, tocá <b>Corregir</b>.</p></header>
+ ${m.secs.map(s=>`<section class="es"><h4 class="sh">${fmt(s.t)}</h4>${s.qs.map(q=>{n++;const nm=m.id+'-'+n;if(q.table)return `<fieldset class="q qt"><legend><span class="il">${n}.</span> <span class="ie">${fmt(q.q)}</span></legend><div class="scroll" style="margin-top:12px"><table class="dv"><thead><tr><th scope="col">N.º</th>${q.table.map(c=>`<th scope="col">${esc(c.n)}</th>`).join('')}</tr></thead><tbody>${[2,3,5,6,10].map(d=>`<tr><th scope="row">${d}</th>${q.table.map(c=>`<td><input type="checkbox" aria-label="${esc(c.n)} divisible por ${d}" data-dv="${c.d.includes(d)?1:0}"></td>`).join('')}</tr>`).join('')}</tbody></table></div><div class="exp" hidden><b>Respuesta correcta:</b> ${q.table.map(c=>esc(c.n)+': '+c.d.join(', ')).join(' · ')}${q.exp?`<br>${fmt(q.exp)}`:''}</div></fieldset>`;return `<fieldset class="q"><legend><span class="il">${n}.</span> <span class="ie">${fmt(q.q)}</span></legend><div class="opts">${q.opts.map((o,j)=>`<label><input type="radio" name="${nm}" value="${j}" data-ok="${o.ok?1:0}"><span>${fmt(o.v)}</span></label>`).join('')}</div><div class="exp" hidden><b>Respuesta correcta:</b> ${fmt(q.opts.find(o=>o.ok).v)}${q.exp?`<br>${fmt(q.exp)}`:''}</div></fieldset>`}).join('')}</section>`).join('')}
+ <div class="eb"><button type="submit" class="btn sm">Corregir</button><button type="button" class="lnk" data-reset>Empezar de nuevo</button></div><p class="score" role="status" tabindex="-1"></p></form>`};
+const examSubmit=e=>{const f=e.target.closest('form.exam');if(!f)return false;e.preventDefault();const qs=[...f.querySelectorAll('fieldset.q')];let ok=0,blank=0;
+ qs.forEach(q=>{if(q.classList.contains('qt')){const ins=[...q.querySelectorAll('[data-dv]')];let good=true;ins.forEach(i=>{const w=i.dataset.dv==='1',g=i.checked===w;if(!g)good=false;i.parentElement.className=g?(w?'ok':''):'bad'});q.classList.remove('right','wrong');if(!ins.some(i=>i.checked))blank++;else if(good)ok++;q.classList.add(good&&ins.some(i=>i.checked)?'right':'wrong');q.querySelector('.exp').hidden=false;return}const c=q.querySelector('input:checked');q.classList.remove('right','wrong');q.querySelectorAll('label').forEach(l=>l.classList.toggle('isok',l.querySelector('input').dataset.ok==='1'));
+  if(!c){blank++;q.classList.add('wrong')}else if(c.dataset.ok==='1'){ok++;q.classList.add('right')}else q.classList.add('wrong');q.querySelector('.exp').hidden=false});
+ f.classList.add('done');const id=f.dataset.exam,b=store.get('mate-nota-'+id);if(b==null||ok>b)store.set('mate-nota-'+id,ok);
+ const pct=ok/qs.length,s=f.querySelector('.score');s.textContent=`Tuviste ${ok} de ${qs.length} bien${blank?` (${blank} sin responder)`:''}. ${pct>=.7?'¡Muy bien! Estás bien preparado para la mesa.':pct>=.4?'Vas bien. Repasá los temas de las preguntas en rojo y volvé a intentarlo.':'Conviene que repases los temas en la pestaña Aprendé y practicá antes de volver a intentarlo.'}`;s.focus();return true};
+const notesChange=e=>{const c=e.target;if(c.matches('[data-dv]'))return true;if(!c.matches('[data-sec]'))return false;
+ const k='mate-ap-'+c.dataset.ap,i=+c.dataset.sec;let d=store.get(k)||[];d=c.checked?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set(k,d);
+ const sum=c.closest('details').querySelector('summary'),ok=sum.querySelector('.ok');if(c.checked&&!ok)sum.insertAdjacentHTML('beforeend','<span class="ok">✓ repasado</span>');if(!c.checked&&ok)ok.remove();
+ const n=panel.querySelectorAll('details.sec').length;panel.querySelector('.nh .prog i').style.width=Math.round(d.length/n*100)+'%';panel.querySelector('.nbar span').textContent=`Repasaste ${d.length} de ${n} temas`;
+ const chip=panel.querySelector(`[data-note="${c.dataset.ap}"] span`);if(chip)chip.textContent=`${n} temas${d.length?` · ${d.length} repasado${d.length>1?'s':''}`:''}`;return true};
+window.NOTES={parse:parseNotes,body:notesBody,parseExams,exams:examBody,submit:examSubmit,click:notesClick,change:notesChange,mathify,init(o){panel=o.panel;render=o.render;window.__km=()=>mathify(panel);panel.addEventListener('submit',examSubmit)}};
+})();

@@ -1,0 +1,488 @@
+// Modelos de examen de 2.º año (formato explicado en notes.js; # pregunta + T 738:2,3,6|... = cuadro de divisibilidad)
+window.EX2=String.raw`
+% m1 | Modelo 1
+@ Números naturales
+? ¿Cuáles son el D.C.M. y el M.C.M. de 20 y 32?
++ D.C.M. 4 y M.C.M. 160
+- D.C.M. 2 y M.C.M. 160
+- D.C.M. 4 y M.C.M. 640
+- D.C.M. 8 y M.C.M. 80
+= \(20 = 2^2\cdot 5\) y \(32 = 2^5\). D.C.M.: \(2^2 = 4\). M.C.M.: \(2^5\cdot 5 = 160\).
+# Marcá si cada número es divisible por 2, 3, 5, 6 y/o 10.
+T 738:2,3,6|415:5|960:2,3,5,6,10
+= 738 es par y sus cifras suman 18; 415 termina en 5 y sus cifras suman 10; 960 termina en 0 y sus cifras suman 15.
+? ¿El número 4251 es divisible por 2? ¿Y por 3? Elegí la respuesta bien justificada.
++ No es divisible por 2 porque termina en 1 (no es par), y sí es divisible por 3 porque sus cifras suman 12, que es múltiplo de 3.
+- Es divisible por 2 y por 3 porque sus cifras suman 12.
+- No es divisible por 2 ni por 3 porque termina en 1.
+- Es divisible por 2 porque tiene cuatro cifras, y no por 3 porque termina en 1.
+= Criterio del 2: termina en 0, 2, 4, 6 u 8. Criterio del 3: \(4 + 2 + 5 + 1 = 12\), múltiplo de 3.
+? ¿Cuál de estos números es divisible por 2, por 3 y por 5 a la vez?
++ 840
+- 735
+- 452
+- 625
+= 840 termina en 0 (es divisible por 2 y por 5) y \(8 + 4 + 0 = 12\) es múltiplo de 3.
+? \(300 - 5^2\cdot 6 + 72 : 8 + \sqrt[3]{64} =\)
++ \(163\)
+- \(159\)
+- \(1\,659\)
+- \(175\)
+= \(300 - 25\cdot 6 + 72 : 8 + 4 = 300 - 150 + 9 + 4 = 163\)
+@ Números enteros
+? Sofía debe $1.900. Cobra 3 sueldos de $1.500 cada uno, con un descuento de $80 por cada uno. Compra unas zapatillas de $2.300. ¿Cuánto dinero tiene al final?
++ Le quedan $60 a favor.
+- Queda debiendo $60.
+- Le quedan $220 a favor.
+- Queda debiendo $4.540.
+= \(-1900 + 3\cdot 1500 - 3\cdot 80 - 2300 = -1900 + 4500 - 240 - 2300 = 60\)
+? \(\sqrt[3]{-27}\cdot\sqrt[3]{-8} + \left[(-2)^3\right]^2 : \left[(-2)^3\right] + 12\cdot 5 : 10 =\)
++ \(4\)
+- \(20\)
+- \(-4\)
+- \(-20\)
+= \((-3)\cdot(-2) + (-2)^6 : (-2)^3 + 6 = 6 + 64 : (-8) + 6 = 6 - 8 + 6 = 4\)
+? \(\sqrt[6]{(-3)^4\cdot(-3)^2} =\)
++ \(3\)
+- \(-3\)
+- \(9\)
+- No existe en los enteros.
+= \((-3)^4\cdot(-3)^2 = (-3)^6\), y \(\sqrt[6]{(-3)^6} = 3\) (índice par: el resultado es positivo).
+@ Ecuaciones en Z
+? El triple de un número, aumentado en 8, es igual al doble del siguiente de ese número. ¿Cuál es el número?
++ \(-6\)
+- \(6\)
+- \(-7\)
+- \(10\)
+= \(3x + 8 = 2\cdot(x + 1)\), entonces \(3x + 8 = 2x + 2\) y \(x = -6\)
+? \(-3\cdot(x + 4) = 2\cdot(x - 1) - 15\)
++ \(x = 1\)
+- \(x = -1\)
+- \(x = 5\)
+- \(x = -5\)
+= \(-3x - 12 = 2x - 17\), entonces \(-5x = -5\) y \(x = 1\)
+? \(\sqrt{x + 20} - 3 = 4\)
++ \(x = 29\)
+- \(x = 69\)
+- \(x = -19\)
+- \(x = 1\)
+= \(\sqrt{x + 20} = 7\), entonces \(x + 20 = 49\) y \(x = 29\)
+? \((x - 1)^2 + 4 = 4^2\cdot(-3)^0 + \sqrt{16}\)
++ \(x = 5\) o \(x = -3\)
+- \(x = 5\)
+- \(x = 3\) o \(x = -5\)
+- \(x = 17\) o \(x = -15\)
+= \((x - 1)^2 + 4 = 16 + 4\), entonces \((x - 1)^2 = 16\): \(x - 1 = 4\) o \(x - 1 = -4\)
+@ Números racionales I
+? ¿Cuál es la fracción correspondiente a \(0,2\overset{\frown}{7}\)?
++ \(\frac{5}{18}\)
+- \(\frac{3}{11}\)
+- \(\frac{3}{10}\)
+- \(\frac{25}{99}\)
+= Periódica mixta: \(\frac{27 - 2}{90} = \frac{25}{90} = \frac{5}{18}\)
+? \(\frac{2}{7} = 0,285714\ldots\) Su aproximación por truncamiento a los décimos y por redondeo a los centésimos son:
++ \(0,2\) y \(0,29\)
+- \(0,3\) y \(0,28\)
+- \(0,2\) y \(0,28\)
+- \(0,3\) y \(0,29\)
+= Truncar a los décimos: \(0,2\). Redondear a los centésimos: la tercera cifra es 5, entonces \(0,28\) sube a \(0,29\).
+? \(\frac{0,0006\cdot 5\,000\,000}{0,00002\cdot 600\,000} =\)
++ \(2,5\cdot 10^2\)
+- \(2,5\cdot 10^3\)
+- \(4\cdot 10^{-3}\)
+- \(2,5\cdot 10^{-2}\)
+= \(\frac{6\cdot 10^{-4}\cdot 5\cdot 10^6}{2\cdot 10^{-5}\cdot 6\cdot 10^5} = \frac{30\cdot 10^2}{12\cdot 10^0} = 2,5\cdot 10^2\)
+? ¿Cuál de estas listas está ordenada de menor a mayor?
++ \(-\frac{3}{2} < -1,2 < -\frac{1}{3} < 0,25 < \frac{2}{5}\)
+- \(-1,2 < -\frac{3}{2} < -\frac{1}{3} < 0,25 < \frac{2}{5}\)
+- \(-\frac{1}{3} < -1,2 < -\frac{3}{2} < 0,25 < \frac{2}{5}\)
+- \(-\frac{3}{2} < -1,2 < -\frac{1}{3} < \frac{2}{5} < 0,25\)
+= En decimales: \(-1,5 < -1,2 < -0,33\ldots < 0,25 < 0,4\)
+@ Números racionales II
+? \(\left(0,5 - \left(\frac{1}{2}\right)^2\right)\cdot\frac{8}{3} + \sqrt{\frac{25}{36}} : \frac{5}{12} =\)
++ \(\frac{8}{3}\)
+- \(\frac{7}{3}\)
+- \(\frac{13}{6}\)
+- \(\frac{1}{3}\)
+= \(\frac{1}{4}\cdot\frac{8}{3} + \frac{5}{6} : \frac{5}{12} = \frac{2}{3} + 2 = \frac{8}{3}\)
+? \(\left(\frac{3}{5}\right)^4\cdot\left(\frac{3}{5}\right)^{-2} : \left(\frac{5}{3}\right)^{-1} =\)
++ \(\frac{3}{5}\)
+- \(\frac{5}{3}\)
+- \(\frac{27}{125}\)
+- \(\frac{9}{25}\)
+= \(\left(\frac{5}{3}\right)^{-1} = \left(\frac{3}{5}\right)^1\). Exponentes: \(4 - 2 - 1 = 1\)
+? \(\sqrt[3]{\frac{5}{12}}\cdot\sqrt[3]{\frac{25}{18}} + \sqrt[3]{\frac{1}{216}} =\)
++ \(1\)
+- \(\frac{5}{6}\)
+- \(\frac{2}{3}\)
+- \(\frac{31}{36}\)
+= \(\frac{5}{12}\cdot\frac{25}{18} = \frac{125}{216}\), su raíz cúbica es \(\frac{5}{6}\); y \(\frac{5}{6} + \frac{1}{6} = 1\)
+@ Ecuaciones con racionales
+? \(\frac{2}{5}x - \frac{1}{2} = \frac{1}{10}x + 1\)
++ \(x = 5\)
+- \(x = -5\)
+- \(x = \frac{1}{5}\)
+- \(x = \frac{5}{3}\)
+= \(\frac{2}{5}x - \frac{1}{10}x = 1 + \frac{1}{2}\), entonces \(\frac{3}{10}x = \frac{3}{2}\) y \(x = 5\)
+? \(\sqrt{\frac{3}{4}x + 1} = \frac{1}{2}\)
++ \(x = -1\)
+- \(x = 1\)
+- \(x = -\frac{2}{3}\)
+- \(x = -\frac{4}{3}\)
+= \(\frac{3}{4}x + 1 = \frac{1}{4}\), entonces \(\frac{3}{4}x = -\frac{3}{4}\) y \(x = -1\)
+? \(\frac{1}{3}x + \sqrt[3]{-\frac{8}{27}} = -\frac{1}{6}\)
++ \(x = \frac{3}{2}\)
+- \(x = -\frac{5}{2}\)
+- \(x = \frac{1}{6}\)
+- \(x = -\frac{3}{2}\)
+= \(\frac{1}{3}x - \frac{2}{3} = -\frac{1}{6}\), entonces \(\frac{1}{3}x = \frac{1}{2}\) y \(x = \frac{3}{2}\)
+? \(9x^2 - \left(-\frac{1}{4}\right) = \frac{1}{2}\)
++ \(x_1 = \frac{1}{6}\), \(x_2 = -\frac{1}{6}\)
+- \(x = \frac{1}{6}\)
+- \(x_1 = \frac{1}{36}\), \(x_2 = -\frac{1}{36}\)
+- \(x_1 = \frac{1}{2}\), \(x_2 = -\frac{1}{2}\)
+= \(9x^2 = \frac{1}{4}\), \(x^2 = \frac{1}{36}\), entonces \(x = \pm\frac{1}{6}\)
+@ Teorema de Pitágoras
+? Los catetos de un triángulo rectángulo miden 12 cm y 35 cm. ¿Cuánto mide la hipotenusa? {tri:12,35,x}
++ 37 cm
+- 47 cm
+- 23 cm
+- 33 cm
+= \(\sqrt{12^2 + 35^2} = \sqrt{144 + 1225} = \sqrt{1369} = 37\)
+? La hipotenusa mide 26 cm y un cateto 10 cm. ¿Cuánto mide el otro cateto? {tri:10,x,26}
++ 24 cm
+- 16 cm
+- 36 cm
+- 28 cm
+= \(\sqrt{26^2 - 10^2} = \sqrt{676 - 100} = \sqrt{576} = 24\)
+? Una rampa sube 9 m de altura a lo largo de 40 m de distancia horizontal. ¿Cuánto mide la rampa? {tri:9 m,40 m,x}
++ 41 m
+- 49 m
+- 31 m
+- 39 m
+= \(\sqrt{9^2 + 40^2} = \sqrt{81 + 1600} = \sqrt{1681} = 41\)
+
+% m2 | Modelo 2
+@ Números naturales
+? ¿Cuáles son el D.C.M. y el M.C.M. de 36 y 54?
++ D.C.M. 18 y M.C.M. 108
+- D.C.M. 6 y M.C.M. 108
+- D.C.M. 18 y M.C.M. 1.944
+- D.C.M. 9 y M.C.M. 216
+= \(36 = 2^2\cdot 3^2\) y \(54 = 2\cdot 3^3\). D.C.M.: \(2\cdot 3^2 = 18\). M.C.M.: \(2^2\cdot 3^3 = 108\).
+# Marcá si cada número es divisible por 2, 3, 5, 6 y/o 10.
+T 534:2,3,6|725:5|810:2,3,5,6,10
+= 534 es par y sus cifras suman 12; 725 termina en 5 y sus cifras suman 14; 810 termina en 0 y sus cifras suman 9.
+? ¿El número 7316 es divisible por 2? ¿Y por 3? Elegí la respuesta bien justificada.
++ Sí es divisible por 2 porque termina en 6 (es par), y no es divisible por 3 porque sus cifras suman 17, que no es múltiplo de 3.
+- Es divisible por 2 y por 3 porque es par.
+- No es divisible por 2 porque empieza con 7, y sí por 3 porque sus cifras suman 17.
+- Es divisible por 2 porque sus cifras suman 17, y no por 3 porque termina en 6.
+= Criterio del 2: termina en 6, es par. Criterio del 3: \(7 + 3 + 1 + 6 = 17\), que no es múltiplo de 3.
+? ¿Cuál de estos números es divisible por 6 pero no por 5?
++ 714
+- 930
+- 621
+- 545
+= 714 es par y \(7 + 1 + 4 = 12\) es múltiplo de 3 (divisible por 6); termina en 4, así que no es divisible por 5.
+? \((90 - 30) : 12 + 2^4 - \sqrt{49} =\)
++ \(14\)
+- \(28\)
+- \(0\)
+- \(22\)
+= \(60 : 12 + 16 - 7 = 5 + 16 - 7 = 14\)
+@ Números enteros
+? Un buzo está a 25 m bajo el nivel del mar. Desciende 3 m por minuto durante 4 minutos y luego asciende 5 m por minuto durante 6 minutos. ¿Dónde queda?
++ A 7 m bajo el nivel del mar.
+- A 7 m sobre el nivel del mar.
+- A 13 m bajo el nivel del mar.
+- A 67 m bajo el nivel del mar.
+= \(-25 - 3\cdot 4 + 5\cdot 6 = -25 - 12 + 30 = -7\)
+? \(\sqrt[3]{-125}\cdot\sqrt[3]{-1} + \left[(-3)^2\right]^3 : \left[(-3)^2\right]^2 + 20\cdot 3 : 12 =\)
++ \(19\)
+- \(9\)
+- \(-1\)
+- \(24\)
+= \((-5)\cdot(-1) + (-3)^6 : (-3)^4 + 5 = 5 + 9 + 5 = 19\)
+? \(\sqrt[5]{(-2)^7\cdot(-2)^3} =\)
++ \(4\)
+- \(-4\)
+- \(-32\)
+- \(32\)
+= \((-2)^7\cdot(-2)^3 = (-2)^{10}\), y \(\sqrt[5]{(-2)^{10}} = (-2)^2 = 4\)
+@ Ecuaciones en Z
+? El cuádruple de la edad que tenía Tomás hace 2 años es igual al triple de la que tendrá dentro de 5 años. ¿Qué edad tiene hoy?
++ 23 años
+- 7 años
+- 13 años
+- 17 años
+= \(4\cdot(x - 2) = 3\cdot(x + 5)\), entonces \(4x - 8 = 3x + 15\) y \(x = 23\)
+? \(4\cdot(x - 3) = -2\cdot(x + 9)\)
++ \(x = -1\)
+- \(x = 1\)
+- \(x = -5\)
+- \(x = 5\)
+= \(4x - 12 = -2x - 18\), entonces \(6x = -6\) y \(x = -1\)
+? \(\sqrt{x - 7} + 2 = 6\)
++ \(x = 23\)
+- \(x = 11\)
+- \(x = 15\)
+- \(x = 9\)
+= \(\sqrt{x - 7} = 4\), entonces \(x - 7 = 16\) y \(x = 23\)
+? \((x + 3)^2 - x^2 = 3\cdot(x + 9)\)
++ \(x = 6\)
+- \(x = 9\)
+- \(x = -6\)
+- \(x = 12\)
+= \(x^2 + 6x + 9 - x^2 = 3x + 27\), entonces \(3x = 18\) y \(x = 6\)
+@ Números racionales I
+? ¿Cuál es la fracción correspondiente a \(1,1\overset{\frown}{6}\)?
++ \(\frac{7}{6}\)
+- \(\frac{116}{99}\)
+- \(\frac{35}{33}\)
+- \(\frac{58}{45}\)
+= Periódica mixta: \(\frac{116 - 11}{90} = \frac{105}{90} = \frac{7}{6}\)
+? ¿Qué números completan las fracciones equivalentes \(\frac{4}{9} = \frac{\square}{36} = \frac{20}{\square}\)?
++ 16 y 45
+- 16 y 40
+- 13 y 45
+- 31 y 25
+= De 9 a 36 se multiplica por 4: \(4\cdot 4 = 16\). De 4 a 20 se multiplica por 5: \(9\cdot 5 = 45\).
+? \(\frac{(0,0005)^2\cdot 8\,000\,000}{0,0004} =\)
++ \(5\cdot 10^3\)
+- \(5\cdot 10^{-3}\)
+- \(2\cdot 10^3\)
+- \(5\cdot 10^4\)
+= \(\frac{25\cdot 10^{-8}\cdot 8\cdot 10^6}{4\cdot 10^{-4}} = \frac{200\cdot 10^{-2}}{4\cdot 10^{-4}} = 50\cdot 10^2 = 5\cdot 10^3\)
+? ¿Cuál es el menor de estos números?
++ \(-\frac{9}{5}\)
+- \(-\frac{7}{4}\)
+- \(-1,7\)
+- \(-\frac{5}{3}\)
+= En decimales: \(-1,8\), \(-1,75\), \(-1,7\) y \(-1,66\ldots\) Entre negativos, el menor es el de mayor valor absoluto.
+@ Números racionales II
+? \(1,2 : \left(\frac{2}{5}\right)^2 - \sqrt[3]{\frac{8}{125}}\cdot 0,5 =\)
++ \(\frac{73}{10}\)
+- \(\frac{77}{10}\)
+- \(\frac{13}{10}\)
+- \(\frac{37}{5}\)
+= \(\frac{6}{5} : \frac{4}{25} - \frac{2}{5}\cdot\frac{1}{2} = \frac{15}{2} - \frac{1}{5} = \frac{73}{10}\)
+? \(\left[\left(\frac{2}{3}\right)^2\right]^3\cdot\left(\frac{2}{3}\right)^{-5} : \left(\frac{3}{2}\right)^{-2} =\)
++ \(\frac{3}{2}\)
+- \(\frac{2}{3}\)
+- \(\frac{4}{9}\)
+- \(\frac{9}{4}\)
+= \(\left(\frac{3}{2}\right)^{-2} = \left(\frac{2}{3}\right)^2\). Exponentes: \(6 - 5 - 2 = -1\), y \(\left(\frac{2}{3}\right)^{-1} = \frac{3}{2}\)
+? \(\sqrt{\frac{9}{49}}\cdot\left(\frac{3}{7}\right)^2 : \sqrt[3]{\left(\frac{343}{27}\right)^{-1}} =\)
++ \(\frac{9}{49}\)
+- \(\frac{27}{343}\)
+- \(\frac{3}{7}\)
+- \(\frac{81}{2401}\)
+= \(\frac{3}{7}\cdot\frac{9}{49} : \frac{3}{7} = \frac{9}{49}\)
+@ Ecuaciones con racionales
+? \(0,7x + 1,3 = 0,2x - 0,2\)
++ \(x = -3\)
+- \(x = 3\)
+- \(x = -\frac{11}{5}\)
+- \(x = -0,3\)
+= \(0,5x = -1,5\), entonces \(x = -3\)
+? \(\sqrt{\frac{2}{3}x - 1} = \frac{1}{3}\)
++ \(x = \frac{5}{3}\)
+- \(x = -\frac{4}{3}\)
+- \(x = \frac{10}{9}\)
+- \(x = 2\)
+= \(\frac{2}{3}x - 1 = \frac{1}{9}\), entonces \(\frac{2}{3}x = \frac{10}{9}\) y \(x = \frac{5}{3}\)
+? \(\frac{3}{4}x + \sqrt[3]{-\frac{1}{64}} = \frac{1}{2}\)
++ \(x = 1\)
+- \(x = \frac{1}{3}\)
+- \(x = \frac{3}{4}\)
+- \(x = -1\)
+= \(\frac{3}{4}x - \frac{1}{4} = \frac{1}{2}\), entonces \(\frac{3}{4}x = \frac{3}{4}\) y \(x = 1\)
+? \(16x^2 - \left(-\frac{1}{9}\right) = \frac{5}{9}\)
++ \(x_1 = \frac{1}{6}\), \(x_2 = -\frac{1}{6}\)
+- \(x_1 = \frac{1}{36}\), \(x_2 = -\frac{1}{36}\)
+- \(x_1 = \frac{2}{3}\), \(x_2 = -\frac{2}{3}\)
+- \(x = \frac{1}{6}\)
+= \(16x^2 = \frac{4}{9}\), \(x^2 = \frac{1}{36}\), entonces \(x = \pm\frac{1}{6}\)
+@ Teorema de Pitágoras
+? Los catetos de un triángulo rectángulo miden 16 cm y 30 cm. ¿Cuánto mide la hipotenusa? {tri:16,30,x}
++ 34 cm
+- 46 cm
+- 14 cm
+- 26 cm
+= \(\sqrt{16^2 + 30^2} = \sqrt{256 + 900} = \sqrt{1156} = 34\)
+? La hipotenusa mide 41 cm y un cateto 40 cm. ¿Cuánto mide el otro cateto? {tri:40,x,41}
++ 9 cm
+- 1 cm
+- 57 cm
+- 11 cm
+= \(\sqrt{41^2 - 40^2} = \sqrt{1681 - 1600} = \sqrt{81} = 9\)
+? Una cancha rectangular mide 48 m de largo y 20 m de ancho. ¿Cuánto mide su diagonal? {tri:20 m,48 m,x}
++ 52 m
+- 68 m
+- 28 m
+- 44 m
+= \(\sqrt{48^2 + 20^2} = \sqrt{2304 + 400} = \sqrt{2704} = 52\)
+
+% m3 | Modelo 3
+@ Números naturales
+? ¿Cuáles son el D.C.M. y el M.C.M. de 45 y 60?
++ D.C.M. 15 y M.C.M. 180
+- D.C.M. 5 y M.C.M. 180
+- D.C.M. 15 y M.C.M. 2.700
+- D.C.M. 3 y M.C.M. 60
+= \(45 = 3^2\cdot 5\) y \(60 = 2^2\cdot 3\cdot 5\). D.C.M.: \(3\cdot 5 = 15\). M.C.M.: \(2^2\cdot 3^2\cdot 5 = 180\).
+# Marcá si cada número es divisible por 2, 3, 5, 6 y/o 10.
+T 456:2,3,6|845:5|390:2,3,5,6,10
+= 456 es par y sus cifras suman 15; 845 termina en 5 y sus cifras suman 17; 390 termina en 0 y sus cifras suman 12.
+? ¿El número 3120 es divisible por 2? ¿Y por 3? Elegí la respuesta bien justificada.
++ Sí es divisible por 2 porque termina en 0 (es par), y sí es divisible por 3 porque sus cifras suman 6, que es múltiplo de 3.
+- Es divisible por 2 porque termina en 0, pero no por 3 porque no termina en 3, 6 o 9.
+- No es divisible por 2 porque termina en 0, y sí por 3 porque sus cifras suman 6.
+- Es divisible por 3 porque empieza con 3, y por 2 porque tiene cifras pares.
+= Criterio del 2: termina en 0, es par. Criterio del 3: \(3 + 1 + 2 + 0 = 6\), múltiplo de 3.
+? ¿Qué se puede decir del número 7425?
++ Es divisible por 3 y por 5, pero no por 2.
+- Es divisible por 6.
+- Es divisible por 10.
+- No es divisible por 3.
+= Termina en 5 (divisible por 5, no es par) y \(7 + 4 + 2 + 5 = 18\) es múltiplo de 3.
+? \(4^3 : 8 + 5\cdot(12 - 9) - \sqrt{36} =\)
++ \(17\)
+- \(29\)
+- \(11\)
+- \(5\)
+= \(64 : 8 + 5\cdot 3 - 6 = 8 + 15 - 6 = 17\)
+@ Números enteros
+? Joaquín debe $2.200. Hace 4 depósitos de $700 cada uno, con un descuento de $25 por cada uno. Paga una mochila de $1.100. ¿Cuánto dinero tiene al final?
++ Queda debiendo $600.
+- Le quedan $600 a favor.
+- Queda debiendo $525.
+- Queda debiendo $700.
+= \(-2200 + 4\cdot 700 - 4\cdot 25 - 1100 = -2200 + 2800 - 100 - 1100 = -600\)
+? \(\sqrt[4]{(-3)^6\cdot(-3)^2} + \sqrt[3]{(-2)^9} =\)
++ \(1\)
+- \(17\)
+- \(-1\)
+- \(-17\)
+= \(\sqrt[4]{(-3)^8} = (-3)^2 = 9\) y \(\sqrt[3]{(-2)^9} = (-2)^3 = -8\); \(9 - 8 = 1\)
+? \(\left[(-5)^2\right]^3 : \left[(-5)^2\right]^2 =\)
++ \(25\)
+- \(-25\)
+- \(625\)
+- \(10\)
+= \((-5)^6 : (-5)^4 = (-5)^2 = 25\)
+@ Ecuaciones en Z
+? En una librería se vendieron 120 lápices, 80 lapiceras y 40 marcadores por un total de $152.000. La lapicera cuesta $300 más que el lápiz y el marcador $500 más que la lapicera. ¿Cuánto cuesta cada uno?
++ Lápiz $400, lapicera $700, marcador $1.200
+- Lápiz $400, lapicera $700, marcador $900
+- Lápiz $500, lapicera $800, marcador $1.300
+- Lápiz $300, lapicera $600, marcador $1.100
+= \(120x + 80\cdot(x + 300) + 40\cdot(x + 800) = 152000\), entonces \(240x + 56000 = 152000\) y \(x = 400\)
+? \(-2\cdot(3x - 5) = 4\cdot(x + 5)\)
++ \(x = -1\)
+- \(x = 1\)
+- \(x = -3\)
+- \(x = 3\)
+= \(-6x + 10 = 4x + 20\), entonces \(-10x = 10\) y \(x = -1\)
+? \((x - 2)^2 + 1 = 3^2\cdot(-4)^0 + \sqrt{64}\)
++ \(x = 6\) o \(x = -2\)
+- \(x = 6\)
+- \(x = 2\) o \(x = -6\)
+- \(x = 18\) o \(x = -14\)
+= \((x - 2)^2 + 1 = 9 + 8\), entonces \((x - 2)^2 = 16\): \(x - 2 = 4\) o \(x - 2 = -4\)
+? \(\sqrt{x + 11} - 8 = -5\)
++ \(x = -2\)
+- \(x = 2\)
+- \(x = 158\)
+- \(x = -8\)
+= \(\sqrt{x + 11} = 3\), entonces \(x + 11 = 9\) y \(x = -2\)
+@ Números racionales I
+? ¿Cuál es la fracción que corresponde a \(3,25\)?
++ \(\frac{13}{4}\)
+- \(\frac{65}{4}\)
+- \(\frac{13}{40}\)
+- \(\frac{325}{99}\)
+= Exacta: \(\frac{325}{100} = \frac{13}{4}\) (simplificando entre 25)
+? \(\frac{4}{7} = 0,571428\ldots\) Su aproximación por truncamiento a los décimos y por redondeo a los centésimos son:
++ \(0,5\) y \(0,57\)
+- \(0,6\) y \(0,57\)
+- \(0,5\) y \(0,58\)
+- \(0,6\) y \(0,58\)
+= Truncar a los décimos: \(0,5\). Redondear a los centésimos: la tercera cifra es 1 (menor que 5), queda \(0,57\).
+? \(\frac{36\,000\,000\cdot 0,00005}{0,0003\cdot 2\,000} =\)
++ \(3\cdot 10^3\)
+- \(3\cdot 10^2\)
+- \(3\cdot 10^{-3}\)
+- \(3,3\cdot 10^{-4}\)
+= \(\frac{3,6\cdot 10^7\cdot 5\cdot 10^{-5}}{3\cdot 10^{-4}\cdot 2\cdot 10^3} = \frac{18\cdot 10^2}{6\cdot 10^{-1}} = 3\cdot 10^3\)
+? ¿Cuál de estas listas está ordenada de menor a mayor?
++ \(-2,5 < -\frac{9}{4} < -0,3 < \frac{1}{5} < 0,6 < \frac{2}{3}\)
+- \(-\frac{9}{4} < -2,5 < -0,3 < \frac{1}{5} < 0,6 < \frac{2}{3}\)
+- \(-2,5 < -\frac{9}{4} < -0,3 < \frac{1}{5} < \frac{2}{3} < 0,6\)
+- \(-0,3 < -\frac{9}{4} < -2,5 < \frac{1}{5} < 0,6 < \frac{2}{3}\)
+= En decimales: \(-2,5 < -2,25 < -0,3 < 0,2 < 0,6 < 0,66\ldots\)
+@ Números racionales II
+? \(\left(-\frac{1}{2}\right)^{-2} - 1,5 : 0,5 + \sqrt{\frac{16}{9}}\cdot 0,75 =\)
++ \(2\)
+- \(-6\)
+- \(4\)
+- \(0\)
+= \((-2)^2 - 3 + \frac{4}{3}\cdot\frac{3}{4} = 4 - 3 + 1 = 2\)
+? \(\left(\frac{5}{2}\right)^{-3}\cdot\left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^0 =\)
++ \(\frac{4}{25}\)
+- \(\frac{25}{4}\)
+- \(\frac{2}{5}\)
+- \(\frac{8}{125}\)
+= \(\left(\frac{5}{2}\right)^{-3} = \left(\frac{2}{5}\right)^3\). Exponentes: \(3 - 1 - 0 = 2\), y \(\left(\frac{2}{5}\right)^2 = \frac{4}{25}\)
+? \(\sqrt[3]{\frac{5}{4}}\cdot\sqrt[3]{\frac{25}{2}} - \sqrt{\frac{9}{4}} =\)
++ \(1\)
+- \(4\)
+- \(\frac{5}{2}\)
+- \(2\)
+= \(\frac{5}{4}\cdot\frac{25}{2} = \frac{125}{8}\), su raíz cúbica es \(\frac{5}{2}\); y \(\frac{5}{2} - \frac{3}{2} = 1\)
+@ Ecuaciones con racionales
+? \(\frac{5}{6}x + \frac{1}{3} = \frac{1}{2}x - 1\)
++ \(x = -4\)
+- \(x = 4\)
+- \(x = -1\)
+- \(x = -\frac{4}{9}\)
+= \(\frac{5}{6}x - \frac{1}{2}x = -1 - \frac{1}{3}\), entonces \(\frac{1}{3}x = -\frac{4}{3}\) y \(x = -4\)
+? \(0,4x - 0,1 = (-0,3)^2 + 0,\overset{\frown}{3}\)
++ \(x = \frac{157}{120}\)
+- \(x = \frac{49}{40}\)
+- \(x = \frac{127}{120}\)
+- \(x = \frac{157}{300}\)
+= \(0,\overset{\frown}{3} = \frac{1}{3}\). \(0,4x = 0,09 + \frac{1}{3} + 0,1 = \frac{157}{300}\), entonces \(x = \frac{157}{300} : \frac{2}{5} = \frac{157}{120}\)
+? \(\sqrt{\frac{1}{5}x + 3} = 2\)
++ \(x = 5\)
+- \(x = -5\)
+- \(x = \frac{1}{5}\)
+- \(x = 35\)
+= \(\frac{1}{5}x + 3 = 4\), entonces \(\frac{1}{5}x = 1\) y \(x = 5\)
+? \(25x^2 - \left(-\frac{1}{16}\right) = \frac{1}{8}\)
++ \(x_1 = \frac{1}{20}\), \(x_2 = -\frac{1}{20}\)
+- \(x_1 = \frac{1}{4}\), \(x_2 = -\frac{1}{4}\)
+- \(x_1 = \frac{1}{400}\), \(x_2 = -\frac{1}{400}\)
+- \(x = \frac{1}{20}\)
+= \(25x^2 = \frac{1}{16}\), \(x^2 = \frac{1}{400}\), entonces \(x = \pm\frac{1}{20}\)
+@ Teorema de Pitágoras
+? Los catetos de un triángulo rectángulo miden 7 cm y 24 cm. ¿Cuánto mide la hipotenusa? {tri:7,24,x}
++ 25 cm
+- 31 cm
+- 17 cm
+- 23 cm
+= \(\sqrt{7^2 + 24^2} = \sqrt{49 + 576} = \sqrt{625} = 25\)
+? La hipotenusa mide 61 cm y un cateto 11 cm. ¿Cuánto mide el otro cateto? {tri:11,x,61}
++ 60 cm
+- 50 cm
+- 62 cm
+- 72 cm
+= \(\sqrt{61^2 - 11^2} = \sqrt{3721 - 121} = \sqrt{3600} = 60\)
+? Un cable de 26 m va desde la punta de un poste de 24 m hasta el suelo. ¿A qué distancia del pie del poste está atado? {tri:24 m,x,26 m}
++ 10 m
+- 2 m
+- 50 m
+- 14 m
+= \(\sqrt{26^2 - 24^2} = \sqrt{676 - 576} = \sqrt{100} = 10\)
+`;
