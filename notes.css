@@ -124,3 +124,8 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .fig{width:100%;max-width:200px;height:auto;display:block;margin-top:6px}
 .fig text{font-family:Caveat,cursive;font-size:20px;fill:var(--ink)}
 .fig .ln{fill:var(--blue);font-family:Archivo,sans-serif;font-size:13px;font-weight:700}
+.plot.geo{display:inline-block;vertical-align:top;margin:6px 10px 6px 0;width:100%}
+.geo .gl{font-size:13px;font-weight:700;fill:var(--red);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.geo .gp{font-size:13px;font-weight:700;font-style:italic;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.geo .gt{font-size:12px;fill:var(--soft);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.geo .gb{font-size:13px;font-weight:700;fill:var(--blue);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
