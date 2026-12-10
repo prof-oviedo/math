@@ -124,3 +124,15 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .fig{width:100%;max-width:200px;height:auto;display:block;margin-top:6px}
 .fig text{font-family:Caveat,cursive;font-size:20px;fill:var(--ink)}
 .fig .ln{fill:var(--blue);font-family:Archivo,sans-serif;font-size:13px;font-weight:700}
+
+/* Materia pendiente */
+.pend .pq{margin:0 0 18px;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+.pend .pq h4{display:flex;gap:10px;align-items:baseline;margin:0 0 8px;font-size:18px}
+.pend .pq h4 .sn{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:var(--paper);font-size:15px}
+.pend .pq>p{margin:8px 0;overflow-x:auto;overflow-y:hidden}
+.pend .sv{margin-top:8px}
+.pend .how{margin-top:4px}
+.pend .et{font-weight:800;color:var(--blue);margin:0 0 6px}
+.pend .ea{margin:14px 0 0;padding:8px 12px;background:var(--hl);color:#141a2e;border-radius:6px;display:inline-block;max-width:100%;overflow-x:auto}
+.pend .ea b{color:#141a2e}
+.pend .ea[hidden],.pend .how[hidden]{display:none}

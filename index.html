@@ -144,7 +144,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Prof. Cintia Oviedo · Matemática</b><a href="#material">Material</a><a href="#preparar">Cómo prepararte</a><a href="#consultas">Consultas</a></div></nav>
+<nav><div class="wrap"><b>Prof. Cintia Oviedo · Matemática</b><a href="#material">Material</a><a href="#pendiente">Materia pendiente</a><a href="#preparar">Cómo prepararte</a><a href="#consultas">Consultas</a></div></nav>
 
 <header class="band paper">
  <div class="wrap hero">
@@ -164,6 +164,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   <div class="years" id="years" role="group" aria-label="Elegí tu año"></div>
   <div class="search" hidden><label for="q">Buscar</label><input id="q" type="search" placeholder="Ej.: Ruffini, fracciones, función lineal" autocomplete="off"></div>
   <div id="panel"></div>
+ </div>
+</section>
+
+<section class="band paper" id="pendiente">
+ <div class="wrap">
+  <div class="hh"><img class="av" src="img/yopuedo.webp" alt="" width="76" height="76"><h2>¿Tenés Matemática pendiente de otro año?</h2></div>
+  <p class="lead">Si te quedó Matemática de un año anterior, acá tenés exámenes de ejemplo para practicar. Resolvelos primero solo y después mirá cómo se resuelve cada ejercicio, paso a paso.</p>
+  <div class="years" id="pyears" role="group" aria-label="Elegí el año que tenés pendiente"></div>
+  <div id="ppanel"></div>
  </div>
 </section>
 
@@ -199,13 +208,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
  </div>
 </section>
 
-<footer class="band"><div class="wrap"><div><b>Prof. Cintia Oviedo · Matemática</b></div><div><a href="#material">Material</a> · <a href="#preparar">Cómo prepararte</a></div></div></footer>
+<footer class="band"><div class="wrap"><div><b>Prof. Cintia Oviedo · Matemática</b></div><div><a href="#material">Material</a> · <a href="#pendiente">Materia pendiente</a> · <a href="#preparar">Cómo prepararte</a></div></div></footer>
 <script src="ap2.js"></script>
 <script src="ex2.js"></script>
 <script src="ap4.js"></script>
 <script src="ex4.js"></script>
 <script src="ap5.js"></script>
 <script src="ex5.js"></script>
+<script src="pend.js"></script>
 <script src="notes.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="window.__km&&window.__km()"></script>
@@ -304,6 +314,30 @@ q.addEventListener('input',render);
 function fromHash(){const m=location.hash.match(/^#anio-([1245])$/);if(m){cur=m[1];render();return true}return false}
 window.addEventListener('hashchange',fromHash);
 if(!fromHash()){const sv=String(store.get('mate-anio')||1);cur=DATA.some(y=>String(y.n)===sv)?sv:'1';render()}
+
+
+// ---- Materia pendiente: exámenes de ejemplo (pend.js) con botón "Ver cómo se resuelve" ----
+{
+const pY=document.getElementById('pyears'),pP=document.getElementById('ppanel');
+const PE=NT&&window.PEND?NT.parse(window.PEND):[];
+let pc=String(store.get('mate-pend-anio')||2),pm=store.get('mate-pend-ex')||'';
+pY.innerHTML=DATA.map(y=>`<button type="button" data-pn="${y.n}" aria-pressed="false">${esc(y.name)}</button>`).join('');
+function prender(){
+ pY.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pn===pc)));
+ const y=DATA.find(v=>String(v.n)===pc),L=PE.filter(e=>e.unit===pc),m=L.find(e=>e.id===pm)||L[0];
+ const rep=y.notes&&y.notes.length?`<p style="margin:18px 0 0"><a href="#anio-${y.n}" data-repasar="${y.n}">Repasar los temas de ${esc(y.name)} en “Aprendé y practicá”</a></p>`:'';
+ pP.innerHTML=L.length?(L.length>1?`<div class="nl" role="group" aria-label="Elegí el examen">${L.map(e=>`<button type="button" data-pex="${e.id}" aria-pressed="${e===m}"><small>${esc(y.name)}</small><b>${esc(e.title)}</b><span>${e.secs.length} ejercicios</span></button>`).join('')}</div>`:'')+NT.pend(m)+rep
+  :emp(`Muy pronto voy a subir acá exámenes de ejemplo para acreditar ${esc(y.name)}.`)+rep;
+ NT.mathify(pP);
+}
+pY.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pc=b.dataset.pn;store.set('mate-pend-anio',pc);prender()});
+pP.addEventListener('click',e=>{
+ const a=e.target.closest('[data-repasar]');if(a){e.preventDefault();tab='apuntes';go(a.dataset.repasar);document.getElementById('material').scrollIntoView({behavior:'smooth'});return}
+ const b=e.target.closest('[data-pex]');if(b){pm=b.dataset.pex;store.set('mate-pend-ex',pm);prender();const x=pP.querySelector(`[data-pex="${pm}"]`);if(x)x.focus();return}
+ if(NT)NT.pendClick(e)});
+const km=window.__km;window.__km=()=>{km&&km();NT&&NT.mathify(pP)};
+if(NT)prender();
+}
 
 
 const s=document.getElementById('plot');
