@@ -72,7 +72,7 @@ mark{background:linear-gradient(transparent 45%,var(--hl) 45%);color:inherit;pad
 .file b{display:block}
 .file span{font-size:14px;color:var(--soft)}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:8px;background:var(--blue);color:var(--paper);font-weight:600;text-decoration:none;white-space:nowrap}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}.btn.big{min-height:52px;padding:12px 20px;font-size:17px;white-space:normal;box-shadow:3px 4px 0 rgba(20,26,46,.18)}.btn.big.off2{background:var(--paper);color:var(--blue);border:2px solid var(--blue);box-shadow:none}
+.modes{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}.modes button{flex:1 1 260px;min-height:60px;padding:12px 20px;border-radius:12px;border:2px solid var(--blue);background:var(--paper);color:var(--blue);font:700 clamp(17px,2vw,20px) Archivo,sans-serif;cursor:pointer;text-align:center}.modes button[aria-pressed=true]{background:var(--blue);color:var(--paper);box-shadow:3px 4px 0 rgba(20,26,46,.18)}.modes button:focus-visible{outline:3px solid var(--red);outline-offset:2px}.ph{font-size:clamp(22px,3vw,30px);margin:0}
 .btn.off{background:transparent;color:var(--soft);border:1px dashed var(--line)}
 .formulas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:6px}
 .formulas div{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--hl);border-radius:6px;padding:12px 14px}
@@ -145,7 +145,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Prof. Cintia Oviedo · Matemática</b><a href="#pendiente">Materia pendiente</a><a href="#material">Material</a><a href="#preparar">Cómo prepararte</a><a href="#consultas">Consultas</a></div></nav>
+<nav><div class="wrap"><b>Prof. Cintia Oviedo · Matemática</b><a href="#material">Material</a><a href="#pendiente">Materia pendiente</a><a href="#preparar">Cómo prepararte</a><a href="#consultas">Consultas</a></div></nav>
 
 <header class="band paper">
  <div class="wrap hero">
@@ -153,31 +153,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
    <h1>Todo para prepararte para <mark>Matemática</mark></h1>
    <p class="lead">Acá vas a encontrar el material de mis cursos de 1.º, 2.º, 4.º y 5.º año: programa, temas explicados para aprender y practicar, modelos de evaluación para autocorregirte y videos. Lo voy subiendo de a poco. Marcá lo que ya repasaste y llegá tranquilo el día que vayas a acreditar.</p>
    <div class="hi"><img class="av" src="img/lentes.webp" alt="Caricatura de la profe Cintia" width="84" height="84"><p class="hand">¡Hola! Soy la profe Cintia.<br>Vamos paso a paso.</p></div>
-   <div class="cta"><a class="btn big" href="#pendiente">¿Te quedó Matemática pendiente? Modelos de examen</a><a class="btn big off2" href="#material">Material de mi curso</a></div>
    <div class="stats" id="stats"></div>
   </div>
   <div class="fig" aria-label="Gráfico de la parábola f(x) = x² − 4x + 3 con sus raíces en 1 y 3 y el vértice en (2, −1)" role="img"><svg id="plot"></svg></div>
  </div>
 </header>
 
-<section class="band" id="pendiente">
- <div class="wrap">
-  <div class="hh"><img class="av" src="img/yopuedo.webp" alt="" width="76" height="76"><h2>¿Tenés Matemática pendiente de otro año?</h2></div>
-  <p class="lead">Si te quedó Matemática de un año anterior, acá tenés modelos de examen para practicar. Resolvelos primero solo y después mirá cómo se resuelve cada ejercicio, paso a paso.</p>
-  <div class="years" id="pyears" role="group" aria-label="Elegí el año que tenés pendiente"></div>
-  <div id="ppanel"></div>
- </div>
-</section>
-
 <section class="band paper" id="material">
  <div class="wrap">
   <h2>Material de mis cursos</h2>
-  <div class="years" id="years" role="group" aria-label="Elegí tu año"></div>
-  <div class="search" hidden><label for="q">Buscar</label><input id="q" type="search" placeholder="Ej.: Ruffini, fracciones, función lineal" autocomplete="off"></div>
-  <div id="panel"></div>
+  <div class="modes" role="group" aria-label="¿Qué necesitás?"><button type="button" data-mode="curso" aria-pressed="true">Debo Matemática de este año</button><button type="button" data-mode="pend" aria-pressed="false">Tengo Matemática pendiente de otros años</button></div>
+  <div id="mcurso">
+   <div class="years" id="years" role="group" aria-label="Elegí tu año"></div>
+   <div class="search" hidden><label for="q">Buscar</label><input id="q" type="search" placeholder="Ej.: Ruffini, fracciones, función lineal" autocomplete="off"></div>
+   <div id="panel"></div>
+  </div>
+  <div id="pendiente" hidden>
+   <div class="hh"><img class="av" src="img/yopuedo.webp" alt="" width="76" height="76"><h3 class="ph">¿Tenés Matemática pendiente de otro año?</h3></div>
+   <p class="lead">Si te quedó Matemática de un año anterior, acá tenés modelos de examen para practicar. Resolvelos primero solo y después mirá cómo se resuelve cada ejercicio, paso a paso.</p>
+   <div class="years" id="pyears" role="group" aria-label="Elegí el año que tenés pendiente"></div>
+   <div id="ppanel"></div>
+  </div>
  </div>
 </section>
-
 
 <section class="band" id="preparar">
  <div class="wrap">
@@ -315,7 +313,13 @@ yearsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(
 panel.addEventListener('click',e=>{if(NT&&NT.click(e))return;const sb=e.target.closest('[data-s]');if(sb){go(sb.dataset.s);return}const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;render();const t=document.getElementById('t-'+tab);if(t)t.focus()});
 panel.addEventListener('change',e=>{if(NT&&NT.change(e))return;const c=e.target;if(!c.matches('input[type=checkbox]'))return;let d=store.get('mate-hechos-'+cur)||[];const i=+c.dataset.i;d=c.checked?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set('mate-hechos-'+cur,d);render();const el=document.getElementById(c.id);if(el)el.focus()});
 q.addEventListener('input',render);
-function fromHash(){const m=location.hash.match(/^#anio-([1245])$/);if(m){cur=m[1];render();return true}return false}
+// ---- Dos caminos: "Debo Matemática de este año" (material) o "Tengo Matemática pendiente de otros años" ----
+const modeBtns=[...document.querySelectorAll('.modes button')];
+function setMode(m,save){modeBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===m)));document.getElementById('mcurso').hidden=m!=='curso';document.getElementById('pendiente').hidden=m!=='pend';if(save!==false)store.set('mate-modo',m)}
+modeBtns.forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+document.querySelectorAll('a[href="#pendiente"],a[href="#material"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setMode(a.getAttribute('href')==='#pendiente'?'pend':'curso');document.getElementById('material').scrollIntoView({behavior:'smooth'})}));
+setMode(location.hash==='#pendiente'?'pend':/^#anio-/.test(location.hash)?'curso':(store.get('mate-modo')||'curso'),false);
+function fromHash(){const m=location.hash.match(/^#anio-([1245])$/);if(m){cur=m[1];setMode('curso',false);render();return true}return false}
 window.addEventListener('hashchange',fromHash);
 if(!fromHash()){const sv=String(store.get('mate-anio')||1);cur=DATA.some(y=>String(y.n)===sv)?sv:'1';render()}
 
@@ -336,7 +340,7 @@ function prender(){
 }
 pY.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pc=b.dataset.pn;store.set('mate-pend-anio',pc);prender()});
 pP.addEventListener('click',e=>{
- const a=e.target.closest('[data-repasar]');if(a){e.preventDefault();tab='apuntes';go(a.dataset.repasar);document.getElementById('material').scrollIntoView({behavior:'smooth'});return}
+ const a=e.target.closest('[data-repasar]');if(a){e.preventDefault();tab='apuntes';setMode('curso');go(a.dataset.repasar);document.getElementById('material').scrollIntoView({behavior:'smooth'});return}
  const b=e.target.closest('[data-pex]');if(b){pm=b.dataset.pex;store.set('mate-pend-ex',pm);prender();const x=pP.querySelector(`[data-pex="${pm}"]`);if(x)x.focus();return}
  if(NT)NT.pendClick(e)});
 const km=window.__km;window.__km=()=>{km&&km();NT&&NT.mathify(pP)};
