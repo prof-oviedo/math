@@ -205,6 +205,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 <script src="ex2.js"></script>
 <script src="ap4.js"></script>
 <script src="ex4.js"></script>
+<script src="ev4.js"></script>
 <script src="ap5.js"></script>
 <script src="ex5.js"></script>
 <script src="notes.js"></script>
@@ -253,7 +254,7 @@ const ytUrl=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
 const count=(y,k)=>y[k].reduce((a,g)=>a+g[1].length,0);
 let cur=1,tab='programa';
 const yearsEl=document.getElementById('years'),panel=document.getElementById('panel'),q=document.getElementById('q');
-const NT=window.NOTES;if(NT){NT.init({panel,render});if(window.AP1)DATA.find(y=>y.n===1).notes=NT.parse(window.AP1);if(window.EX1)DATA.find(y=>y.n===1).exams=NT.parseExams(window.EX1);if(window.AP2)DATA.find(y=>y.n===2).notes=NT.parse(window.AP2);if(window.EX2)DATA.find(y=>y.n===2).exams=NT.parseExams(window.EX2);if(window.AP4)DATA.find(y=>y.n===4).notes=NT.parse(window.AP4);if(window.EX4)DATA.find(y=>y.n===4).exams=NT.parseExams(window.EX4);if(window.AP5)DATA.find(y=>y.n===5).notes=NT.parse(window.AP5);if(window.EX5)DATA.find(y=>y.n===5).exams=NT.parseExams(window.EX5)}
+const NT=window.NOTES;if(NT){NT.init({panel,render});if(window.AP1)DATA.find(y=>y.n===1).notes=NT.parse(window.AP1);if(window.EX1)DATA.find(y=>y.n===1).exams=NT.parseExams(window.EX1);if(window.AP2)DATA.find(y=>y.n===2).notes=NT.parse(window.AP2);if(window.EX2)DATA.find(y=>y.n===2).exams=NT.parseExams(window.EX2);if(window.AP4)DATA.find(y=>y.n===4).notes=NT.parse(window.AP4);if(window.EX4)DATA.find(y=>y.n===4).exams=NT.parseExams(window.EX4);if(window.EV4)DATA.find(y=>y.n===4).evals=NT.parse(window.EV4);if(window.AP5)DATA.find(y=>y.n===5).notes=NT.parse(window.AP5);if(window.EX5)DATA.find(y=>y.n===5).exams=NT.parseExams(window.EX5)}
 yearsEl.innerHTML=DATA.map(y=>`<button type="button" id="y${y.n}" data-n="${y.n}" aria-pressed="false">${esc(y.name)}</button>`).join('');
 
 const ids=new Set();let nf=0,nv=0;
@@ -274,7 +275,7 @@ function render(){
  const nap=NT&&y.notes&&y.notes.length?y.notes.length:y.apuntes.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
  const ntp=y.tps.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
  const mods=y.modelos||[];const nmo=mods.reduce((a,g)=>a+g[1].filter(f=>!term||norm(f.join(' ')+' '+g[0]).includes(term)).length,0);
- const nex=NT&&y.exams&&y.exams.length?y.exams.length:nmo;
+ const nev=NT&&y.evals?y.evals.length:0,nex=NT&&y.exams&&y.exams.length||nev?(y.exams||[]).length+nev:nmo;
  const T=[['programa','Programa',y.units.length?units.length:1],['apuntes','Aprendé y practicá',nap],['modelos','Modelos de evaluación',nex],['videos','Videos',nvid]];
  
  const pct=y.units.length?Math.round(done.length/y.units.length*100):0;
@@ -291,7 +292,7 @@ function render(){
  }
  if(tab==='apuntes')body=NT&&y.notes&&y.notes.length?NT.body(y):groups(y.apuntes,term,term?`Ningún apunte coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá los apuntes de este año.');
  if(tab==='tps')body=groups(y.tps,term,term?`Ningún trabajo coincide con “${esc(q.value)}”.`:'Muy pronto voy a subir acá el trabajo de orientación de este año.');
- if(tab==='modelos')body=NT&&y.exams&&y.exams.length?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de evaluación para practicar. Resolvelos con reloj y sin apuntes.');
+ if(tab==='modelos')body=NT&&(y.exams&&y.exams.length||y.evals&&y.evals.length)?NT.exams(y):groups(mods,term,term&&mods.length?`Ningún modelo coincide con “${esc(q.value)}”.`:'Muy pronto vas a encontrar acá mis modelos de evaluación para practicar. Resolvelos con reloj y sin apuntes.');
  if(tab==='videos')body=vids.length?vids.map(g=>`<div class="vg"><h4>${esc(g[0])}</h4><ul class="vlist">${g[1].map(v=>`<li><a href="${ytUrl(v[1])}" target="_blank" rel="noopener"><i class="play" aria-hidden="true"></i><span>${esc(v[0])}</span></a></li>`).join('')}</ul></div>`).join(''):emp(term?'Ningún video coincide con “'+esc(q.value)+'”.':'Muy pronto voy a subir acá videos explicativos de cada tema.');
  const subj=false?`<div class="years" role="group" aria-label="Materia de 4.º año" style="margin:4px 0 0">${[['4','Matemática'],['fis','Introducción a la Física']].map(s=>`<button type="button" data-s="${s[0]}" aria-pressed="${String(cur)===s[0]}" style="min-height:44px;font-size:15px">${s[1]}</button>`).join('')}</div>`:'';
  panel.innerHTML=subj+`<div class="tabs" role="tablist">${T.map(t=>`<button type="button" role="tab" id="t-${t[0]}" data-t="${t[0]}" aria-selected="${t[0]===tab}">${t[1]}<b>${t[0]==='programa'?'':t[2]}</b></button>`).join('')}</div><div class="pane" role="tabpanel">${body}</div>`;

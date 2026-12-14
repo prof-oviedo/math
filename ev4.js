@@ -1,0 +1,210 @@
+// Modelos de evaluación reales de 4.º año (2024), con su resolución paso a paso.
+// Formato de los apuntes (notes.js): # id | etiqueta | título | pdf sin respuestas · > aclaración · ## ejercicio
+// T:/R:/TB: = enunciado (se ve siempre) · E: + P:/G:/A: = resolución (oculta hasta tocar "Ver cómo se resuelve").
+window.EV4=String.raw`
+# r1 | Evaluación 2024 | Modelo 1 | pdf/4-anio-2024-modelo-1.pdf
+> Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
+## Función lineal (2 puntos)
+T: Hallar la ecuación de la recta solicitada en cada caso:
+T: **a.** Recta que pasa por los puntos \((-1;\ -5)\) y \((2;\ 4)\).
+T: **b.** Recta paralela a la recta del ítem a) que pasa por el punto \((-1;\ 2)\).
+T: **c.** Hallar analíticamente las raíces de ambas funciones y graficar ambas rectas en un mismo sistema de ejes.
+E: a. Recta que pasa por \((-1;\ -5)\) y \((2;\ 4)\)
+P: Calculamos la pendiente: \(m = \frac{4 - (-5)}{2 - (-1)} = \frac{9}{3} = 3\)
+P: Reemplazamos uno de los puntos, por ejemplo \((2;\ 4)\), en \(y = 3x + b\): \(4 = 3\cdot 2 + b \Rightarrow 4 = 6 + b \Rightarrow b = -2\)
+A: \(y = 3x - 2\)
+E: b. Recta paralela que pasa por \((-1;\ 2)\)
+P: Las rectas paralelas tienen la **misma pendiente**: \(m = 3\).
+P: Reemplazamos \((-1;\ 2)\) en \(y = 3x + b\): \(2 = 3\cdot(-1) + b \Rightarrow 2 = -3 + b \Rightarrow b = 5\)
+A: \(y = 3x + 5\)
+E: c. Raíces y gráfico
+P: Raíz de la recta a): \(3x - 2 = 0 \Rightarrow 3x = 2 \Rightarrow x = \frac{2}{3}\)
+P: Raíz de la recta b): \(3x + 5 = 0 \Rightarrow 3x = -5 \Rightarrow x = -\frac{5}{3}\)
+P: Recta a): marcamos la ordenada al origen \((0;\ -2)\); con la pendiente 3 avanzamos 1 y subimos 3. Trazamos la recta: corta al eje \(x\) en \(\frac{2}{3}\).
+P: Recta b): marcamos \((0;\ 5)\); avanzamos 1 y subimos 3. Trazamos la recta: corta al eje \(x\) en \(-\frac{5}{3}\). Las dos rectas son paralelas: nunca se cortan.
+G: x -3..3 y -5..8 | 3:pt 0,-2 (0; -2) | 3:mv 0,-2,1,3 | 3:fn 3,-2 | 3:pt 2/3,0 | 4:pt 0,5 (0; 5) | 4:mv 0,5,1,3 | 4:fn 3,5 #2e8b57 | 4:pt -5/3,0
+A: Raíces: \(x = \frac{2}{3}\) (recta a) y \(x = -\frac{5}{3}\) (recta b). Las rectas son paralelas.
+## Sistemas de ecuaciones (2 puntos)
+T: Resolver los siguientes sistemas con el método solicitado en cada caso. Luego graficar.
+T: **a.** Método de igualación: \(\begin{cases} 2y = 2x + 6 \\ 3y + 6x = 27 \end{cases}\)
+T: **b.** Método de sustitución: \(\begin{cases} 2y = 4x - 6 \\ 3y + 3x = 18 \end{cases}\)
+E: a. Método de igualación
+P: Despejamos \(y\) en la primera ecuación: \(y = \frac{2x + 6}{2} \Rightarrow y = x + 3\)
+P: Despejamos \(y\) en la segunda: \(3y = 27 - 6x \Rightarrow y = 9 - 2x\)
+P: Igualamos: \(x + 3 = 9 - 2x \Rightarrow x + 2x = 9 - 3 \Rightarrow 3x = 6 \Rightarrow x = 2\)
+P: Reemplazamos \(x = 2\) en \(y = x + 3\): \(y = 2 + 3 = 5\)
+P: Graficamos \(y = x + 3\): ordenada \((0;\ 3)\), avanzamos 1 y subimos 1.
+P: Graficamos \(y = -2x + 9\): ordenada \((0;\ 9)\), avanzamos 1 y bajamos 2. Las rectas se cortan en \((2;\ 5)\) ✓
+G: x -4..6 y -2..10 | 5:pt 0,3 (0; 3) | 5:mv 0,3,1,1 | 5:fn 1,3 | 6:pt 0,9 (0; 9) | 6:mv 0,9,1,-2 | 6:fn -2,9 #2e8b57 | 6:pt 2,5 (2; 5)
+A: \(S = (2;\ 5)\). Es un sistema compatible determinado: las rectas se cortan en un punto.
+E: b. Método de sustitución
+P: Despejamos \(y\) de la primera ecuación: \(y = \frac{4x - 6}{2} \Rightarrow y = 2x - 3\)
+P: Sustituimos en la segunda: \(3\,(2x - 3) + 3x = 18\)
+P: Aplicamos la propiedad distributiva y resolvemos: \(6x - 9 + 3x = 18 \Rightarrow 9x = 27 \Rightarrow x = 3\)
+P: Reemplazamos \(x = 3\): \(y = 2\cdot 3 - 3 = 3\)
+P: Para graficar, despejamos \(y\) también en la segunda: \(3y = 18 - 3x \Rightarrow y = -x + 6\). Graficamos \(y = 2x - 3\): ordenada \((0;\ -3)\), avanzamos 1 y subimos 2.
+P: Graficamos \(y = -x + 6\): ordenada \((0;\ 6)\), avanzamos 1 y bajamos 1. Las rectas se cortan en \((3;\ 3)\) ✓
+G: x -2..7 y -4..7 | 5:pt 0,-3 (0; -3) | 5:mv 0,-3,1,2 | 5:fn 2,-3 | 6:pt 0,6 (0; 6) | 6:mv 0,6,1,-1 | 6:fn -1,6 #2e8b57 | 6:pt 3,3 (3; 3)
+A: \(S = (3;\ 3)\). Es un sistema compatible determinado.
+## Función cuadrática (2,5 puntos)
+T: Dada \(f(x) = x^2 - 8x + 12\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
+T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
+E: Raíces
+P: Identificamos los coeficientes: \(a = 1\), \(b = -8\), \(c = 12\).
+P: Usamos la fórmula resolvente: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \frac{8 \pm \sqrt{64 - 48}}{2} = \frac{8 \pm \sqrt{16}}{2} = \frac{8 \pm 4}{2}\)
+P: \(x_1 = \frac{8 + 4}{2} = 6\) y \(x_2 = \frac{8 - 4}{2} = 2\)
+A: \(x_1 = 6\) y \(x_2 = 2\)
+E: Vértice
+P: \(x_v = \frac{-b}{2a} = \frac{8}{2} = 4\)
+P: \(y_v = f(4) = 4^2 - 8\cdot 4 + 12 = 16 - 32 + 12 = -4\)
+A: \(V = (4;\ -4)\)
+E: Dominio, imagen, eje y ordenada al origen
+P: Dominio: \(\mathbb{R}\)
+P: Como \(a = 1 > 0\), la parábola abre hacia arriba y el valor más bajo es \(y_v = -4\). Imagen: \([-4;\ +\infty)\)
+P: Eje de simetría: la recta vertical que pasa por el vértice, \(x = 4\)
+P: Ordenada al origen: \(f(0) = 12\), o sea el punto \((0;\ 12)\)
+P: Punto simétrico: \((0;\ 12)\) está 4 lugares a la izquierda del eje; su simétrico está 4 lugares a la derecha, a la misma altura: \((8;\ 12)\)
+A: \(\text{Dom} = \mathbb{R}\) · \(\text{Im} = [-4;\ +\infty)\) · eje \(x = 4\) · ordenada \((0;\ 12)\) · punto simétrico \((8;\ 12)\)
+E: Crecimiento, decrecimiento y formas
+P: Como abre hacia arriba, baja hasta el vértice y después sube. Decrece en \((-\infty;\ 4)\) y crece en \((4;\ +\infty)\).
+P: Forma canónica \(f(x) = a\,(x - x_v)^2 + y_v\): \(f(x) = (x - 4)^2 - 4\)
+P: Forma factorizada \(f(x) = a\,(x - x_1)(x - x_2)\): \(f(x) = (x - 6)(x - 2)\)
+A: Crece en \((4;\ +\infty)\) · decrece en \((-\infty;\ 4)\) · \(f(x) = (x - 4)^2 - 4\) · \(f(x) = (x - 6)(x - 2)\)
+E: Gráfico
+P: Marcamos las raíces \((2;\ 0)\) y \((6;\ 0)\).
+P: Marcamos el vértice \((4;\ -4)\).
+P: Trazamos el eje de simetría \(x = 4\) (punteado).
+P: Marcamos la ordenada al origen \((0;\ 12)\).
+P: Marcamos el punto simétrico \((8;\ 12)\).
+P: Unimos todos los puntos con una curva suave: la parábola.
+G: x -1..9 y -5..13 | 1:pt 2,0 (2; 0) | 1:pt 6,0 (6; 0) | 2:pt 4,-4 V(4; -4) | 3:vl 4 eje x = 4 | 4:pt 0,12 (0; 12) | 5:sg 0,12,8,12 | 5:pt 8,12 (8; 12) | 6:fn 1,-8,12
+A: Parábola que abre hacia arriba, con vértice \((4;\ -4)\), raíces 2 y 6 y ordenada al origen 12.
+## Ecuaciones de segundo grado (1,5 puntos)
+T: Resolver la siguiente ecuación y verificar las soluciones obtenidas: \(\sqrt{-2\cdot(x + 3)^2 + 3x^2 + 10x + 19} = 5\)
+E:
+P: Elevamos ambos miembros al cuadrado para sacar la raíz: \(-2\cdot(x + 3)^2 + 3x^2 + 10x + 19 = 25\)
+P: Desarrollamos el cuadrado del binomio: \((x + 3)^2 = x^2 + 6x + 9\)
+P: Aplicamos la propiedad distributiva: \(-2x^2 - 12x - 18 + 3x^2 + 10x + 19 = 25\)
+P: Agrupamos los términos semejantes: \(x^2 - 2x + 1 = 25 \Rightarrow x^2 - 2x - 24 = 0\)
+P: Fórmula resolvente con \(a = 1\), \(b = -2\), \(c = -24\): \(x = \frac{2 \pm \sqrt{4 + 96}}{2} = \frac{2 \pm 10}{2}\)
+P: \(x_1 = 6\) y \(x_2 = -4\). (Otra forma: \(x^2 - 2x + 1 = (x - 1)^2 = 25\), entonces \(x - 1 = 5\) o \(x - 1 = -5\).)
+A: \(x_1 = 6\) y \(x_2 = -4\)
+E: Verificación
+P: Para \(x = 6\): \(-2\cdot 9^2 + 3\cdot 36 + 10\cdot 6 + 19 = -162 + 108 + 60 + 19 = 25\) y \(\sqrt{25} = 5\) ✓
+P: Para \(x = -4\): \(-2\cdot(-1)^2 + 3\cdot 16 + 10\cdot(-4) + 19 = -2 + 48 - 40 + 19 = 25\) y \(\sqrt{25} = 5\) ✓
+A: Las dos soluciones verifican: \(S = \{6;\ -4\}\)
+## Números irracionales (2 puntos)
+T: Resolver hasta su mínima expresión: \((\sqrt{6} - \sqrt{2})^2 + \frac{\sqrt{24}\cdot\sqrt{6}}{\sqrt[4]{81}} - \frac{4\sqrt{3}}{\sqrt{6} + \sqrt{2}} =\)
+E:
+P: Separamos en términos y resolvemos cada uno por separado.
+P: (i) Cuadrado de un binomio: \((\sqrt{6} - \sqrt{2})^2 = (\sqrt{6})^2 - 2\cdot\sqrt{6}\cdot\sqrt{2} + (\sqrt{2})^2 = 6 - 2\sqrt{12} + 2 = 8 - 2\sqrt{12}\)
+P: Simplificamos: \(\sqrt{12} = \sqrt{4\cdot 3} = 2\sqrt{3}\), entonces \(8 - 2\cdot 2\sqrt{3} = 8 - 4\sqrt{3}\)
+P: (ii) \(\sqrt{24}\cdot\sqrt{6} = \sqrt{144} = 12\) y \(\sqrt[4]{81} = 3\) (porque \(3^4 = 81\)). Entonces \(\frac{12}{3} = 4\)
+P: (iii) Racionalizamos multiplicando por el conjugado: \(\frac{4\sqrt{3}}{\sqrt{6} + \sqrt{2}}\cdot\frac{\sqrt{6} - \sqrt{2}}{\sqrt{6} - \sqrt{2}} = \frac{4\sqrt{3}\,(\sqrt{6} - \sqrt{2})}{6 - 2} = \sqrt{3}\,(\sqrt{6} - \sqrt{2})\)
+P: Distributiva y simplificación: \(\sqrt{18} - \sqrt{6} = 3\sqrt{2} - \sqrt{6}\) (porque \(\sqrt{18} = \sqrt{9\cdot 2} = 3\sqrt{2}\))
+P: Juntamos todo: \(8 - 4\sqrt{3} + 4 - (3\sqrt{2} - \sqrt{6}) = 12 - 4\sqrt{3} - 3\sqrt{2} + \sqrt{6}\)
+A: \(12 - 4\sqrt{3} - 3\sqrt{2} + \sqrt{6}\)
+
+# r2 | Evaluación 2024 | Modelo 2 | pdf/4-anio-2024-modelo-2.pdf
+> Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
+## Función lineal (2 puntos)
+T: Hallar la ecuación de la recta solicitada en cada caso:
+T: **a.** Recta que pasa por los puntos \((-3;\ -1)\) y \((1;\ 7)\).
+T: **b.** Recta paralela a la recta del ítem a) que pasa por el punto \((3;\ -2)\).
+T: **c.** Hallar analíticamente las raíces de ambas funciones y graficar ambas rectas en un mismo sistema de ejes.
+E: a. Recta que pasa por \((-3;\ -1)\) y \((1;\ 7)\)
+P: Calculamos la pendiente: \(m = \frac{7 - (-1)}{1 - (-3)} = \frac{8}{4} = 2\)
+P: Reemplazamos \((1;\ 7)\) en \(y = 2x + b\): \(7 = 2\cdot 1 + b \Rightarrow 7 = 2 + b \Rightarrow b = 5\)
+A: \(y = 2x + 5\)
+E: b. Recta paralela que pasa por \((3;\ -2)\)
+P: Las rectas paralelas tienen la **misma pendiente**: \(m = 2\).
+P: Reemplazamos \((3;\ -2)\) en \(y = 2x + b\): \(-2 = 2\cdot 3 + b \Rightarrow -2 = 6 + b \Rightarrow b = -8\)
+A: \(y = 2x - 8\)
+E: c. Raíces y gráfico
+P: Raíz de la recta a): \(2x + 5 = 0 \Rightarrow 2x = -5 \Rightarrow x = -\frac{5}{2}\)
+P: Raíz de la recta b): \(2x - 8 = 0 \Rightarrow 2x = 8 \Rightarrow x = 4\)
+P: Recta a): marcamos la ordenada al origen \((0;\ 5)\); con la pendiente 2 avanzamos 1 y subimos 2. Trazamos la recta: corta al eje \(x\) en \(-\frac{5}{2}\).
+P: Recta b): marcamos \((0;\ -8)\); avanzamos 1 y subimos 2. Trazamos la recta: corta al eje \(x\) en 4. Las dos rectas son paralelas: nunca se cortan.
+G: x -4..6 y -9..9 | 3:pt 0,5 (0; 5) | 3:mv 0,5,1,2 | 3:fn 2,5 | 3:pt -5/2,0 | 4:pt 0,-8 (0; -8) | 4:mv 0,-8,1,2 | 4:fn 2,-8 #2e8b57 | 4:pt 4,0
+A: Raíces: \(x = -\frac{5}{2}\) (recta a) y \(x = 4\) (recta b). Las rectas son paralelas.
+## Sistemas de ecuaciones (2 puntos)
+T: Resolver los siguientes sistemas con el método solicitado en cada caso. Luego graficar.
+T: **a.** Método de igualación: \(\begin{cases} 3y = 3x - 3 \\ 2y + 4x = 22 \end{cases}\)
+T: **b.** Método de sustitución: \(\begin{cases} 2y = 6x + 2 \\ 2y + 2x = 18 \end{cases}\)
+E: a. Método de igualación
+P: Despejamos \(y\) en la primera ecuación: \(y = \frac{3x - 3}{3} \Rightarrow y = x - 1\)
+P: Despejamos \(y\) en la segunda: \(2y = 22 - 4x \Rightarrow y = 11 - 2x\)
+P: Igualamos: \(x - 1 = 11 - 2x \Rightarrow x + 2x = 11 + 1 \Rightarrow 3x = 12 \Rightarrow x = 4\)
+P: Reemplazamos \(x = 4\) en \(y = x - 1\): \(y = 4 - 1 = 3\)
+P: Graficamos \(y = x - 1\): ordenada \((0;\ -1)\), avanzamos 1 y subimos 1.
+P: Graficamos \(y = -2x + 11\): ordenada \((0;\ 11)\), avanzamos 1 y bajamos 2. Las rectas se cortan en \((4;\ 3)\) ✓
+G: x -2..7 y -2..12 | 5:pt 0,-1 (0; -1) | 5:mv 0,-1,1,1 | 5:fn 1,-1 | 6:pt 0,11 (0; 11) | 6:mv 0,11,1,-2 | 6:fn -2,11 #2e8b57 | 6:pt 4,3 (4; 3)
+A: \(S = (4;\ 3)\). Es un sistema compatible determinado: las rectas se cortan en un punto.
+E: b. Método de sustitución
+P: Despejamos \(y\) de la primera ecuación: \(y = \frac{6x + 2}{2} \Rightarrow y = 3x + 1\)
+P: Sustituimos en la segunda: \(2\,(3x + 1) + 2x = 18\)
+P: Aplicamos la propiedad distributiva y resolvemos: \(6x + 2 + 2x = 18 \Rightarrow 8x = 16 \Rightarrow x = 2\)
+P: Reemplazamos \(x = 2\): \(y = 3\cdot 2 + 1 = 7\)
+P: Para graficar, despejamos \(y\) también en la segunda: \(2y = 18 - 2x \Rightarrow y = -x + 9\). Graficamos \(y = 3x + 1\): ordenada \((0;\ 1)\), avanzamos 1 y subimos 3.
+P: Graficamos \(y = -x + 9\): ordenada \((0;\ 9)\), avanzamos 1 y bajamos 1. Las rectas se cortan en \((2;\ 7)\) ✓
+G: x -3..10 y -2..10 | 5:pt 0,1 (0; 1) | 5:mv 0,1,1,3 | 5:fn 3,1 | 6:pt 0,9 (0; 9) | 6:mv 0,9,1,-1 | 6:fn -1,9 #2e8b57 | 6:pt 2,7 (2; 7)
+A: \(S = (2;\ 7)\). Es un sistema compatible determinado.
+## Función cuadrática (2,5 puntos)
+T: Dada \(f(x) = x^2 + 4x - 5\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
+T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
+E: Raíces
+P: Identificamos los coeficientes: \(a = 1\), \(b = 4\), \(c = -5\).
+P: Usamos la fórmula resolvente: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \frac{-4 \pm \sqrt{16 + 20}}{2} = \frac{-4 \pm \sqrt{36}}{2} = \frac{-4 \pm 6}{2}\)
+P: \(x_1 = \frac{-4 + 6}{2} = 1\) y \(x_2 = \frac{-4 - 6}{2} = -5\)
+A: \(x_1 = 1\) y \(x_2 = -5\)
+E: Vértice
+P: \(x_v = \frac{-b}{2a} = \frac{-4}{2} = -2\)
+P: \(y_v = f(-2) = (-2)^2 + 4\cdot(-2) - 5 = 4 - 8 - 5 = -9\)
+A: \(V = (-2;\ -9)\)
+E: Dominio, imagen, eje y ordenada al origen
+P: Dominio: \(\mathbb{R}\)
+P: Como \(a = 1 > 0\), la parábola abre hacia arriba y el valor más bajo es \(y_v = -9\). Imagen: \([-9;\ +\infty)\)
+P: Eje de simetría: la recta vertical que pasa por el vértice, \(x = -2\)
+P: Ordenada al origen: \(f(0) = -5\), o sea el punto \((0;\ -5)\)
+P: Punto simétrico: \((0;\ -5)\) está 2 lugares a la derecha del eje; su simétrico está 2 lugares a la izquierda, a la misma altura: \((-4;\ -5)\)
+A: \(\text{Dom} = \mathbb{R}\) · \(\text{Im} = [-9;\ +\infty)\) · eje \(x = -2\) · ordenada \((0;\ -5)\) · punto simétrico \((-4;\ -5)\)
+E: Crecimiento, decrecimiento y formas
+P: Como abre hacia arriba, baja hasta el vértice y después sube. Decrece en \((-\infty;\ -2)\) y crece en \((-2;\ +\infty)\).
+P: Forma canónica \(f(x) = a\,(x - x_v)^2 + y_v\): \(f(x) = (x + 2)^2 - 9\)
+P: Forma factorizada \(f(x) = a\,(x - x_1)(x - x_2)\): \(f(x) = (x - 1)(x + 5)\)
+A: Crece en \((-2;\ +\infty)\) · decrece en \((-\infty;\ -2)\) · \(f(x) = (x + 2)^2 - 9\) · \(f(x) = (x - 1)(x + 5)\)
+E: Gráfico
+P: Marcamos las raíces \((-5;\ 0)\) y \((1;\ 0)\).
+P: Marcamos el vértice \((-2;\ -9)\).
+P: Trazamos el eje de simetría \(x = -2\) (punteado).
+P: Marcamos la ordenada al origen \((0;\ -5)\).
+P: Marcamos el punto simétrico \((-4;\ -5)\).
+P: Unimos todos los puntos con una curva suave: la parábola.
+G: x -6..2 y -10..3 | 1:pt -5,0 (-5; 0) | 1:pt 1,0 (1; 0) | 2:pt -2,-9 V(-2; -9) | 3:vl -2 eje x = -2 | 4:pt 0,-5 (0; -5) | 5:sg 0,-5,-4,-5 | 5:pt -4,-5 (-4; -5) | 6:fn 1,4,-5
+A: Parábola que abre hacia arriba, con vértice \((-2;\ -9)\), raíces \(-5\) y 1 y ordenada al origen \(-5\).
+## Ecuaciones de segundo grado (1,5 puntos)
+T: Resolver la siguiente ecuación y verificar las soluciones obtenidas: \(\sqrt{-3\cdot(x - 2)^2 + 4x^2 - 8x + 16} = 4\)
+E:
+P: Elevamos ambos miembros al cuadrado para sacar la raíz: \(-3\cdot(x - 2)^2 + 4x^2 - 8x + 16 = 16\)
+P: Desarrollamos el cuadrado del binomio: \((x - 2)^2 = x^2 - 4x + 4\)
+P: Aplicamos la propiedad distributiva: \(-3x^2 + 12x - 12 + 4x^2 - 8x + 16 = 16\)
+P: Agrupamos los términos semejantes: \(x^2 + 4x + 4 = 16 \Rightarrow x^2 + 4x - 12 = 0\)
+P: Fórmula resolvente con \(a = 1\), \(b = 4\), \(c = -12\): \(x = \frac{-4 \pm \sqrt{16 + 48}}{2} = \frac{-4 \pm 8}{2}\)
+P: \(x_1 = 2\) y \(x_2 = -6\). (Otra forma: \(x^2 + 4x + 4 = (x + 2)^2 = 16\), entonces \(x + 2 = 4\) o \(x + 2 = -4\).)
+A: \(x_1 = 2\) y \(x_2 = -6\)
+E: Verificación
+P: Para \(x = 2\): \(-3\cdot 0^2 + 4\cdot 4 - 8\cdot 2 + 16 = 0 + 16 - 16 + 16 = 16\) y \(\sqrt{16} = 4\) ✓
+P: Para \(x = -6\): \(-3\cdot(-8)^2 + 4\cdot 36 - 8\cdot(-6) + 16 = -192 + 144 + 48 + 16 = 16\) y \(\sqrt{16} = 4\) ✓
+A: Las dos soluciones verifican: \(S = \{2;\ -6\}\)
+## Números irracionales (2 puntos)
+T: Resolver hasta su mínima expresión: \((\sqrt{10} + \sqrt{2})^2 - \frac{\sqrt{45}\cdot\sqrt{20}}{\sqrt[3]{8}} + \frac{8\sqrt{5}}{\sqrt{10} - \sqrt{2}} =\)
+E:
+P: Separamos en términos y resolvemos cada uno por separado.
+P: (i) Cuadrado de un binomio: \((\sqrt{10} + \sqrt{2})^2 = (\sqrt{10})^2 + 2\cdot\sqrt{10}\cdot\sqrt{2} + (\sqrt{2})^2 = 10 + 2\sqrt{20} + 2 = 12 + 2\sqrt{20}\)
+P: Simplificamos: \(\sqrt{20} = \sqrt{4\cdot 5} = 2\sqrt{5}\), entonces \(12 + 2\cdot 2\sqrt{5} = 12 + 4\sqrt{5}\)
+P: (ii) \(\sqrt{45}\cdot\sqrt{20} = \sqrt{900} = 30\) y \(\sqrt[3]{8} = 2\) (porque \(2^3 = 8\)). Entonces \(\frac{30}{2} = 15\)
+P: (iii) Racionalizamos multiplicando por el conjugado: \(\frac{8\sqrt{5}}{\sqrt{10} - \sqrt{2}}\cdot\frac{\sqrt{10} + \sqrt{2}}{\sqrt{10} + \sqrt{2}} = \frac{8\sqrt{5}\,(\sqrt{10} + \sqrt{2})}{10 - 2} = \sqrt{5}\,(\sqrt{10} + \sqrt{2})\)
+P: Distributiva y simplificación: \(\sqrt{50} + \sqrt{10} = 5\sqrt{2} + \sqrt{10}\) (porque \(\sqrt{50} = \sqrt{25\cdot 2} = 5\sqrt{2}\))
+P: Juntamos todo: \(12 + 4\sqrt{5} - 15 + 5\sqrt{2} + \sqrt{10} = -3 + 4\sqrt{5} + 5\sqrt{2} + \sqrt{10}\)
+A: \(-3 + 4\sqrt{5} + 5\sqrt{2} + \sqrt{10}\)
+`;
