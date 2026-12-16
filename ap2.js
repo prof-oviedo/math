@@ -487,4 +487,107 @@ X: Resuelvan aplicando el teorema de Pitágoras.
 I: Una escalera se apoya en una pared. La base está a 10 m de la pared y alcanza una altura de 24 m. ¿Cuánto mide la escalera? {tri:24 m,10 m,x} || \(x = \sqrt{10^2 + 24^2} = \sqrt{676} = 26\). La escalera mide 26 m.
 I: La pantalla de una tablet mide 18 cm de ancho y 24 cm de alto. ¿Cuánto mide su diagonal? {tri:24 cm,18 cm,x} || \(x = \sqrt{18^2 + 24^2} = \sqrt{900} = 30\). La diagonal mide 30 cm.
 I: Una persona camina 20 km hacia el este y luego 21 km hacia el norte. ¿A qué distancia en línea recta quedó del punto de partida? {tri:21 km,20 km,x} || \(x = \sqrt{20^2 + 21^2} = \sqrt{841} = 29\). Quedó a 29 km del punto de partida.
+# int2 | Todos los temas | Evaluación integradora
+> Un **repaso rápido** de los 6 temas de la Evaluación integradora: números naturales, números enteros, ecuaciones con números enteros, números racionales, ecuaciones con números racionales y teorema de Pitágoras. Cada tema tiene lo esencial y un ejemplo resuelto paso a paso. Para la teoría completa y más práctica de cada tema, mirá el apunte de ese tema. Al final hay **un ejercicio de cada tema**, como en la evaluación, con sus respuestas.
+## Números naturales: cálculo combinado
+R: 1.° :: paréntesis
+R: 2.° :: potencias y raíces
+R: 3.° :: productos y cocientes (en el orden en que aparecen)
+R: 4.° :: sumas y restas (en el orden en que aparecen)
+T: Todos los resultados, incluso los parciales, son números naturales.
+E: cálculo combinado
+Q: \(5^2 : 5 + (12 - 3)\cdot 2 - \sqrt{36} + \sqrt[3]{1}\)
+P: Potencias, raíces y el paréntesis: \(5^2 = 25\), \(12 - 3 = 9\), \(\sqrt{36} = 6\), \(\sqrt[3]{1} = 1\).
+P: Productos y cocientes: \(25 : 5 = 5\) y \(9\cdot 2 = 18\).
+P: Sumas y restas en orden: \(5 + 18 - 6 + 1 = 18\).
+A: \(18\)
+X: Resolvé cada cálculo.
+I: \(3^2 : 3 + (14 - 6)\cdot 4 - \sqrt{49} + \sqrt[3]{64}\) || \(9 : 3 + 8\cdot 4 - 7 + 4 = 3 + 32 - 7 + 4 = 32\)
+I: \(9^2 : 9 + (21 - 12)\cdot 2 - \sqrt{4} + \sqrt[3]{27}\) || \(81 : 9 + 9\cdot 2 - 2 + 3 = 9 + 18 - 2 + 3 = 28\)
+I: \(5^2 : 5 + (40 - 28)\cdot 3 - \sqrt{121} + \sqrt[3]{1000}\) || \(25 : 5 + 12\cdot 3 - 11 + 10 = 5 + 36 - 11 + 10 = 40\)
+## Números enteros: cálculo combinado
+R: Exponente par :: el resultado es **positivo**: \((-2)^2 = 4\).
+R: Exponente impar :: el resultado es **negativo**: \((-2)^3 = -8\).
+R: Raíz cúbica de un negativo :: existe y es **negativa**: \(\sqrt[3]{-8} = -2\).
+R: Raíz cuadrada de un negativo :: **no tiene solución** en los números reales.
+T: ¡Ojo con el signo de adelante! Si un término está precedido por un signo menos, le cambia el signo: \(-(-6) = +6\).
+E: cálculo combinado
+Q: \(\sqrt[3]{-1}\cdot \sqrt[3]{-8} + \left[(-2)^2\right]^3 : \left[(-2)^2\right]^2 - 3\cdot (-2)\)
+P: Raíces cúbicas: \(\sqrt[3]{-1} = -1\) y \(\sqrt[3]{-8} = -2\), entonces \((-1)\cdot (-2) = 2\).
+P: Potencias: \(\left[(-2)^2\right]^3 = 4^3 = 64\) y \(\left[(-2)^2\right]^2 = 4^2 = 16\), entonces \(64 : 16 = 4\).
+P: Último término: \(3\cdot (-2) = -6\), y como está precedido por un signo menos: \(-(-6) = +6\).
+P: Resultado: \(2 + 4 + 6 = 12\).
+A: \(12\)
+X: Resolvé cada cálculo.
+I: \(\sqrt[3]{-27}\cdot \sqrt[3]{-1} + \left[(-4)^2\right]^3 : \left[(-4)^2\right]^2 - 2\cdot (-7)\) || \((-3)\cdot (-1) = 3\); \(4096 : 256 = 16\); \(-2\cdot (-7) = +14\). Total: \(3 + 16 + 14 = 33\)
+I: \(\sqrt[3]{-125}\cdot \sqrt[3]{-8} + \left[(-3)^2\right]^3 : \left[(-3)^2\right]^2 - 5\cdot (-2)\) || \((-5)\cdot (-2) = 10\); \(729 : 81 = 9\); \(-5\cdot (-2) = +10\). Total: \(10 + 9 + 10 = 29\)
+I: \(\sqrt[3]{-1}\cdot \sqrt[3]{-64} + \left[(-5)^2\right]^3 : \left[(-5)^2\right]^2 - 3\cdot (-4)\) || \((-1)\cdot (-4) = 4\); \(15625 : 625 = 25\); \(-3\cdot (-4) = +12\). Total: \(4 + 25 + 12 = 41\)
+## Ecuaciones con números enteros
+R: Potencia 0 :: cualquier número distinto de 0 elevado a la 0 da **1**: \((-2)^0 = 1\).
+R: Cuadrado igualado a un positivo :: hay **dos soluciones**: una con la raíz positiva y otra con la raíz negativa.
+T: Primero se resuelve el lado que no tiene x. Después se despeja el cuadrado completo (no hace falta desarrollarlo) y se saca la raíz cuadrada.
+E: ecuación con un cuadrado
+Q: \((x + 2)^2 - 4 = 3^2\cdot (-2)^0 + \sqrt{9}\)
+P: Resolvemos el lado derecho: \(3^2\cdot (-2)^0 + \sqrt{9} = 9\cdot 1 + 3 = 12\). Nos queda: \((x + 2)^2 - 4 = 12\).
+P: Despejamos el cuadrado: \((x + 2)^2 = 12 + 4 = 16\).
+P: Sacamos raíz cuadrada (dos soluciones): \(x + 2 = 4\) o \(x + 2 = -4\).
+A: \(x = 2\) ó \(x = -6\)
+X: Resolvé cada ecuación.
+I: \((x + 1)^2 - 8 = 4^2\cdot (-3)^0 + \sqrt{1}\) || Lado derecho: \(16 + 1 = 17\). \((x + 1)^2 = 25\), \(x + 1 = 5\) o \(x + 1 = -5\). \(x = 4\) ó \(x = -6\)
+I: \((x + 8)^2 - 26 = 2^2\cdot (-9)^0 + \sqrt{36}\) || Lado derecho: \(4 + 6 = 10\). \((x + 8)^2 = 36\), \(x + 8 = 6\) o \(x + 8 = -6\). \(x = -2\) ó \(x = -14\)
+I: \((x + 3)^2 - 28 = 7^2\cdot (-5)^0 + \sqrt{16}\) || Lado derecho: \(49 + 4 = 53\). \((x + 3)^2 = 81\), \(x + 3 = 9\) o \(x + 3 = -9\). \(x = 6\) ó \(x = -12\)
+## Números racionales: cálculo combinado
+T: Es la misma jerarquía de operaciones que con los naturales y los enteros, pero ahora con fracciones y decimales. Conviene **pasar los decimales a fracción** antes de empezar.
+R: Potencia de una fracción :: se elevan el numerador y el denominador: \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\).
+R: Raíz de una fracción :: se saca la raíz del numerador y del denominador: \(\sqrt{\frac{1}{9}} = \frac{1}{3}\).
+R: Potencias de igual base :: en el producto se **suman** los exponentes y en el cociente se **restan**.
+R: Dividir fracciones :: se multiplica por la fracción dada vuelta: \(\frac{1}{3} : \frac{1}{2} = \frac{1}{3}\cdot 2 = \frac{2}{3}\).
+E: cálculo combinado
+Q: \(\left(0{,}1 + \left(\frac{1}{2}\right)^2\right)\cdot \frac{2}{3} - \sqrt{\frac{1}{9}} : \frac{1}{2} + \left(\frac{1}{2}\right)^{2}\cdot \left(\frac{1}{2}\right)^{-1} : \left(\frac{1}{2}\right)^{1}\)
+P: Pasamos \(0{,}1\) a fracción y resolvemos el paréntesis: \(\frac{1}{10} + \frac{1}{4} = \frac{2}{20} + \frac{5}{20} = \frac{7}{20}\).
+P: Resolvemos la raíz: \(\sqrt{\frac{1}{9}} = \frac{1}{3}\).
+P: En el último término todas las potencias tienen la misma base: \(2 - 1 - 1 = 0\), entonces \(\left(\frac{1}{2}\right)^0 = 1\).
+P: Multiplicamos y dividimos: \(\frac{7}{20}\cdot \frac{2}{3} = \frac{7}{30}\) y \(\frac{1}{3} : \frac{1}{2} = \frac{2}{3}\).
+P: Sumamos y restamos: \(\frac{7}{30} - \frac{2}{3} + 1 = \frac{7}{30} - \frac{20}{30} + \frac{30}{30} = \frac{17}{30}\).
+A: \(\frac{17}{30}\)
+X: Resolvé cada cálculo.
+I: \(\left(0{,}3 + \left(\frac{1}{5}\right)^2\right)\cdot \frac{5}{2} - \sqrt{\frac{1}{4}} : \frac{3}{4} + \left(\frac{2}{3}\right)^{2}\cdot \left(\frac{2}{3}\right)^{-1} : \left(\frac{2}{3}\right)^{1}\) || Paréntesis: \(\frac{17}{50}\); raíz: \(\frac{1}{2}\); último término: exponente \(2 + (-1) - 1 = 0\), da \(1\). \(\frac{17}{20} - \frac{2}{3} + 1 = \frac{71}{60}\)
+I: \(\left(0{,}5 + \left(\frac{1}{4}\right)^2\right)\cdot \frac{8}{9} - \sqrt{\frac{25}{36}} : \frac{5}{3} + \left(\frac{4}{5}\right)^{3}\cdot \left(\frac{4}{5}\right)^{-1} : \left(\frac{4}{5}\right)^{1}\) || Paréntesis: \(\frac{9}{16}\); raíz: \(\frac{5}{6}\); último término: exponente \(3 + (-1) - 1 = 1\), da \(\frac{4}{5}\). \(\frac{1}{2} - \frac{1}{2} + \frac{4}{5} = \frac{4}{5}\)
+I: \(\left(0{,}2 + \left(\frac{1}{3}\right)^2\right)\cdot \frac{9}{4} - \sqrt{\frac{16}{9}} : \frac{2}{3} + \left(\frac{3}{2}\right)^{2}\cdot \left(\frac{3}{2}\right)^{-1} : \left(\frac{3}{2}\right)^{1}\) || Paréntesis: \(\frac{14}{45}\); raíz: \(\frac{4}{3}\); último término: exponente \(2 + (-1) - 1 = 0\), da \(1\). \(\frac{7}{10} - 2 + 1 = -\frac{3}{10}\)
+## Ecuaciones con números racionales
+T: Primero se resuelve todo el lado de la ecuación que **no tiene x** (potencias, raíces y decimales), y recién después se despeja la x, pasando de miembro los términos con su operación inversa.
+R: Lo que resta :: pasa sumando.
+R: Lo que multiplica a la x :: pasa dividiendo (o se multiplica por la fracción dada vuelta).
+E: ecuación con fracciones y decimales
+Q: \(\frac{1}{2}x - 0{,}5 = (-0{,}2)^2 + \sqrt{\frac{1}{16}}\)
+P: Resolvemos el lado derecho: \((-0{,}2)^2 + \sqrt{\frac{1}{16}} = 0{,}04 + 0{,}25 = 0{,}29\). Nos queda: \(\frac{1}{2}x - 0{,}5 = 0{,}29\).
+P: Pasamos \(-0{,}5\) sumando: \(\frac{1}{2}x = 0{,}29 + 0{,}5 = 0{,}79\).
+P: Pasamos \(\frac{1}{2}\) dividiendo (o multiplicamos por 2): \(x = 0{,}79\cdot 2 = 1{,}58\).
+A: \(x = 1{,}58 = \frac{79}{50}\)
+X: Resolvé cada ecuación.
+I: \(\frac{1}{4}x - 0{,}2 = (-0{,}1)^2 + \sqrt{\frac{1}{4}}\) || Lado derecho: \(0{,}01 + \frac{1}{2} = \frac{51}{100}\). \(\frac{1}{4}x = \frac{51}{100} + \frac{1}{5} = \frac{71}{100}\). \(x = \frac{71}{100}\cdot 4 = \frac{71}{25}\)
+I: \(\frac{2}{3}x - 0{,}3 = (-0{,}2)^2 + \sqrt{\frac{1}{25}}\) || Lado derecho: \(0{,}04 + \frac{1}{5} = \frac{6}{25}\). \(\frac{2}{3}x = \frac{6}{25} + \frac{3}{10} = \frac{27}{50}\). \(x = \frac{27}{50}\cdot \frac{3}{2} = \frac{81}{100}\)
+I: \(\frac{3}{5}x - 0{,}1 = (-0{,}3)^2 + \sqrt{\frac{1}{16}}\) || Lado derecho: \(0{,}09 + \frac{1}{4} = \frac{17}{50}\). \(\frac{3}{5}x = \frac{17}{50} + \frac{1}{10} = \frac{11}{25}\). \(x = \frac{11}{25}\cdot \frac{5}{3} = \frac{11}{15}\)
+## Teorema de Pitágoras
+T: En todo triángulo rectángulo, la **hipotenusa** (el lado opuesto al ángulo recto) al cuadrado es igual a la suma de los **catetos** al cuadrado.
+R: Hipotenusa :: \(c^2 = a^2 + b^2\), entonces \(c = \sqrt{a^2 + b^2}\)
+R: Cateto :: \(a^2 = c^2 - b^2\), entonces \(a = \sqrt{c^2 - b^2}\)
+E: problema
+Q: Una escalera apoyada contra una pared llega hasta 24 m de altura, con la base a 7 m de la pared. ¿Cuánto mide la escalera? {tri:24 m,7 m,x}
+P: Aplicamos el teorema: \(x^2 = 7^2 + 24^2 = 49 + 576 = 625\).
+P: Sacamos raíz cuadrada: \(x = \sqrt{625} = 25\).
+A: la escalera mide 25 m.
+X: Resolvé cada problema. Hacé un dibujo y marcá cuál es la hipotenusa.
+I: Un terreno rectangular mide 12 m de ancho y 35 m de largo. ¿Cuánto mide su diagonal? {tri:12 m,35 m,x} || \(x = \sqrt{12^2 + 35^2} = \sqrt{1369} = 37\) m
+I: Una rampa sube 15 cm de altura y avanza 36 cm en el piso. ¿Cuánto mide la rampa? {tri:15 cm,36 cm,x} || \(x = \sqrt{15^2 + 36^2} = \sqrt{1521} = 39\) cm
+I: Un cable va desde la punta de un mástil de 40 m hasta un punto del suelo a 9 m de la base. ¿Cuánto mide el cable? {tri:40 m,9 m,x} || \(x = \sqrt{40^2 + 9^2} = \sqrt{1681} = 41\) m
+## Practicá como en la evaluación
+T: Un ejercicio de cada tema, con la misma estructura que la Evaluación integradora. Resolvelos en una hoja mostrando todo el procedimiento y después compará con la solución.
+X: Un ejercicio de cada tema.
+I: **Números naturales.** \(8^2 : 8 + (15 - 7)\cdot 3 - \sqrt{25} + \sqrt[3]{8}\) || \(64 : 8 + 8\cdot 3 - 5 + 2 = 8 + 24 - 5 + 2 = 29\)
+I: **Números enteros.** \(\sqrt[3]{-64}\cdot \sqrt[3]{-1} + \left[(-3)^2\right]^3 : \left[(-3)^2\right]^2 - 6\cdot (-3)\) || \((-4)\cdot (-1) = 4\); \(729 : 81 = 9\); \(-6\cdot (-3) = +18\). Total: \(4 + 9 + 18 = 31\)
+I: **Ecuaciones con números enteros.** \((x + 4)^2 - 18 = 4^2\cdot (-5)^0 + \sqrt{4}\) || Lado derecho: \(16 + 2 = 18\). \((x + 4)^2 = 36\), \(x + 4 = 6\) o \(x + 4 = -6\). \(x = 2\) ó \(x = -10\)
+I: **Números racionales.** \(\left(0{,}2 + \left(\frac{1}{3}\right)^2\right)\cdot \frac{3}{4} - \sqrt{\frac{1}{4}} : \frac{1}{3} + \left(\frac{2}{3}\right)^{2}\cdot \left(\frac{2}{3}\right)^{-1} : \left(\frac{2}{3}\right)^{1}\) || Paréntesis: \(\frac{14}{45}\); raíz: \(\frac{1}{2}\); último término: exponente \(2 + (-1) - 1 = 0\), da \(1\). \(\frac{7}{30} - \frac{3}{2} + 1 = -\frac{4}{15}\)
+I: **Ecuaciones con números racionales.** \(\frac{3}{4}x - 0{,}4 = (-0{,}1)^2 + \sqrt{\frac{1}{25}}\) || Lado derecho: \(0{,}01 + \frac{1}{5} = \frac{21}{100}\). \(\frac{3}{4}x = \frac{21}{100} + \frac{2}{5} = \frac{61}{100}\). \(x = \frac{61}{100}\cdot \frac{4}{3} = \frac{61}{75}\)
+I: **Teorema de Pitágoras.** Hallá la hipotenusa del triángulo rectángulo cuyos catetos miden 13 cm y 84 cm. {tri:13 cm,84 cm,x} || \(x = \sqrt{13^2 + 84^2} = \sqrt{169 + 7056} = \sqrt{7225} = 85\) cm
 `;
