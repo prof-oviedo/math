@@ -1,5 +1,90 @@
 // Contenido de "Aprendé y practicá" de 4.º año (formato explicado en notes.js)
 window.AP4=String.raw`
+# int | Evaluación integradora | Repaso integrador
+> Un **repaso rápido y condensado** de los 5 temas de la Evaluación integradora: sistemas de ecuaciones, función cuadrática, ecuaciones de segundo grado, operaciones combinadas con polinomios y raíces de funciones polinómicas. Para la teoría completa y más práctica de cada tema, mirá el apunte de ese tema. Al final está el **Repaso integrador**: un ejercicio de cada tema, como en la evaluación, con sus respuestas.
+## Sistema de ecuaciones
+T: Un sistema de dos ecuaciones con dos incógnitas se puede resolver por **sustitución** (despejar una variable en una ecuación y reemplazarla en la otra), **igualación** (despejar la misma variable en las dos ecuaciones e igualar) o **sumas y restas** (multiplicar las ecuaciones por números convenientes para que, al sumarlas, se cancele una variable).
+T: La solución \((x;\ y)\) es el **punto donde se cortan las dos rectas** al graficarlas.
+E: por sumas y restas
+Q: \(\begin{cases} 2x + y = 9 \\ x - y = 6 \end{cases}\)
+P: Sumamos las dos ecuaciones miembro a miembro; el término en \(y\) se cancela: \((2x + y) + (x - y) = 9 + 6\).
+P: Queda \(3x = 15\), entonces \(x = 5\).
+P: Reemplazamos en la segunda ecuación: \(5 - y = 6\), entonces \(y = -1\).
+P: Para graficar despejamos \(y\) en cada ecuación: \(y = -2x + 9\) e \(y = x - 6\). Las dos rectas se cortan en \((5;\ -1)\).
+G: x -2..8 y -7..10 | 4:fn -2,9 | 4:fn 1,-6 #2e8b57 | 4:pt 5,-1 (5; -1)
+A: \((x;\ y) = (5;\ -1)\)
+X: Resuelvan cada sistema por el método que prefieran y grafiquen.
+I: \(\begin{cases} x + y = 1 \\ 2x - y = 8 \end{cases}\) || \((x;\ y) = (3;\ -2)\). Rectas: \(y = -x + 1\) e \(y = 2x - 8\). {plot:x -2..6 y -9..4 | 0:fn -1,1 | 0:fn 2,-8 #2e8b57 | 0:pt 3,-2 (3; -2)}
+I: \(\begin{cases} 3x - 2y = -1 \\ x + y = 8 \end{cases}\) || \((x;\ y) = (3;\ 5)\). Rectas: \(y = \frac{3}{2}x + \frac{1}{2}\) e \(y = -x + 8\). {plot:x -2..8 y -2..10 | 0:fn 3/2,1/2 | 0:fn -1,8 #2e8b57 | 0:pt 3,5 (3; 5)}
+I: \(\begin{cases} 2x + 5y = -4 \\ 3x - y = 11 \end{cases}\) || \((x;\ y) = (3;\ -2)\). Rectas: \(y = -\frac{2}{5}x - \frac{4}{5}\) e \(y = 3x - 11\). {plot:x -2..6 y -8..4 | 0:fn -2/5,-4/5 | 0:fn 3,-11 #2e8b57 | 0:pt 3,-2 (3; -2)}
+## Función cuadrática
+R: Raíces :: con la fórmula resolvente \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).
+R: Vértice :: \(x_v = \frac{-b}{2a}\) (el promedio de las raíces) e \(y_v = f(x_v)\).
+R: Forma canónica :: \(a\,(x - x_v)^2 + y_v\)
+R: Forma factorizada :: \(a\,(x - x_1)(x - x_2)\), con \(x_1\) y \(x_2\) las raíces.
+E: \(f(x) = x^2 + 2x - 8\)
+P: Raíces: \(x = \frac{-2 \pm \sqrt{4 + 32}}{2} = \frac{-2 \pm 6}{2}\), entonces \(x_1 = 2\) y \(x_2 = -4\).
+P: Vértice: \(x_v = \frac{-2}{2} = -1\); \(y_v = f(-1) = 1 - 2 - 8 = -9\). \(V = (-1;\ -9)\) y el eje de simetría es \(x = -1\).
+P: Forma canónica: \(f(x) = (x + 1)^2 - 9\). Forma factorizada: \(f(x) = (x - 2)(x + 4)\).
+P: Ordenada al origen: \(f(0) = -8\). Su punto simétrico respecto del eje es \((-2;\ -8)\).
+P: Trazamos la parábola (abre hacia arriba porque \(a = 1 > 0\)).
+G: x -5..3 y -10..3 | 1:pt -4,0 (-4; 0) | 1:pt 2,0 (2; 0) | 2:pt -1,-9 V(-1; -9) | 2:vl -1 eje x = -1 | 4:pt 0,-8 (0; -8) | 4:sg 0,-8,-2,-8 | 4:pt -2,-8 (-2; -8) | 5:fn 1,2,-8
+A: Raíces \(2\) y \(-4\); \(V = (-1;\ -9)\); canónica \((x + 1)^2 - 9\); factorizada \((x - 2)(x + 4)\).
+X: Para cada función, hallen las raíces y el vértice, escríbanla en forma canónica y factorizada, y grafíquenla.
+I: \(f(x) = x^{2} - 6x - 7\) || Raíces \(-1\) y \(7\); \(V = (3;\ -16)\); canónica \((x - 3)^2 - 16\); factorizada \((x + 1)(x - 7)\). {plot:x -2..8 y -17..3 | 0:pt -1,0 (-1; 0) | 0:pt 7,0 (7; 0) | 0:pt 3,-16 V(3; -16) | 0:vl 3 eje x = 3 | 0:pt 0,-7 (0; -7) | 0:fn 1,-6,-7}
+I: \(f(x) = -x^{2} - 2x + 15\) || Raíces \(-5\) y \(3\); \(V = (-1;\ 16)\); canónica \(-(x + 1)^2 + 16\); factorizada \(-(x + 5)(x - 3)\). {plot:x -6..4 y -3..17 | 0:pt -5,0 (-5; 0) | 0:pt 3,0 (3; 0) | 0:pt -1,16 V(-1; 16) | 0:vl -1 eje x = -1 | 0:pt 0,15 (0; 15) | 0:fn -1,-2,15}
+I: \(f(x) = x^{2} + 8x + 12\) || Raíces \(-6\) y \(-2\); \(V = (-4;\ -4)\); canónica \((x + 4)^2 - 4\); factorizada \((x + 6)(x + 2)\). {plot:x -8..1 y -5..13 | 0:pt -6,0 (-6; 0) | 0:pt -2,0 (-2; 0) | 0:pt -4,-4 V(-4; -4) | 0:vl -4 eje x = -4 | 0:pt 0,12 (0; 12) | 0:fn 1,8,12}
+## Ecuación de segundo grado
+T: En ecuaciones del tipo \(k\cdot x\,(x + m) = (x + n)^2 + c\) hay que **desarrollar** el producto de la izquierda y el **cuadrado del binomio** de la derecha, **pasar todos los términos a un solo miembro** (igualando a 0) y resolver la ecuación con la fórmula resolvente.
+T: ¡Ojo! \((x + n)^2 = x^2 + 2nx + n^2\). No es \(x^2 + n^2\).
+E: \(3x\,(x + 4) = (x + 1)^2 + 27\)
+P: Desarrollamos: \(3x^2 + 12x = x^2 + 2x + 1 + 27\).
+P: Pasamos todo a la izquierda: \(2x^2 + 10x - 28 = 0\). Dividiendo por 2: \(x^2 + 5x - 14 = 0\).
+P: Resolvemos: \(x = \frac{-5 \pm \sqrt{25 + 56}}{2} = \frac{-5 \pm 9}{2}\).
+A: \(x_1 = 2\) y \(x_2 = -7\)
+X: Resuelvan cada ecuación.
+I: \(2x\,(x + 2) = (x + 3)^2 - 1\) || \(2x^2 + 4x = x^2 + 6x + 8\), queda \(x^2 - 2x - 8 = 0\). Soluciones: \(x_1 = 4\) y \(x_2 = -2\).
+I: \(3x\,(x + 2) = (x + 1)^2 + 15\) || \(3x^2 + 6x = x^2 + 2x + 16\), queda \(2x^2 + 4x - 16 = 0\), o sea \(x^2 + 2x - 8 = 0\). Soluciones: \(x_1 = 2\) y \(x_2 = -4\).
+I: \(2x\,(x - 4) = (x - 3)^2 + 15\) || \(2x^2 - 8x = x^2 - 6x + 24\), queda \(x^2 - 2x - 24 = 0\). Soluciones: \(x_1 = 6\) y \(x_2 = -4\).
+## Operaciones combinadas con polinomios
+R: 1 :: Resolver primero las multiplicaciones (incluida la del corchete: primero se suma o resta lo de adentro y después se multiplica por el otro polinomio).
+R: 2 :: Resolver la división por Ruffini por separado (se indica con \(:\)).
+R: 3 :: Sumar y restar los resultados parciales respetando los signos, y reducir términos semejantes.
+E: \(\Big[(x^2 + 2x - 1) + (2x^2 - x + 3)\Big]\cdot(x + 2) - (x^3 + 2x^2 - 5x + 2) : (x - 1)\)
+P: Resolvemos el corchete: \((x^2 + 2x - 1) + (2x^2 - x + 3) = 3x^2 + x + 2\).
+P: Multiplicamos: \((3x^2 + x + 2)\cdot(x + 2) = 3x^3 + 7x^2 + 4x + 4\).
+P: Dividimos por Ruffini: \((x^3 + 2x^2 - 5x + 2) : (x - 1) = x^2 + 3x - 2\) (resto 0). {ruf:1,2,-5,2;1}
+P: Combinamos los resultados: \((3x^3 + 7x^2 + 4x + 4) - (x^2 + 3x - 2) = 3x^3 + 6x^2 + x + 6\).
+A: \(3x^3 + 6x^2 + x + 6\)
+T: **Atención:** cuando la división es exacta (resto 0), lo que se suma o resta con los demás términos es el **cociente** que da Ruffini, **no el dividendo** original.
+X: Resuelvan cada operación combinada.
+I: \(\Big[(x^2 - x + 4) + (x^2 + 3x - 2)\Big]\cdot(x + 1) - (x^3 - 4x^2 + x + 6) : (x - 2)\) || Corchete: \(2x^2 + 2x + 2\). Producto: \(2x^3 + 4x^2 + 4x + 2\). Ruffini: \(x^2 - 2x - 3\) (resto 0). Resultado: \(2x^3 + 3x^2 + 6x + 5\). {ruf:1,-4,1,6;2}
+I: \(\Big[(3x^2 + x - 1) - (x^2 - 2x + 3)\Big]\cdot(x - 2) + (x^3 + x^2 - 5x + 3) : (x - 1)\) || Corchete: \(2x^2 + 3x - 4\). Producto: \(2x^3 - x^2 - 10x + 8\). Ruffini: \(x^2 + 2x - 3\) (resto 0). Resultado: \(2x^3 - 8x + 5\). {ruf:1,1,-5,3;1}
+## Raíces de funciones polinómicas
+T: El **grado** de una función polinómica es la **suma de las multiplicidades** de todas sus raíces.
+R: Raíz simple (multiplicidad 1) :: la curva **corta** el eje \(x\).
+R: Raíz de multiplicidad par (2, 4, …) :: la curva **toca** el eje sin cruzarlo.
+R: Grado par :: los dos extremos del gráfico van **para el mismo lado**.
+R: Grado impar :: los extremos van **en sentidos opuestos**.
+T: Además, a mayor grado, más giros (máximos y mínimos) puede tener el gráfico. Una función de grado 4 tiene **como máximo 4 raíces**.
+E: ¿Cuál o cuáles de los siguientes gráficos pueden representar una función polinómica de grado 4?
+Q: {poly:1;-3:1,0:1,2:1,5:1;Opción a} {poly:1;3:4;Opción b} {poly:1;-4:1,-2:1,0:1,1:1,3:1;Opción c} {poly:1;-3:1,-1:1,0:1,2:1,3:1,4:1;Opción d}
+P: a) tiene 4 raíces simples (\(-3\), \(0\), \(2\) y \(5\)): 1 + 1 + 1 + 1 = 4, y los dos extremos van para el mismo lado. **Sí**.
+P: b) tiene una sola raíz, \(x = 3\), de multiplicidad 4: toca el eje sin cruzarlo, y los dos extremos van para el mismo lado. **Sí**.
+P: c) tiene los extremos en sentidos opuestos: es de grado impar (grado 5). **No**.
+P: d) tiene 6 raíces simples: demasiadas raíces y giros para grado 4 (es de grado 6). **No**.
+A: a) y b) pueden ser de grado 4.
+X: Para cada grupo de gráficos, indiquen cuál o cuáles pueden representar una función polinómica de grado 4.
+I: {poly:1;-2:2,1:1,3:1;Opción a} {poly:-1;-3:1,-1:1,2:1;Opción b} {poly:1;-4:1,-2:1,-1:1,1:1,2:1,4:1;Opción c} {poly:-1;-2:1,0:1,2:1,4:1;Opción d} || **a) y d)**. a) toca en \(-2\) (doble) y corta en \(1\) y \(3\): 2 + 1 + 1 = 4. d) tiene 4 raíces simples y los dos extremos hacia abajo. b) es de grado impar y c) tiene 6 raíces.
+I: {poly:1;-3:1,-1:1,0:1,2:1,4:1;Opción a} {poly:1;-1:2,2:2;Opción b} {poly:1;0:4;Opción c} {poly:1;-3:3,1:1,3:1;Opción d} || **b) y c)**. b) toca en \(-1\) y en \(2\) (dos raíces dobles): 2 + 2 = 4. c) tiene una sola raíz, \(x = 0\), de multiplicidad 4. a) y d) tienen los extremos en sentidos opuestos: son de grado impar.
+## Repaso integrador
+T: Un ejercicio de cada tema, con la misma estructura que la Evaluación integradora. Resolvelos en una hoja mostrando todo el procedimiento y después compará con la solución.
+X: Repaso integrador.
+I: **Sistema de ecuaciones.** Resuelvan por el método que prefieran y grafiquen: \(\begin{cases} x - 2y = 2 \\ 3x + y = -15 \end{cases}\) || \((x;\ y) = (-4;\ -3)\). Las dos rectas se cortan en ese punto. {plot:x -7..4 y -7..4 | 0:fn 1/2,-1 | 0:fn -3,-15 #2e8b57 | 0:pt -4,-3 (-4; -3)}
+I: **Función cuadrática.** Dada \(f(x) = x^2 + 2x - 35\), hallen en forma analítica sus raíces y su vértice, escríbanla en forma canónica y en forma factorizada, y realicen su gráfico. || Raíces \(x = -7\) y \(x = 5\); vértice \((-1;\ -36)\); canónica \((x + 1)^2 - 36\); factorizada \((x + 7)(x - 5)\). {plot:x -9..7 y -38..14 | 0:pt -7,0 (-7; 0) | 0:pt 5,0 (5; 0) | 0:pt -1,-36 V(-1; -36) | 0:vl -1 eje x = -1 | 0:fn 1,2,-35}
+I: **Ecuación de segundo grado.** Resuelvan: \(2x\,(x + 6) = (x + 4)^2 + 29\) || \(2x^2 + 12x = x^2 + 8x + 45\), queda \(x^2 + 4x - 45 = 0\). Soluciones: \(x = -9\) y \(x = 5\).
+I: **Operación combinada con polinomios.** Resuelvan: \(\Big[(3x^2 - 2x + 1) - (x^2 + 4x - 2)\Big]\cdot(x + 3) + (x^3 + x^2 - 8x - 12) : (x + 2)\) || Corchete: \(2x^2 - 6x + 3\). Producto: \(2x^3 - 15x + 9\). Ruffini: \((x^3 + x^2 - 8x - 12) : (x + 2) = x^2 - x - 6\) (resto 0). Resultado final: \(2x^3 + x^2 - 16x + 3\). {ruf:1,1,-8,-12;-2}
+I: **Raíces de funciones polinómicas.** ¿Cuál o cuáles de los siguientes gráficos pueden representar una función polinómica de grado 4? {poly:1;-4:1,-3:1,-1:1,1:1,2:1,4:1;Opción a} {poly:1;-5:1,-3:1,0:1,4:1;Opción b} {poly:1;-4:1,-2:1,0:1,2:1,3:1;Opción c} {poly:1;-3:4;Opción d} || **b) y d)**. b) tiene 4 raíces simples (\(-5\), \(-3\), \(0\) y \(4\)); d) tiene una sola raíz, \(x = -3\), de multiplicidad 4. a) es de grado 6 (demasiados giros para grado 4) y c) es de grado 5 (extremos en sentidos opuestos).
 # lin | Unidad 1 | Función lineal
 > Para repasar y practicar cómo **hallar la ecuación de una recta** en distintos casos (dado un punto y la pendiente, dados dos puntos, rectas paralelas y perpendiculares), cómo hallar su raíz y cómo graficarla. Cada tema tiene una explicación paso a paso, ejemplos resueltos y ejercicios con sus soluciones, para que puedas autocorregirte.
 ## Elementos de la recta

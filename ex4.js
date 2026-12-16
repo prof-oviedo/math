@@ -687,4 +687,292 @@ window.EX4=String.raw`
 - \(h(x) = (x + 3)^{2}x^{3}(x - 2)^{3}\)
 - \(h(x) = (x + 3)x^{2}(x - 2)^{5}\)
 = \((x + 3)x^{4}(x - 2)^{3}\): grado 8, 3 raíces distintas, multiplicidades 1, 4, 3. Cada una de las otras falla en alguna condición. {poly:1;-3:1,0:4,2:3}
+% i1 | Evaluación integradora 1
+@ Sistema de ecuaciones
+? Resolvé por el método que prefieras (sustitución, igualación o sumas y restas): \(\begin{cases} 3x + 2y = 4 \\ x - 4y = 6 \end{cases}\)
++ \((2;\ -1)\)
+- \((-1;\ 2)\)
+- \((-2;\ -1)\)
+- \((2;\ 1)\)
+= Verificación: \(3\cdot(2) + 2\cdot(-1) = 4\) y \(1\cdot(2) - 4\cdot(-1) = 6\). ✓
+? Para graficar el mismo sistema, se despeja \(y\) en cada ecuación. ¿Qué rectas quedan?
++ \(y = - \frac{3}{2}x + 2\) e \(y = \frac{1}{4}x - \frac{3}{2}\)
+- \(y = \frac{3}{2}x + 2\) e \(y = - \frac{1}{4}x - \frac{3}{2}\)
+- \(y = - \frac{3}{2}x - 2\) e \(y = \frac{1}{4}x + \frac{3}{2}\)
+- \(y = \frac{3}{2}x - 2\) e \(y = \frac{1}{4}x - \frac{3}{2}\)
+= Las dos rectas se cortan en la solución del sistema, \((2;\ -1)\). {plot:x -3..7 y -9..7 | 0:fn -3/2,2 | 0:fn 1/4,-3/2 #2e8b57 | 0:pt 2,-1 (2; -1)}
+@ Función cuadrática
+? Dada \(f(x) = x^{2} - 2x - 15\), ¿cuáles son sus raíces?
++ \(x_1 = -3\) y \(x_2 = 5\)
+- \(x_1 = -5\) y \(x_2 = 3\)
+- \(x_1 = -4\) y \(x_2 = 4\)
+- \(x_1 = -1\) y \(x_2 = 7\)
+= Con la fórmula resolvente: \(x = \frac{2 \pm \sqrt{64}}{2}\).
+? Dada \(f(x) = x^{2} - 2x - 15\), ¿cuál es su vértice?
++ \(V = (1;\ -16)\)
+- \(V = (-1;\ -16)\)
+- \(V = (-16;\ 1)\)
+- \(V = (1;\ -15)\)
+= \(x_v = \frac{-3 + 5}{2} = 1\) (el promedio de las raíces) e \(y_v = f(1) = -16\).
+? Dada \(f(x) = x^{2} - 2x - 15\), ¿cuál es su forma canónica?
++ \(f(x) = (x - 1)^2 - 16\)
+- \(f(x) = (x + 1)^2 - 16\)
+- \(f(x) = (x - 1)^2 + 16\)
+- \(f(x) = -(x - 1)^2 - 16\)
+= Forma canónica: \(a\,(x - x_v)^2 + y_v\).
+? Dada \(f(x) = x^{2} - 2x - 15\), ¿cuál es su forma factorizada?
++ \(f(x) = (x + 3)(x - 5)\)
+- \(f(x) = (x - 3)(x + 5)\)
+- \(f(x) = -(x + 3)(x - 5)\)
+- \(f(x) = (x + 3)(x + 5)\)
+= Forma factorizada: \(a\,(x - x_1)(x - x_2)\).
+? Dada \(f(x) = x^{2} - 2x - 15\), ¿cuál es su gráfico?
++ {plot:x -4..6 y -17..10 | 0:fn 1,-2,-15 | 0:pt -3,0 (-3; 0) | 0:pt 5,0 (5; 0) | 0:pt 1,-16 V(1; -16)}
+- {plot:x -4..6 y -10..17 | 0:fn -1,2,15 | 0:pt -3,0 (-3; 0) | 0:pt 5,0 (5; 0) | 0:pt 1,16 V(1; 16)}
+- {plot:x -6..4 y -17..10 | 0:fn 1,2,-15 | 0:pt -5,0 (-5; 0) | 0:pt 3,0 (3; 0) | 0:pt -1,-16 V(-1; -16)}
+- {plot:x -6..4 y -10..17 | 0:fn -1,-2,15 | 0:pt -5,0 (-5; 0) | 0:pt 3,0 (3; 0) | 0:pt -1,16 V(-1; 16)}
+= Abre hacia arriba (\(a = 1\)), corta al eje \(x\) en \(-3\) y en \(5\), y su vértice es \((1;\ -16)\). La ordenada al origen es \(-15\).
+@ Ecuación de segundo grado
+? En la ecuación \(2x\,(x + 4) = (x + 2)^2 + 17\), al desarrollar y pasar todo a un solo miembro, ¿qué ecuación queda?
++ \(x^{2} + 4x - 21 = 0\)
+- \(x^{2} + 8x - 21 = 0\)
+- \(x^{2} + 4x + 13 = 0\)
+- \(x^{2} - 21 = 0\)
+= Se desarrolla \(2x\,(x + 4) = 2x^{2} + 8x\) y \((x + 2)^2 = x^{2} + 4x + 4\). ¡Ojo! \((a + b)^2 \neq a^2 + b^2\).
+? ¿Cuáles son las soluciones de \(2x\,(x + 4) = (x + 2)^2 + 17\)?
++ \(x_1 = -7\) y \(x_2 = 3\)
+- \(x_1 = -3\) y \(x_2 = 7\)
+- \(x_1 = -7\) y \(x_2 = -3\)
+- \(x_1 = -6\) y \(x_2 = 4\)
+= Queda \(x^{2} + 4x - 21 = 0\). Con la fórmula resolvente: \(x_1 = -7\) y \(x_2 = 3\).
+@ Operación combinada con polinomios
+? En \(\Big[(x^{2} + 3x - 2) + (2x^{2} - x + 1)\Big]\cdot(x - 2) - (x^{3} + x^{2} - 10x + 8) : (x - 2)\), ¿cuánto da lo que está entre corchetes?
++ \(3x^{2} + 2x - 1\)
+- \(- x^{2} + 4x - 3\)
+- \(3x^{2} + 4x - 1\)
+- \(3x^{2} + 2x - 3\)
+= Se suman (o restan) los términos semejantes.
+? ¿Cuánto da \((3x^{2} + 2x - 1)\cdot(x - 2)\)?
++ \(3x^{3} - 4x^{2} - 5x + 2\)
+- \(3x^{3} + 8x^{2} + 3x - 2\)
+- \(3x^{3} - 4x^{2} - x + 2\)
+- \(3x^{3} + 2x^{2} - x\)
+= Se aplica la propiedad distributiva (cada término por cada término) y se juntan los términos semejantes.
+? Con la regla de Ruffini: \((x^{3} + x^{2} - 10x + 8) : (x - 2)\). ¿Cuál es el cociente?
++ \(x^{2} + 3x - 4\)
+- \(x^{2} - x - 8\)
+- \(x^{3} + 3x^{2} - 4x\)
+- \(x^{2} + 5x - 4\)
+= En Ruffini se usa \(2\). {ruf:1,1,-10,8;2}
+? ¿Cuál es el resultado final de \(\Big[(x^{2} + 3x - 2) + (2x^{2} - x + 1)\Big]\cdot(x - 2) - (x^{3} + x^{2} - 10x + 8) : (x - 2)\)?
++ \(3x^{3} - 5x^{2} - 8x + 6\)
+- \(3x^{3} - 3x^{2} - 2x - 2\)
+- \(2x^{3} - 5x^{2} + 5x - 6\)
+- \(- x^{3} + 5x^{2} - 14x + 10\)
+= \((3x^{3} - 4x^{2} - 5x + 2) - (x^{2} + 3x - 4) = 3x^{3} - 5x^{2} - 8x + 6\). ¡Ojo! Se usa el cociente de Ruffini, no el dividendo.
+@ Raíces de funciones polinómicas
+? ¿Cuál o cuáles de los siguientes gráficos pueden representar una función polinómica de grado 4? {poly:1;-3:1,-1:1,2:1,4:1;Opción a} {poly:1;-2:1,0:1,1:1,3:1,5:1;Opción b} {poly:1;-4:1,-3:1,-1:1,1:1,2:1,4:1;Opción c} {poly:1;-1:4;Opción d}
++ Las opciones a) y d)
+- Las opciones a) y b)
+- Las opciones a) y c)
+- Las opciones a), b) y d)
+= a) tiene 4 raíces simples (\(-3\), \(-1\), \(2\) y \(4\)): 1 + 1 + 1 + 1 = 4. d) tiene una sola raíz, \(x = -1\), de multiplicidad 4 (toca el eje sin cruzarlo) y los dos extremos van para el mismo lado. b) es de grado impar (los extremos van en sentidos opuestos) y c) tiene 6 raíces simples: demasiadas para grado 4.
+? En la misma pregunta, ¿por qué la opción b) no puede ser de grado 4?
++ Porque sus extremos van en sentidos opuestos, y eso pasa solo cuando el grado es impar.
+- Porque corta al eje \(x\) en lugar de tocarlo.
+- Porque pasa por el origen de coordenadas.
+- Porque tiene menos de 4 raíces.
+= b) corta al eje en 5 raíces simples (\(-2\), \(0\), \(1\), \(3\) y \(5\)): es de grado 5. En grado par los dos extremos van para el mismo lado.
+% i2 | Evaluación integradora 2
+@ Sistema de ecuaciones
+? Resolvé por el método que prefieras (sustitución, igualación o sumas y restas): \(\begin{cases} 2x + 3y = 7 \\ 5x - y = -8 \end{cases}\)
++ \((-1;\ 3)\)
+- \((3;\ -1)\)
+- \((1;\ 3)\)
+- \((-1;\ -3)\)
+= Verificación: \(2\cdot(-1) + 3\cdot(3) = 7\) y \(5\cdot(-1) - 1\cdot(3) = -8\). ✓
+? Para graficar el mismo sistema, se despeja \(y\) en cada ecuación. ¿Qué rectas quedan?
++ \(y = - \frac{2}{3}x + \frac{7}{3}\) e \(y = 5x + 8\)
+- \(y = \frac{2}{3}x + \frac{7}{3}\) e \(y = -5x + 8\)
+- \(y = - \frac{2}{3}x - \frac{7}{3}\) e \(y = 5x - 8\)
+- \(y = \frac{2}{3}x - \frac{7}{3}\) e \(y = 5x + 8\)
+= Las dos rectas se cortan en la solución del sistema, \((-1;\ 3)\). {plot:x -6..4 y -6..12 | 0:fn -2/3,7/3 | 0:fn 5,8 #2e8b57 | 0:pt -1,3 (-1; 3)}
+@ Función cuadrática
+? Dada \(f(x) = - x^{2} + 2x + 8\), ¿cuáles son sus raíces?
++ \(x_1 = -2\) y \(x_2 = 4\)
+- \(x_1 = -4\) y \(x_2 = 2\)
+- \(x_1 = -3\) y \(x_2 = 3\)
+- \(x_1 = 0\) y \(x_2 = 6\)
+= Con la fórmula resolvente: \(x = \frac{-2 \pm \sqrt{36}}{-2}\).
+? Dada \(f(x) = - x^{2} + 2x + 8\), ¿cuál es su vértice?
++ \(V = (1;\ 9)\)
+- \(V = (-1;\ 9)\)
+- \(V = (9;\ 1)\)
+- \(V = (1;\ 8)\)
+= \(x_v = \frac{-2 + 4}{2} = 1\) (el promedio de las raíces) e \(y_v = f(1) = 9\).
+? Dada \(f(x) = - x^{2} + 2x + 8\), ¿cuál es su forma canónica?
++ \(f(x) = -(x - 1)^2 + 9\)
+- \(f(x) = -(x + 1)^2 + 9\)
+- \(f(x) = -(x - 1)^2 - 9\)
+- \(f(x) = (x - 1)^2 + 9\)
+= Forma canónica: \(a\,(x - x_v)^2 + y_v\).
+? Dada \(f(x) = - x^{2} + 2x + 8\), ¿cuál es su forma factorizada?
++ \(f(x) = -(x + 2)(x - 4)\)
+- \(f(x) = -(x - 2)(x + 4)\)
+- \(f(x) = (x + 2)(x - 4)\)
+- \(f(x) = -(x + 2)(x + 4)\)
+= Forma factorizada: \(a\,(x - x_1)(x - x_2)\).
+? Dada \(f(x) = - x^{2} + 2x + 8\), ¿cuál es su gráfico?
++ {plot:x -4..6 y -17..10 | 0:fn -1,2,8 | 0:pt -2,0 (-2; 0) | 0:pt 4,0 (4; 0) | 0:pt 1,9 V(1; 9)}
+- {plot:x -4..6 y -10..17 | 0:fn 1,-2,-8 | 0:pt -2,0 (-2; 0) | 0:pt 4,0 (4; 0) | 0:pt 1,-9 V(1; -9)}
+- {plot:x -6..4 y -17..10 | 0:fn -1,-2,8 | 0:pt -4,0 (-4; 0) | 0:pt 2,0 (2; 0) | 0:pt -1,9 V(-1; 9)}
+- {plot:x -6..4 y -10..17 | 0:fn 1,2,-8 | 0:pt -4,0 (-4; 0) | 0:pt 2,0 (2; 0) | 0:pt -1,-9 V(-1; -9)}
+= Abre hacia abajo (\(a = -1\)), corta al eje \(x\) en \(-2\) y en \(4\), y su vértice es \((1;\ 9)\). La ordenada al origen es \(8\).
+@ Ecuación de segundo grado
+? En la ecuación \(3x\,(x + 6) = (x + 5)^2 - 15\), al desarrollar y pasar todo a un solo miembro, ¿qué ecuación queda?
++ \(2x^{2} + 8x - 10 = 0\)
+- \(2x^{2} + 18x - 10 = 0\)
+- \(2x^{2} + 8x - 40 = 0\)
+- \(2x^{2} - 4x - 10 = 0\)
+= Se desarrolla \(3x\,(x + 6) = 3x^{2} + 18x\) y \((x + 5)^2 = x^{2} + 10x + 25\). ¡Ojo! \((a + b)^2 \neq a^2 + b^2\).
+? ¿Cuáles son las soluciones de \(3x\,(x + 6) = (x + 5)^2 - 15\)?
++ \(x_1 = -5\) y \(x_2 = 1\)
+- \(x_1 = -1\) y \(x_2 = 5\)
+- \(x_1 = -5\) y \(x_2 = -1\)
+- \(x_1 = -4\) y \(x_2 = 2\)
+= Queda \(2x^{2} + 8x - 10 = 0\), o sea \(x^{2} + 4x - 5 = 0\). Con la fórmula resolvente: \(x_1 = -5\) y \(x_2 = 1\).
+@ Operación combinada con polinomios
+? En \(\Big[(4x^{2} - x + 3) - (x^{2} + 2x - 1)\Big]\cdot(x + 1) + (x^{3} + 2x^{2} - 5x - 6) : (x + 3)\), ¿cuánto da lo que está entre corchetes?
++ \(3x^{2} - 3x + 4\)
+- \(5x^{2} + x + 2\)
+- \(3x^{2} - x + 4\)
+- \(3x^{2} - 3x + 2\)
+= Se suman (o restan) los términos semejantes. Cuando hay un signo menos delante del paréntesis, cambian todos los signos de adentro.
+? ¿Cuánto da \((3x^{2} - 3x + 4)\cdot(x + 1)\)?
++ \(3x^{3} + x + 4\)
+- \(3x^{3} - 6x^{2} + 7x - 4\)
+- \(3x^{3} + 5x + 4\)
+- \(3x^{3} - 3x^{2} + 4x\)
+= Se aplica la propiedad distributiva (cada término por cada término) y se juntan los términos semejantes.
+? Con la regla de Ruffini: \((x^{3} + 2x^{2} - 5x - 6) : (x + 3)\). ¿Cuál es el cociente?
++ \(x^{2} - x - 2\)
+- \(x^{2} + 5x + 10\)
+- \(x^{3} - x^{2} - 2x\)
+- \(x^{2} + x - 2\)
+= En Ruffini se usa \(-3\). {ruf:1,2,-5,-6;-3}
+? ¿Cuál es el resultado final de \(\Big[(4x^{2} - x + 3) - (x^{2} + 2x - 1)\Big]\cdot(x + 1) + (x^{3} + 2x^{2} - 5x - 6) : (x + 3)\)?
++ \(3x^{3} + x^{2} + 2\)
+- \(3x^{3} - x^{2} + 2x + 6\)
+- \(4x^{3} + 2x^{2} - 4x - 2\)
+- \(5x^{3} + 7x^{2} + 2x\)
+= \((3x^{3} + x + 4) + (x^{2} - x - 2) = 3x^{3} + x^{2} + 2\). ¡Ojo! Se usa el cociente de Ruffini, no el dividendo.
+@ Raíces de funciones polinómicas
+? ¿Cuál o cuáles de los siguientes gráficos pueden representar una función polinómica de grado 4? {poly:1;-5:1,-3:1,-1:1,1:1,2:1,4:1;Opción a} {poly:1;-2:1,0:1,2:1,3:1;Opción b} {poly:-1;-3:1,0:1,3:1;Opción c} {poly:1;-1:2,3:2;Opción d}
++ Las opciones b) y d)
+- Las opciones a) y b)
+- Las opciones a) y c)
+- Las opciones a), b) y d)
+= b) tiene 4 raíces simples (\(-2\), \(0\), \(2\) y \(3\)). d) tiene dos raíces dobles, \(-1\) y \(3\) (toca el eje en las dos): 2 + 2 = 4. a) tiene 6 raíces simples (demasiadas para grado 4) y c) es de grado impar (los extremos van en sentidos opuestos).
+? En la misma pregunta, ¿por qué la opción a) no puede ser de grado 4?
++ Porque corta al eje \(x\) en 6 puntos: tiene más raíces (y más giros) de las que puede tener una función de grado 4.
+- Porque sus extremos van en sentidos opuestos.
+- Porque no pasa por el origen de coordenadas.
+- Porque toca al eje \(x\) sin cruzarlo.
+= Una función de grado 4 tiene como máximo 4 raíces. a) tiene 6 raíces simples, así que su grado es por lo menos 6.
+% i3 | Evaluación integradora 3
+@ Sistema de ecuaciones
+? Resolvé por el método que prefieras (sustitución, igualación o sumas y restas): \(\begin{cases} x + 2y = -1 \\ 4x - 3y = 18 \end{cases}\)
++ \((3;\ -2)\)
+- \((-2;\ 3)\)
+- \((-3;\ -2)\)
+- \((3;\ 2)\)
+= Verificación: \(1\cdot(3) + 2\cdot(-2) = -1\) y \(4\cdot(3) - 3\cdot(-2) = 18\). ✓
+? Para graficar el mismo sistema, se despeja \(y\) en cada ecuación. ¿Qué rectas quedan?
++ \(y = - \frac{1}{2}x - \frac{1}{2}\) e \(y = \frac{4}{3}x - 6\)
+- \(y = \frac{1}{2}x - \frac{1}{2}\) e \(y = - \frac{4}{3}x - 6\)
+- \(y = - \frac{1}{2}x + \frac{1}{2}\) e \(y = \frac{4}{3}x + 6\)
+- \(y = \frac{1}{2}x + \frac{1}{2}\) e \(y = \frac{4}{3}x - 6\)
+= Las dos rectas se cortan en la solución del sistema, \((3;\ -2)\). {plot:x -2..8 y -9..5 | 0:fn -1/2,-1/2 | 0:fn 4/3,-6 #2e8b57 | 0:pt 3,-2 (3; -2)}
+@ Función cuadrática
+? Dada \(f(x) = x^{2} + 4x - 12\), ¿cuáles son sus raíces?
++ \(x_1 = -6\) y \(x_2 = 2\)
+- \(x_1 = -2\) y \(x_2 = 6\)
+- \(x_1 = -7\) y \(x_2 = 1\)
+- \(x_1 = -4\) y \(x_2 = 4\)
+= Con la fórmula resolvente: \(x = \frac{-4 \pm \sqrt{64}}{2}\).
+? Dada \(f(x) = x^{2} + 4x - 12\), ¿cuál es su vértice?
++ \(V = (-2;\ -16)\)
+- \(V = (2;\ -16)\)
+- \(V = (-16;\ -2)\)
+- \(V = (-2;\ -12)\)
+= \(x_v = \frac{-6 + 2}{2} = -2\) (el promedio de las raíces) e \(y_v = f(-2) = -16\).
+? Dada \(f(x) = x^{2} + 4x - 12\), ¿cuál es su forma canónica?
++ \(f(x) = (x + 2)^2 - 16\)
+- \(f(x) = (x - 2)^2 - 16\)
+- \(f(x) = (x + 2)^2 + 16\)
+- \(f(x) = -(x + 2)^2 - 16\)
+= Forma canónica: \(a\,(x - x_v)^2 + y_v\).
+? Dada \(f(x) = x^{2} + 4x - 12\), ¿cuál es su forma factorizada?
++ \(f(x) = (x + 6)(x - 2)\)
+- \(f(x) = (x - 6)(x + 2)\)
+- \(f(x) = -(x + 6)(x - 2)\)
+- \(f(x) = (x + 6)(x + 2)\)
+= Forma factorizada: \(a\,(x - x_1)(x - x_2)\).
+? Dada \(f(x) = x^{2} + 4x - 12\), ¿cuál es su gráfico?
++ {plot:x -7..3 y -17..10 | 0:fn 1,4,-12 | 0:pt -6,0 (-6; 0) | 0:pt 2,0 (2; 0) | 0:pt -2,-16 V(-2; -16)}
+- {plot:x -7..3 y -10..17 | 0:fn -1,-4,12 | 0:pt -6,0 (-6; 0) | 0:pt 2,0 (2; 0) | 0:pt -2,16 V(-2; 16)}
+- {plot:x -3..7 y -17..10 | 0:fn 1,-4,-12 | 0:pt -2,0 (-2; 0) | 0:pt 6,0 (6; 0) | 0:pt 2,-16 V(2; -16)}
+- {plot:x -3..7 y -10..17 | 0:fn -1,4,12 | 0:pt -2,0 (-2; 0) | 0:pt 6,0 (6; 0) | 0:pt 2,16 V(2; 16)}
+= Abre hacia arriba (\(a = 1\)), corta al eje \(x\) en \(-6\) y en \(2\), y su vértice es \((-2;\ -16)\). La ordenada al origen es \(-12\).
+@ Ecuación de segundo grado
+? En la ecuación \(2x\,(x - 2) = (x - 1)^2 + 7\), al desarrollar y pasar todo a un solo miembro, ¿qué ecuación queda?
++ \(x^{2} - 2x - 8 = 0\)
+- \(x^{2} - 4x - 8 = 0\)
+- \(x^{2} - 2x + 6 = 0\)
+- \(x^{2} - 8 = 0\)
+= Se desarrolla \(2x\,(x - 2) = 2x^{2} - 4x\) y \((x - 1)^2 = x^{2} - 2x + 1\). ¡Ojo! \((a + b)^2 \neq a^2 + b^2\).
+? ¿Cuáles son las soluciones de \(2x\,(x - 2) = (x - 1)^2 + 7\)?
++ \(x_1 = -2\) y \(x_2 = 4\)
+- \(x_1 = -4\) y \(x_2 = 2\)
+- \(x_1 = -2\) y \(x_2 = -4\)
+- \(x_1 = -1\) y \(x_2 = 5\)
+= Queda \(x^{2} - 2x - 8 = 0\). Con la fórmula resolvente: \(x_1 = -2\) y \(x_2 = 4\).
+@ Operación combinada con polinomios
+? En \(\Big[(x^{2} - 4x + 2) + (x^{2} + x - 3)\Big]\cdot(x - 3) - (x^{3} + 3x^{2} - 4x - 12) : (x + 2)\), ¿cuánto da lo que está entre corchetes?
++ \(2x^{2} - 3x - 1\)
+- \(- 5x + 5\)
+- \(2x^{2} - x - 1\)
+- \(2x^{2} - 3x - 3\)
+= Se suman (o restan) los términos semejantes.
+? ¿Cuánto da \((2x^{2} - 3x - 1)\cdot(x - 3)\)?
++ \(2x^{3} - 9x^{2} + 8x + 3\)
+- \(2x^{3} + 3x^{2} - 10x - 3\)
+- \(2x^{3} - 9x^{2} + 12x + 3\)
+- \(2x^{3} - 3x^{2} - x\)
+= Se aplica la propiedad distributiva (cada término por cada término) y se juntan los términos semejantes.
+? Con la regla de Ruffini: \((x^{3} + 3x^{2} - 4x - 12) : (x + 2)\). ¿Cuál es el cociente?
++ \(x^{2} + x - 6\)
+- \(x^{2} + 5x + 6\)
+- \(x^{3} + x^{2} - 6x\)
+- \(x^{2} + 3x - 6\)
+= En Ruffini se usa \(-2\). {ruf:1,3,-4,-12;-2}
+? ¿Cuál es el resultado final de \(\Big[(x^{2} - 4x + 2) + (x^{2} + x - 3)\Big]\cdot(x - 3) - (x^{3} + 3x^{2} - 4x - 12) : (x + 2)\)?
++ \(2x^{3} - 10x^{2} + 7x + 9\)
+- \(2x^{3} - 8x^{2} + 9x - 3\)
+- \(x^{3} - 12x^{2} + 12x + 15\)
+- \(- 6x^{2} + 19x - 9\)
+= \((2x^{3} - 9x^{2} + 8x + 3) - (x^{2} + x - 6) = 2x^{3} - 10x^{2} + 7x + 9\). ¡Ojo! Se usa el cociente de Ruffini, no el dividendo.
+@ Raíces de funciones polinómicas
+? ¿Cuál o cuáles de los siguientes gráficos pueden representar una función polinómica de grado 4? {poly:-1;-3:1,-1:1,1:1,4:1;Opción a} {poly:1;-2:3,2:1,4:1;Opción b} {poly:1;-4:1,-2:1,0:1,1:1,3:1,5:1;Opción c} {poly:1;-3:1,1:2,4:1;Opción d}
++ Las opciones a) y d)
+- Las opciones a) y b)
+- Las opciones a) y c)
+- Las opciones a), b) y d)
+= a) tiene 4 raíces simples (\(-3\), \(-1\), \(1\) y \(4\)); como el coeficiente principal es negativo, los dos extremos van hacia abajo, pero siguen yendo para el mismo lado. d) corta en \(-3\) y en \(4\) y toca en \(1\) (raíz doble): 1 + 2 + 1 = 4. b) es de grado impar (extremos en sentidos opuestos) y c) tiene 6 raíces simples.
+? En la misma pregunta, ¿qué le pasa a la opción d) en \(x = 1\)?
++ Toca el eje sin cruzarlo: \(x = 1\) es una raíz de multiplicidad par (doble).
+- Corta el eje: \(x = 1\) es una raíz simple.
+- Toca el eje: \(x = 1\) es una raíz de multiplicidad 3.
+- No es una raíz, porque la curva no cruza el eje.
+= Una raíz de multiplicidad par (2, 4, …) toca el eje sin cruzarlo. Por eso d) suma 1 + 2 + 1 = 4.
 `;
