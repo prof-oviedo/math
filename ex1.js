@@ -624,4 +624,256 @@ T 126:2,3,6|280:2,5,10|315:3,5|462:2,3,6|507:3|690:2,3,5,6,10|745:5|996:2,3,6
 - \(\hat{c} = 81°\); \(\hat{b} = \hat{d} = 109°\)
 - \(\hat{c} = 81°\); \(\hat{b} = \hat{d} = 198°\)
 = Los ángulos opuestos son iguales: \(\hat{c} = 81°\). Los otros dos: \((360° - 2\cdot 81°) : 2 = 99°\).
+% j1 | Evaluación integradora 1
+@ Números naturales (M.C.M. y D.C.M.)
+? Tres trenes pasan por la estación cada 12, 20 y 45 minutos respectivamente. Hoy coinciden los tres a las 6:50. ¿A qué hora volverán a coincidir?
++ A las 9:50
+- A las 8:20
+- A las 10:50
+- A las 8:07
+= Algo que se repite y queremos saber cuándo vuelve a coincidir: usamos el M.C.M. \(12 = 2^{2}\cdot 3\), \(20 = 2^{2}\cdot 5\), \(45 = 3^{2}\cdot 5\). M.C.M. (todos los factores, con el mayor exponente) = 180 minutos = 3 h. 6:50 + 3 h = 9:50.
+? En un depósito hay 84 lápices y 126 gomas. Se quiere armar la mayor cantidad posible de kits iguales (misma cantidad de cada producto en cada kit), sin que sobre nada. ¿Cuántos kits se pueden armar, y qué tiene cada uno?
++ 42 kits, con 2 lápices y 3 gomas cada uno
+- 252 kits, con 2 lápices y 3 gomas cada uno
+- 21 kits, con 4 lápices y 6 gomas cada uno
+- 42 kits, con 3 lápices y 2 gomas cada uno
+= Repartir en grupos iguales sin que sobre nada: usamos el D.C.M. \(84 = 2^{2}\cdot 3\cdot 7\), \(126 = 2\cdot 3^{2}\cdot 7\). D.C.M. (solo los factores comunes, con el menor exponente) \(= 42\). Cada kit: \(84 : 42 = 2\) lápices y \(126 : 42 = 3\) gomas.
+@ Ecuaciones con potencias
+? En la ecuación \((x + 5)^2 + 5^{14}\cdot 5^{9} : 5^{21} = 13^2\), ¿cuánto da \(5^{14}\cdot 5^{9} : 5^{21}\)?
++ \(25\)
+- \(10\)
+- \(125\)
+- \(5^{44}\)
+= Potencias de igual base: en el producto se suman los exponentes y en el cociente se restan. \(14 + 9 - 21 = 2\), entonces queda \(5^{2} = 25\). ¡Ojo! \(5^{2}\) no es \(5\cdot 2\).
+? Resolvé la ecuación y hallá el valor de x: \((x + 5)^2 + 5^{14}\cdot 5^{9} : 5^{21} = 13^2\)
++ \(x = 7\)
+- \(x = 12\)
+- \(x = 17\)
+- \(x = 8\)
+= \(13^2 = 169\). Despejamos el paréntesis completo: \((x + 5)^2 = 169 - 25 = 144\). Entonces \(x + 5 = \sqrt{144} = 12\), y \(x = 12 - 5 = 7\).
+@ Sistema sexagesimal
+? Resolvé: 23° 36' 47" + 18° 49' 28" + 9° 25' 56"
++ 51° 52' 11"
+- 50° 110' 131"
+- 51° 53' 11"
+- 50° 52' 11"
+= Sumamos cada columna: segundos 131, minutos 110, grados 50. Empezando por los segundos, cada 60 se convierte en 1 de la columna de la izquierda: 131" = 2' 11". Resultado: 51° 52' 11".
+? Resolvé: 64° 17' 25" − 37° 48' 51"
++ 26° 28' 34"
+- 27° 31' 26"
+- 26° 29' 34"
+- 27° 28' 34"
+= Si arriba hay menos que lo que se resta, pedimos prestado: 1° = 60' y 1' = 60". Se resuelve de derecha a izquierda (segundos, minutos, grados).
+? Resolvé: 8° 47' 36" · 7
++ 61° 33' 12"
+- 56° 329' 252"
+- 61° 32' 12"
+- 62° 33' 12"
+= Multiplicamos cada columna: segundos 36 · 7 = 252" = 4' 12". Minutos 47 · 7 + 4 = 333' = 5° 33'. Grados 8 · 7 + 5 = 61°.
+? Resolvé (da exacta): 86° 34' 30" : 5
++ 17° 18' 54"
+- 17° 6' 6"
+- 17° 19' 54"
+- 18° 18' 54"
+= Empezamos por los grados: 86 : 5 = 17 y sobran 1° = 60', que se suman a los minutos: 94'. 94 : 5 = 18 y sobran 4' = 240", que se suman a los segundos: 270". 270 : 5 = 54".
+@ Ángulos opuestos por el vértice
+? En la figura, \(\hat{\omega} = 9x - 15°\) y \(\hat{\theta} = 5x + 21°\). ¿Cuánto vale x? {geo:260,200 | 1:ln 157.2,201.4,102.8,-1.4 | 1:ln 39.1,152.5,220.9,47.5 | 1:pt 130,100,0,0 | 1:ano 130,100,30,105,34,52 ω | 1:anb 130,100,210,285,34,52 θ | 1:an 130,100,105,210,26,44 π | 1:ang 130,100,285,390,26,44 ε}
++ \(x = 9\)
+- \(x = -9\)
+- \(x = 12\)
+- \(x = 1\)
+= \(\hat{\omega}\) y \(\hat{\theta}\) son opuestos por el vértice, entonces son iguales: \(9x - 15° = 5x + 21°\). Pasamos las x a un lado y los números al otro: \(4x = 36°\), \(x = 9\).
+? En la figura, \(\hat{\omega} = 9x - 15°\) y \(\hat{\theta} = 5x + 21°\). ¿Cuánto miden los cuatro ángulos?
++ \(\hat{\omega} = \hat{\theta} = 66°\) y \(\hat{\pi} = \hat{\varepsilon} = 114°\)
+- \(\hat{\omega} = \hat{\theta} = 114°\) y \(\hat{\pi} = \hat{\varepsilon} = 66°\)
+- Los cuatro miden \(66°\)
+- \(\hat{\omega} = \hat{\theta} = 66°\) y \(\hat{\pi} = \hat{\varepsilon} = 124°\)
+= Con \(x = 9\): \(\hat{\omega} = 9\cdot 9 - 15° = 66°\) y \(\hat{\theta} = 5\cdot 9 + 21° = 66°\) (son iguales ✓). \(\hat{\pi}\) es adyacente a \(\hat{\omega}\), son suplementarios: \(\hat{\pi} = 180° - 66° = 114°\), y \(\hat{\varepsilon}\) es opuesto por el vértice a \(\hat{\pi}\).
+@ Construcción de triángulos
+? Antes de construir el triángulo abc con ab = 6 cm, bc = 9 cm y ac = 13 cm, revisás la desigualdad triangular. ¿Qué concluís?
++ Se puede construir, porque 6 + 9 = 15 es mayor que 13.
+- No se puede construir, porque 6 + 9 = 15 es mayor que 13.
+- Se puede construir, porque 6 + 9 + 13 = 28 es menor que 180.
+- No se puede construir, porque los tres lados son distintos.
+= La suma de los dos lados menores tiene que ser mayor que el lado mayor. Si se cumple, el triángulo existe.
+? Para construir el triángulo abc (ab = 6 cm, bc = 9 cm, ac = 13 cm) trazaste ab = 6 cm con la regla. ¿Cómo ubicás el vértice c?
++ Con el compás en a y abertura 13 cm trazás un arco; con el compás en b y abertura 9 cm trazás otro. c es el punto donde se cortan.
+- Con el compás en a y abertura 9 cm trazás un arco; con el compás en b y abertura 13 cm trazás otro. c es el punto donde se cortan.
+- Con el transportador marcás 60° en a y en b; c es donde se cortan las semirrectas.
+- Con el compás en a y abertura 6 cm trazás un arco; con el compás en b y la misma abertura, otro. c es donde se cortan.
+= El arco con centro en a tiene que medir lo que el lado ac (13 cm), y el arco con centro en b, lo que el lado bc (9 cm). Después se une c con a y con b. {geo:238,179 | 1:sgb 45,144,128.1,144 | 1:pt 45,144,-10,6 a | 1:pt 128.1,144,10,6 b | 1:txb 86.5,160 6 cm | 1:ca 45,144,180.0,22,52 | 1:ca 128.1,144,124.6,46,76 | 1:pt 188.1,34.8,8,-10 c | 1:sgb 45,144,188.1,34.8 | 1:sgb 128.1,144,188.1,34.8 | 1:txb 92.5,89.4 13 cm | 1:txb 180.1,89.4 9 cm}
+? ¿Con cuál de estas ternas de lados NO se puede construir un triángulo?
++ 5 cm, 7 cm y 13 cm
+- 6 cm, 8 cm y 11 cm
+- 7 cm, 7 cm y 12 cm
+- 5 cm, 9 cm y 12 cm
+= Cada lado tiene que ser menor que la suma de los otros dos. Con 5 cm, 7 cm y 13 cm: 5 + 7 = 12, que no es mayor que 13.
+% j2 | Evaluación integradora 2
+@ Números naturales (M.C.M. y D.C.M.)
+? Tres colectivos pasan por la parada cada 8, 14 y 21 minutos respectivamente. Hoy coinciden los tres a las 9:20. ¿A qué hora volverán a coincidir?
++ A las 12:08
+- A las 10:44
+- A las 13:08
+- A las 10:03
+= Algo que se repite y queremos saber cuándo vuelve a coincidir: usamos el M.C.M. \(8 = 2^{3}\), \(14 = 2\cdot 7\), \(21 = 3\cdot 7\). M.C.M. (todos los factores, con el mayor exponente) = 168 minutos = 2 h 48 min. 9:20 + 2 h 48 min = 12:08.
+? En un depósito hay 96 caramelos y 120 chupetines. Se quiere armar la mayor cantidad posible de kits iguales (misma cantidad de cada producto en cada kit), sin que sobre nada. ¿Cuántos kits se pueden armar, y qué tiene cada uno?
++ 24 kits, con 4 caramelos y 5 chupetines cada uno
+- 480 kits, con 4 caramelos y 5 chupetines cada uno
+- 12 kits, con 8 caramelos y 10 chupetines cada uno
+- 24 kits, con 5 caramelos y 4 chupetines cada uno
+= Repartir en grupos iguales sin que sobre nada: usamos el D.C.M. \(96 = 2^{5}\cdot 3\), \(120 = 2^{3}\cdot 3\cdot 5\). D.C.M. (solo los factores comunes, con el menor exponente) \(= 24\). Cada kit: \(96 : 24 = 4\) caramelos y \(120 : 24 = 5\) chupetines.
+@ Ecuaciones con potencias
+? En la ecuación \((x + 2)^2 + 2^{18}\cdot 2^{11} : 2^{23} = 17^2\), ¿cuánto da \(2^{18}\cdot 2^{11} : 2^{23}\)?
++ \(64\)
+- \(12\)
+- \(128\)
+- \(2^{52}\)
+= Potencias de igual base: en el producto se suman los exponentes y en el cociente se restan. \(18 + 11 - 23 = 6\), entonces queda \(2^{6} = 64\). ¡Ojo! \(2^{6}\) no es \(2\cdot 6\).
+? Resolvé la ecuación y hallá el valor de x: \((x + 2)^2 + 2^{18}\cdot 2^{11} : 2^{23} = 17^2\)
++ \(x = 13\)
+- \(x = 15\)
+- \(x = 17\)
+- \(x = 14\)
+= \(17^2 = 289\). Despejamos el paréntesis completo: \((x + 2)^2 = 289 - 64 = 225\). Entonces \(x + 2 = \sqrt{225} = 15\), y \(x = 15 - 2 = 13\).
+@ Sistema sexagesimal
+? Resolvé: 31° 28' 39" + 16° 47' 54" + 22° 53' 48"
++ 71° 10' 21"
+- 69° 128' 141"
+- 71° 11' 21"
+- 70° 10' 21"
+= Sumamos cada columna: segundos 141, minutos 128, grados 69. Empezando por los segundos, cada 60 se convierte en 1 de la columna de la izquierda: 141" = 2' 21". Resultado: 71° 10' 21".
+? Resolvé: 72° 15' 32" − 38° 46' 57"
++ 33° 28' 35"
+- 34° 31' 25"
+- 33° 29' 35"
+- 34° 28' 35"
+= Si arriba hay menos que lo que se resta, pedimos prestado: 1° = 60' y 1' = 60". Se resuelve de derecha a izquierda (segundos, minutos, grados).
+? Resolvé: 12° 36' 29" · 6
++ 75° 38' 54"
+- 72° 216' 174"
+- 75° 37' 54"
+- 76° 38' 54"
+= Multiplicamos cada columna: segundos 29 · 6 = 174" = 2' 54". Minutos 36 · 6 + 2 = 218' = 3° 38'. Grados 12 · 6 + 3 = 75°.
+? Resolvé (da exacta): 98° 31' 12" : 8
++ 12° 18' 54"
+- 12° 3' 1"
+- 12° 19' 54"
+- 13° 18' 54"
+= Empezamos por los grados: 98 : 8 = 12 y sobran 2° = 120', que se suman a los minutos: 151'. 151 : 8 = 18 y sobran 7' = 420", que se suman a los segundos: 432". 432 : 8 = 54".
+@ Ángulos opuestos por el vértice
+? En la figura, \(\hat{\omega} = 4x + 26°\) y \(\hat{\theta} = 6x - 8°\). ¿Cuánto vale x? {geo:260,200 | 1:ln 157.2,201.4,102.8,-1.4 | 1:ln 39.1,152.5,220.9,47.5 | 1:pt 130,100,0,0 | 1:ano 130,100,30,105,34,52 ω | 1:anb 130,100,210,285,34,52 θ | 1:an 130,100,105,210,26,44 π | 1:ang 130,100,285,390,26,44 ε}
++ \(x = 17\)
+- \(x = -17\)
+- \(x = 16\)
+- \(x = 9\)
+= \(\hat{\omega}\) y \(\hat{\theta}\) son opuestos por el vértice, entonces son iguales: \(4x + 26° = 6x - 8°\). Pasamos las x a un lado y los números al otro: \(2x = 34°\), \(x = 17\).
+? En la figura, \(\hat{\omega} = 4x + 26°\) y \(\hat{\theta} = 6x - 8°\). ¿Cuánto miden los cuatro ángulos?
++ \(\hat{\omega} = \hat{\theta} = 94°\) y \(\hat{\pi} = \hat{\varepsilon} = 86°\)
+- \(\hat{\omega} = \hat{\theta} = 86°\) y \(\hat{\pi} = \hat{\varepsilon} = 94°\)
+- Los cuatro miden \(94°\)
+- \(\hat{\omega} = \hat{\theta} = 94°\) y \(\hat{\pi} = \hat{\varepsilon} = 96°\)
+= Con \(x = 17\): \(\hat{\omega} = 4\cdot 17 + 26° = 94°\) y \(\hat{\theta} = 6\cdot 17 - 8° = 94°\) (son iguales ✓). \(\hat{\pi}\) es adyacente a \(\hat{\omega}\), son suplementarios: \(\hat{\pi} = 180° - 94° = 86°\), y \(\hat{\varepsilon}\) es opuesto por el vértice a \(\hat{\pi}\).
+@ Construcción de triángulos
+? Antes de construir el triángulo mno con mn = 8 cm, no = 11 cm y mo = 15 cm, revisás la desigualdad triangular. ¿Qué concluís?
++ Se puede construir, porque 8 + 11 = 19 es mayor que 15.
+- No se puede construir, porque 8 + 11 = 19 es mayor que 15.
+- Se puede construir, porque 8 + 11 + 15 = 34 es menor que 180.
+- No se puede construir, porque los tres lados son distintos.
+= La suma de los dos lados menores tiene que ser mayor que el lado mayor. Si se cumple, el triángulo existe.
+? Para construir el triángulo mno (mn = 8 cm, no = 11 cm, mo = 15 cm) trazaste mn = 8 cm con la regla. ¿Cómo ubicás el vértice o?
++ Con el compás en m y abertura 15 cm trazás un arco; con el compás en n y abertura 11 cm trazás otro. o es el punto donde se cortan.
+- Con el compás en m y abertura 11 cm trazás un arco; con el compás en n y abertura 15 cm trazás otro. o es el punto donde se cortan.
+- Con el transportador marcás 60° en m y en n; o es donde se cortan las semirrectas.
+- Con el compás en m y abertura 8 cm trazás un arco; con el compás en n y la misma abertura, otro. o es donde se cortan.
+= El arco con centro en m tiene que medir lo que el lado mo (15 cm), y el arco con centro en n, lo que el lado no (11 cm). Después se une o con m y con n. {geo:221,199 | 1:sgb 45,164,141.0,164 | 1:pt 45,164,-10,6 m | 1:pt 141.0,164,10,6 n | 1:txb 93.0,180 8 cm | 1:ca 45,164,180.0,31,61 | 1:ca 141.0,164,132.0,62,92 | 1:pt 171.0,35.5,8,-10 o | 1:sgb 45,164,171.0,35.5 | 1:sgb 141.0,164,171.0,35.5 | 1:txb 84.0,99.7 15 cm | 1:txb 178.0,99.7 11 cm}
+? ¿Con cuál de estas ternas de lados NO se puede construir un triángulo?
++ 4 cm, 6 cm y 11 cm
+- 5 cm, 8 cm y 12 cm
+- 6 cm, 6 cm y 10 cm
+- 7 cm, 9 cm y 14 cm
+= Cada lado tiene que ser menor que la suma de los otros dos. Con 4 cm, 6 cm y 11 cm: 4 + 6 = 10, que no es mayor que 11.
+% j3 | Evaluación integradora 3
+@ Números naturales (M.C.M. y D.C.M.)
+? Tres luces de colores de una vidriera se encienden cada 16, 24 y 40 minutos respectivamente. Hoy coinciden las tres a las 13:35. ¿A qué hora volverán a coincidir?
++ A las 17:35
+- A las 15:35
+- A las 18:35
+- A las 14:55
+= Algo que se repite y queremos saber cuándo vuelve a coincidir: usamos el M.C.M. \(16 = 2^{4}\), \(24 = 2^{3}\cdot 3\), \(40 = 2^{3}\cdot 5\). M.C.M. (todos los factores, con el mayor exponente) = 240 minutos = 4 h. 13:35 + 4 h = 17:35.
+? En un depósito hay 90 cuadernos y 150 carpetas. Se quiere armar la mayor cantidad posible de kits iguales (misma cantidad de cada producto en cada kit), sin que sobre nada. ¿Cuántos kits se pueden armar, y qué tiene cada uno?
++ 30 kits, con 3 cuadernos y 5 carpetas cada uno
+- 450 kits, con 3 cuadernos y 5 carpetas cada uno
+- 15 kits, con 6 cuadernos y 10 carpetas cada uno
+- 30 kits, con 5 cuadernos y 3 carpetas cada uno
+= Repartir en grupos iguales sin que sobre nada: usamos el D.C.M. \(90 = 2\cdot 3^{2}\cdot 5\), \(150 = 2\cdot 3\cdot 5^{2}\). D.C.M. (solo los factores comunes, con el menor exponente) \(= 30\). Cada kit: \(90 : 30 = 3\) cuadernos y \(150 : 30 = 5\) carpetas.
+@ Ecuaciones con potencias
+? En la ecuación \((x + 3)^2 + 3^{16}\cdot 3^{13} : 3^{25} = 15^2\), ¿cuánto da \(3^{16}\cdot 3^{13} : 3^{25}\)?
++ \(81\)
+- \(12\)
+- \(243\)
+- \(3^{54}\)
+= Potencias de igual base: en el producto se suman los exponentes y en el cociente se restan. \(16 + 13 - 25 = 4\), entonces queda \(3^{4} = 81\). ¡Ojo! \(3^{4}\) no es \(3\cdot 4\).
+? Resolvé la ecuación y hallá el valor de x: \((x + 3)^2 + 3^{16}\cdot 3^{13} : 3^{25} = 15^2\)
++ \(x = 9\)
+- \(x = 12\)
+- \(x = 15\)
+- \(x = 10\)
+= \(15^2 = 225\). Despejamos el paréntesis completo: \((x + 3)^2 = 225 - 81 = 144\). Entonces \(x + 3 = \sqrt{144} = 12\), y \(x = 12 - 3 = 9\).
+@ Sistema sexagesimal
+? Resolvé: 15° 42' 53" + 27° 38' 46" + 19° 57' 34"
++ 63° 19' 13"
+- 61° 137' 133"
+- 63° 20' 13"
+- 62° 19' 13"
+= Sumamos cada columna: segundos 133, minutos 137, grados 61. Empezando por los segundos, cada 60 se convierte en 1 de la columna de la izquierda: 133" = 2' 13". Resultado: 63° 19' 13".
+? Resolvé: 81° 24' 18" − 45° 39' 49"
++ 35° 44' 29"
+- 36° 15' 31"
+- 35° 45' 29"
+- 36° 44' 29"
+= Si arriba hay menos que lo que se resta, pedimos prestado: 1° = 60' y 1' = 60". Se resuelve de derecha a izquierda (segundos, minutos, grados).
+? Resolvé: 13° 29' 44" · 5
++ 67° 28' 40"
+- 65° 145' 220"
+- 67° 27' 40"
+- 68° 28' 40"
+= Multiplicamos cada columna: segundos 44 · 5 = 220" = 3' 40". Minutos 29 · 5 + 3 = 148' = 2° 28'. Grados 13 · 5 + 2 = 67°.
+? Resolvé (da exacta): 117° 40' 19" : 7
++ 16° 48' 37"
+- 16° 5' 2"
+- 16° 49' 37"
+- 17° 48' 37"
+= Empezamos por los grados: 117 : 7 = 16 y sobran 5° = 300', que se suman a los minutos: 340'. 340 : 7 = 48 y sobran 4' = 240", que se suman a los segundos: 259". 259 : 7 = 37".
+@ Ángulos opuestos por el vértice
+? En la figura, \(\hat{\omega} = 5x + 12°\) y \(\hat{\theta} = 2x + 45°\). ¿Cuánto vale x? {geo:260,200 | 1:ln 157.2,201.4,102.8,-1.4 | 1:ln 39.1,152.5,220.9,47.5 | 1:pt 130,100,0,0 | 1:ano 130,100,30,105,34,52 ω | 1:anb 130,100,210,285,34,52 θ | 1:an 130,100,105,210,26,44 π | 1:ang 130,100,285,390,26,44 ε}
++ \(x = 11\)
+- \(x = -11\)
+- \(x = 17\)
+- \(x = 19\)
+= \(\hat{\omega}\) y \(\hat{\theta}\) son opuestos por el vértice, entonces son iguales: \(5x + 12° = 2x + 45°\). Pasamos las x a un lado y los números al otro: \(3x = 33°\), \(x = 11\).
+? En la figura, \(\hat{\omega} = 5x + 12°\) y \(\hat{\theta} = 2x + 45°\). ¿Cuánto miden los cuatro ángulos?
++ \(\hat{\omega} = \hat{\theta} = 67°\) y \(\hat{\pi} = \hat{\varepsilon} = 113°\)
+- \(\hat{\omega} = \hat{\theta} = 113°\) y \(\hat{\pi} = \hat{\varepsilon} = 67°\)
+- Los cuatro miden \(67°\)
+- \(\hat{\omega} = \hat{\theta} = 67°\) y \(\hat{\pi} = \hat{\varepsilon} = 123°\)
+= Con \(x = 11\): \(\hat{\omega} = 5\cdot 11 + 12° = 67°\) y \(\hat{\theta} = 2\cdot 11 + 45° = 67°\) (son iguales ✓). \(\hat{\pi}\) es adyacente a \(\hat{\omega}\), son suplementarios: \(\hat{\pi} = 180° - 67° = 113°\), y \(\hat{\varepsilon}\) es opuesto por el vértice a \(\hat{\pi}\).
+@ Construcción de triángulos
+? Antes de construir el triángulo xyz con xy = 7 cm, yz = 10 cm y xz = 14 cm, revisás la desigualdad triangular. ¿Qué concluís?
++ Se puede construir, porque 7 + 10 = 17 es mayor que 14.
+- No se puede construir, porque 7 + 10 = 17 es mayor que 14.
+- Se puede construir, porque 7 + 10 + 14 = 31 es menor que 180.
+- No se puede construir, porque los tres lados son distintos.
+= La suma de los dos lados menores tiene que ser mayor que el lado mayor. Si se cumple, el triángulo existe.
+? Para construir el triángulo xyz (xy = 7 cm, yz = 10 cm, xz = 14 cm) trazaste xy = 7 cm con la regla. ¿Cómo ubicás el vértice z?
++ Con el compás en x y abertura 14 cm trazás un arco; con el compás en y y abertura 10 cm trazás otro. z es el punto donde se cortan.
+- Con el compás en x y abertura 10 cm trazás un arco; con el compás en y y abertura 14 cm trazás otro. z es el punto donde se cortan.
+- Con el transportador marcás 60° en x y en y; z es donde se cortan las semirrectas.
+- Con el compás en x y abertura 7 cm trazás un arco; con el compás en y y la misma abertura, otro. z es donde se cortan.
+= El arco con centro en x tiene que medir lo que el lado xz (14 cm), y el arco con centro en y, lo que el lado yz (10 cm). Después se une z con x y con y. {geo:228,191 | 1:sgb 45,156,135.0,156 | 1:pt 45,156,-10,6 x | 1:pt 135.0,156,10,6 y | 1:txb 90.0,172 7 cm | 1:ca 45,156,180.0,27,57 | 1:ca 135.0,156,128.6,55,85 | 1:pt 178.2,34.9,8,-10 z | 1:sgb 45,156,178.2,34.9 | 1:sgb 135.0,156,178.2,34.9 | 1:txb 87.6,95.4 14 cm | 1:txb 178.6,95.4 10 cm}
+? ¿Con cuál de estas ternas de lados NO se puede construir un triángulo?
++ 3 cm, 9 cm y 13 cm
+- 6 cm, 7 cm y 12 cm
+- 8 cm, 8 cm y 8 cm
+- 5 cm, 10 cm y 13 cm
+= Cada lado tiene que ser menor que la suma de los otros dos. Con 3 cm, 9 cm y 13 cm: 3 + 9 = 12, que no es mayor que 13.
 `;
