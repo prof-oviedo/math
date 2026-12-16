@@ -48,6 +48,55 @@ T 738:2,3,6|415:5|960:2,3,5,6,10
 - \(9\)
 - No existe en los enteros.
 = \((-3)^4\cdot(-3)^2 = (-3)^6\), y \(\sqrt[6]{(-3)^6} = 3\) (índice par: el resultado es positivo).
+@ Expresiones algebraicas
+? Clasificá las expresiones algebraicas: a. \(3x^{2} + 4x - 6\) · b. \(7a^{2}b\) · c. \(x^{3} - 5x^{2} + 2x + 9\) · d. \(2p - 8q\)
++ a. trinomio · b. monomio · c. cuatrinomio · d. binomio
+- a. trinomio · b. monomio · c. trinomio · d. binomio
+- a. trinomio · b. trinomio · c. cuatrinomio · d. binomio
+- a. binomio · b. cuatrinomio · c. monomio · d. trinomio
+= Se cuentan los **términos**, que son las partes separadas por + o −: 1 término = monomio, 2 = binomio, 3 = trinomio, 4 = cuatrinomio. Un producto como \(7a^{2}b\) es un solo término (no hay + ni −). ¡Ojo! El exponente no cuenta: \(x^{3}\) es un término.
+? Reducí a su mínima expresión: \(4x^{2} - 3x + 2x^{2} + 6x\)
++ \(6x^{2} + 3x\)
+- \(9x^{3}\)
+- \(2x^{2} + 3x\)
+- \(6x^{2} - 9x\)
+= Son semejantes los términos con la **misma parte literal**. Agrupamos: \(x^{2}\): \(4 + 2 = 6\); \(x\): \(-3 + 6 = 3\). Resultado: \(6x^{2} + 3x\). No se pueden juntar \(x^{2}\) con \(x\).
+? Resolvé: \((3x^{2} - 2x + 5) + (4x^{2} + 6x - 1)\)
++ \(7x^{2} + 4x + 4\)
+- \(-x^{2} - 8x + 6\)
+- \(7x^{3} + 4x + 4\)
+- \(7x^{2} + 4x + 6\)
+= En la suma se mantienen todos los signos y se agrupan los términos semejantes: \((3x^{2} + 4x^{2}) + (-2x + 6x) + (5 - 1) = 7x^{2} + 4x + 4\).
+? Resolvé: \((9x^{2} + 4x - 2) - (5x^{2} - 3x + 6)\)
++ \(4x^{2} + 7x - 8\)
+- \(4x^{2} + x + 4\)
+- \(14x^{2} + x + 4\)
+- \(4x^{2} + 7x + 4\)
+= ¡Ojo con la resta! El signo menos delante del paréntesis **cambia el signo de todos** los términos de adentro: \(-(5x^{2} - 3x + 6) = -5x^{2} + 3x - 6\). Después se agrupan los semejantes: \(4x^{2} + 7x - 8\).
+? Resolvé: \(-2x\cdot (5x^{2} - 3x + 4)\)
++ \(-10x^{3} + 6x^{2} - 8x\)
+- \(-10x^{2} + 6x - 8\)
+- \(-10x^{3} + 6x^{2} + 8x\)
+- \(10x^{3} - 6x^{2} + 8x\)
+= Propiedad distributiva: se multiplica el monomio por **cada término**, respetando la regla de los signos. En las potencias de x de igual base se **suman** los exponentes: \((-2x)\cdot (5x^{2}) = -10x^{3}\); \((-2x)\cdot (-3x) = 6x^{2}\); \((-2x)\cdot (4) = -8x\).
+? Resolvé: \((24x^{3} - 16x^{2} + 8x) : (-8x)\)
++ \(-3x^{2} + 2x - 1\)
+- \(-3x^{3} + 2x^{2} - x\)
+- \(3x^{2} - 2x + 1\)
+- \(-3x^{2} + 2x + 1\)
+= Se divide **cada término** por el monomio. En las potencias de x se **restan** los exponentes, y se aplica la regla de los signos: \(24x^{3} : (-8x) = -3x^{2}\); \(-16x^{2} : (-8x) = 2x\); \(8x : (-8x) = -1\).
+? Resolvé: \((18x^{3} - 12x^{2}) : (6x) + 4x\cdot (x - 2)\)
++ \(7x^{2} - 10x\)
+- \(-x^{2} + 6x\)
+- \(3x^{3} + 2x^{2} - 8x\)
+- \(7x^{2} - 2x\)
+= 1.° División: \((18x^{3} - 12x^{2}) : (6x) = 3x^{2} - 2x\). 2.° Multiplicación: \(4x\cdot (x - 2) = 4x^{2} - 8x\). 3.° Sumamos y reducimos los términos semejantes: \((3x^{2} - 2x) + (4x^{2} - 8x) = 7x^{2} - 10x\).
+? Desarrollá: \((x - 3)\cdot (x - 3)\)
++ \(x^{2} - 6x + 9\)
+- \(x^{2} + 9\)
+- \(x^{2} - 3x + 9\)
+- \(x^{2} - 6x - 9\)
+= Multiplicamos cada término del primer binomio por cada término del segundo: \(x\cdot x = x^{2}\), \(x\cdot (-3) = -3x\) (dos veces) y \((-3)\cdot (-3) = 9\). Sumamos y reducimos: \(x^{2} - 6x + 9\). ¡Ojo! No es solo \(x^{2} + 9\): falta el término del medio, \(-6x\).
 @ Ecuaciones en Z
 ? El triple de un número, aumentado en 8, es igual al doble del siguiente de ese número. ¿Cuál es el número?
 + \(-6\)
@@ -210,6 +259,55 @@ T 534:2,3,6|725:5|810:2,3,5,6,10
 - \(-32\)
 - \(32\)
 = \((-2)^7\cdot(-2)^3 = (-2)^{10}\), y \(\sqrt[5]{(-2)^{10}} = (-2)^2 = 4\)
+@ Expresiones algebraicas
+? Clasificá las expresiones algebraicas: a. \(6y + 1\) · b. \(x^{3} + 4x^{2} - x - 3\) · c. \(-2x^{2} + 9x - 5\) · d. \(5m^{3}n\)
++ a. binomio · b. cuatrinomio · c. trinomio · d. monomio
+- a. binomio · b. trinomio · c. trinomio · d. monomio
+- a. binomio · b. cuatrinomio · c. trinomio · d. trinomio
+- a. monomio · b. trinomio · c. cuatrinomio · d. binomio
+= Se cuentan los **términos**, que son las partes separadas por + o −: 1 término = monomio, 2 = binomio, 3 = trinomio, 4 = cuatrinomio. Un producto como \(7a^{2}b\) es un solo término (no hay + ni −). ¡Ojo! El exponente no cuenta: \(x^{3}\) es un término.
+? Reducí a su mínima expresión: \(7x^{2} + 2x - 4x^{2} + 3x\)
++ \(3x^{2} + 5x\)
+- \(8x^{3}\)
+- \(11x^{2} + 5x\)
+- \(3x^{2} - x\)
+= Son semejantes los términos con la **misma parte literal**. Agrupamos: \(x^{2}\): \(7 - 4 = 3\); \(x\): \(2 + 3 = 5\). Resultado: \(3x^{2} + 5x\). No se pueden juntar \(x^{2}\) con \(x\).
+? Resolvé: \((2x^{2} + 5x - 4) + (3x^{2} - 7x + 1)\)
++ \(5x^{2} - 2x - 3\)
+- \(-x^{2} + 12x - 5\)
+- \(5x^{3} - 2x - 3\)
+- \(5x^{2} - 2x - 5\)
+= En la suma se mantienen todos los signos y se agrupan los términos semejantes: \((2x^{2} + 3x^{2}) + (5x - 7x) + (-4 + 1) = 5x^{2} - 2x - 3\).
+? Resolvé: \((6x^{2} - x + 3) - (2x^{2} + 4x - 5)\)
++ \(4x^{2} - 5x + 8\)
+- \(4x^{2} + 3x - 2\)
+- \(8x^{2} + 3x - 2\)
+- \(4x^{2} - 5x - 2\)
+= ¡Ojo con la resta! El signo menos delante del paréntesis **cambia el signo de todos** los términos de adentro: \(-(2x^{2} + 4x - 5) = -2x^{2} - 4x + 5\). Después se agrupan los semejantes: \(4x^{2} - 5x + 8\).
+? Resolvé: \(-5x\cdot (2x^{2} - 4x + 3)\)
++ \(-10x^{3} + 20x^{2} - 15x\)
+- \(-10x^{2} + 20x - 15\)
+- \(-10x^{3} + 20x^{2} + 15x\)
+- \(10x^{3} - 20x^{2} + 15x\)
+= Propiedad distributiva: se multiplica el monomio por **cada término**, respetando la regla de los signos. En las potencias de x de igual base se **suman** los exponentes: \((-5x)\cdot (2x^{2}) = -10x^{3}\); \((-5x)\cdot (-4x) = 20x^{2}\); \((-5x)\cdot (3) = -15x\).
+? Resolvé: \((12x^{3} + 18x^{2} - 6x) : (-6x)\)
++ \(-2x^{2} - 3x + 1\)
+- \(-2x^{3} - 3x^{2} + x\)
+- \(2x^{2} + 3x - 1\)
+- \(-2x^{2} - 3x - 1\)
+= Se divide **cada término** por el monomio. En las potencias de x se **restan** los exponentes, y se aplica la regla de los signos: \(12x^{3} : (-6x) = -2x^{2}\); \(18x^{2} : (-6x) = -3x\); \(-6x : (-6x) = 1\).
+? Resolvé: \((20x^{3} - 10x^{2}) : (5x) + 3x\cdot (x - 4)\)
++ \(7x^{2} - 14x\)
+- \(x^{2} + 10x\)
+- \(4x^{3} + x^{2} - 12x\)
+- \(7x^{2} - 2x\)
+= 1.° División: \((20x^{3} - 10x^{2}) : (5x) = 4x^{2} - 2x\). 2.° Multiplicación: \(3x\cdot (x - 4) = 3x^{2} - 12x\). 3.° Sumamos y reducimos los términos semejantes: \((4x^{2} - 2x) + (3x^{2} - 12x) = 7x^{2} - 14x\).
+? Desarrollá: \((x + 7)\cdot (x + 7)\)
++ \(x^{2} + 14x + 49\)
+- \(x^{2} + 49\)
+- \(x^{2} + 7x + 49\)
+- \(x^{2} + 14x - 49\)
+= Multiplicamos cada término del primer binomio por cada término del segundo: \(x\cdot x = x^{2}\), \(x\cdot (7) = 7x\) (dos veces) y \((7)\cdot (7) = 49\). Sumamos y reducimos: \(x^{2} + 14x + 49\). ¡Ojo! No es solo \(x^{2} + 49\): falta el término del medio, \(14x\).
 @ Ecuaciones en Z
 ? El cuádruple de la edad que tenía Tomás hace 2 años es igual al triple de la que tendrá dentro de 5 años. ¿Qué edad tiene hoy?
 + 23 años
@@ -372,6 +470,55 @@ T 456:2,3,6|845:5|390:2,3,5,6,10
 - \(625\)
 - \(10\)
 = \((-5)^6 : (-5)^4 = (-5)^2 = 25\)
+@ Expresiones algebraicas
+? Clasificá las expresiones algebraicas: a. \(-8x^{2}y\) · b. \(3a - 7b\) · c. \(4x^{3} - x^{2} + 6x - 2\) · d. \(x^{2} + 8x - 1\)
++ a. monomio · b. binomio · c. cuatrinomio · d. trinomio
+- a. monomio · b. binomio · c. trinomio · d. trinomio
+- a. trinomio · b. binomio · c. cuatrinomio · d. trinomio
+- a. trinomio · b. cuatrinomio · c. binomio · d. monomio
+= Se cuentan los **términos**, que son las partes separadas por + o −: 1 término = monomio, 2 = binomio, 3 = trinomio, 4 = cuatrinomio. Un producto como \(7a^{2}b\) es un solo término (no hay + ni −). ¡Ojo! El exponente no cuenta: \(x^{3}\) es un término.
+? Reducí a su mínima expresión: \(5x^{2} - 6x + 3x^{2} + 2x\)
++ \(8x^{2} - 4x\)
+- \(4x^{3}\)
+- \(2x^{2} - 4x\)
+- \(8x^{2} - 8x\)
+= Son semejantes los términos con la **misma parte literal**. Agrupamos: \(x^{2}\): \(5 + 3 = 8\); \(x\): \(-6 + 2 = -4\). Resultado: \(8x^{2} - 4x\). No se pueden juntar \(x^{2}\) con \(x\).
+? Resolvé: \((5x^{2} - 3x + 2) + (x^{2} + 8x - 7)\)
++ \(6x^{2} + 5x - 5\)
+- \(4x^{2} - 11x + 9\)
+- \(6x^{3} + 5x - 5\)
+- \(6x^{2} + 5x + 9\)
+= En la suma se mantienen todos los signos y se agrupan los términos semejantes: \((5x^{2} + x^{2}) + (-3x + 8x) + (2 - 7) = 6x^{2} + 5x - 5\).
+? Resolvé: \((7x^{2} + 3x - 4) - (2x^{2} - 5x + 4)\)
++ \(5x^{2} + 8x - 8\)
+- \(5x^{2} - 2x\)
+- \(9x^{2} - 2x\)
+- \(5x^{2} + 8x\)
+= ¡Ojo con la resta! El signo menos delante del paréntesis **cambia el signo de todos** los términos de adentro: \(-(2x^{2} - 5x + 4) = -2x^{2} + 5x - 4\). Después se agrupan los semejantes: \(5x^{2} + 8x - 8\).
+? Resolvé: \(-3x\cdot (6x^{2} + 2x - 5)\)
++ \(-18x^{3} - 6x^{2} + 15x\)
+- \(-18x^{2} - 6x + 15\)
+- \(-18x^{3} - 6x^{2} - 15x\)
+- \(18x^{3} + 6x^{2} - 15x\)
+= Propiedad distributiva: se multiplica el monomio por **cada término**, respetando la regla de los signos. En las potencias de x de igual base se **suman** los exponentes: \((-3x)\cdot (6x^{2}) = -18x^{3}\); \((-3x)\cdot (2x) = -6x^{2}\); \((-3x)\cdot (-5) = 15x\).
+? Resolvé: \((28x^{3} - 21x^{2} + 7x) : (-7x)\)
++ \(-4x^{2} + 3x - 1\)
+- \(-4x^{3} + 3x^{2} - x\)
+- \(4x^{2} - 3x + 1\)
+- \(-4x^{2} + 3x + 1\)
+= Se divide **cada término** por el monomio. En las potencias de x se **restan** los exponentes, y se aplica la regla de los signos: \(28x^{3} : (-7x) = -4x^{2}\); \(-21x^{2} : (-7x) = 3x\); \(7x : (-7x) = -1\).
+? Resolvé: \(5x\cdot (2x + 3) - (24x^{3} - 12x^{2}) : (6x)\)
++ \(6x^{2} + 17x\)
+- \(14x^{2} + 13x\)
+- \(6x^{2} + 13x\)
+- \(6x^{2} + 2x\)
+= 1.° Multiplicación: \(5x\cdot (2x + 3) = 10x^{2} + 15x\). 2.° División: \((24x^{3} - 12x^{2}) : (6x) = 4x^{2} - 2x\). 3.° Restamos (el menos cambia los signos de todo el resultado de la división) y reducimos: \((10x^{2} + 15x) - (4x^{2} - 2x) = 6x^{2} + 17x\).
+? Desarrollá: \((x - 4)\cdot (x - 4)\)
++ \(x^{2} - 8x + 16\)
+- \(x^{2} + 16\)
+- \(x^{2} - 4x + 16\)
+- \(x^{2} - 8x - 16\)
+= Multiplicamos cada término del primer binomio por cada término del segundo: \(x\cdot x = x^{2}\), \(x\cdot (-4) = -4x\) (dos veces) y \((-4)\cdot (-4) = 16\). Sumamos y reducimos: \(x^{2} - 8x + 16\). ¡Ojo! No es solo \(x^{2} + 16\): falta el término del medio, \(-8x\).
 @ Ecuaciones en Z
 ? En una librería se vendieron 120 lápices, 80 lapiceras y 40 marcadores por un total de $152.000. La lapicera cuesta $300 más que el lápiz y el marcador $500 más que la lapicera. ¿Cuánto cuesta cada uno?
 + Lápiz $400, lapicera $700, marcador $1.200
