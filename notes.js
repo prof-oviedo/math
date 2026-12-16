@@ -31,7 +31,7 @@ const parseNotes=txt=>{const out=[];let ap,sec,blk;
  }
  return out};
 const tri=(a,b,c)=>{const lab=(t,x,y,anc)=>`<text x="${x}" y="${y}" text-anchor="${anc}" class="${t==='x'?'tx':''}">${esc(t)}</text>`;
- return `<svg class="tri" viewBox="0 0 220 150" role="img" aria-label="Triángulo rectángulo con catetos ${esc(a)} y ${esc(b)} e hipotenusa ${esc(c)}"><path d="M40 125V20L190 125Z" fill="var(--card)" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M40 111h14v14" fill="none" stroke="var(--red)" stroke-width="2"/>${lab(a,32,78,'end')}${lab(b,115,146,'middle')}${lab(c,124,64,'start')}</svg>`};
+ return `<svg class="tri" viewBox="-24 0 244 150" role="img" aria-label="Triángulo rectángulo con catetos ${esc(a)} y ${esc(b)} e hipotenusa ${esc(c)}"><path d="M40 125V20L190 125Z" fill="var(--card)" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/><path d="M40 111h14v14" fill="none" stroke="var(--red)" stroke-width="2"/>${lab(a,32,78,'end')}${lab(b,115,146,'middle')}${lab(c,124,64,'start')}</svg>`};
 // {poly:a;r:m,r:m;Rótulo} dibuja f(x)=a·(x−r)^m·… (forma cualitativa, como en los gráficos de la profe)
 const poly=spec=>{const [as,rs,cap]=spec.split(';');const a=+as,R=rs.split(',').map(t=>{const [r,m]=t.split(':');return[+r,+(m||1)]});
  const deg=R.reduce((s,r)=>s+r[1],0),rx=R.map(r=>r[0]),mn=Math.min(...rx,0),mx=Math.max(...rx,0),one=R.length===1,hw=Math.max(2,Math.abs(rx[0])+.7),lo=one?rx[0]-hw:mn-1.3,hi=one?rx[0]+hw:mx+1.3,W=220,H=150;

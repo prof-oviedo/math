@@ -485,4 +485,261 @@ T 456:2,3,6|845:5|390:2,3,5,6,10
 - 50 m
 - 14 m
 = \(\sqrt{26^2 - 24^2} = \sqrt{676 - 576} = \sqrt{100} = 10\)
+% h1 | Evaluación integradora 1
+@ Números naturales
+? En el cálculo \(6^2 : 6 + (18 - 9)\cdot 5 - \sqrt{81} + \sqrt[3]{125}\), ¿qué se resuelve primero?
++ Las potencias, las raíces y el paréntesis: \(6^2 = 36\), \(18 - 9 = 9\), \(\sqrt{81} = 9\) y \(\sqrt[3]{125} = 5\)
+- La suma \(6 + (18 - 9)\), porque está primera de izquierda a derecha
+- Las potencias, las raíces y el paréntesis: \(6^2 = 12\), \(18 - 9 = 9\), \(\sqrt{81} = 9\) y \(\sqrt[3]{125} = 5\)
+- Todo de izquierda a derecha, sin importar las operaciones
+= Jerarquía de las operaciones: 1.° paréntesis, 2.° potencias y raíces, 3.° productos y cocientes, 4.° sumas y restas (en el orden en que aparecen). ¡Ojo! \(a^2\) es \(a\cdot a\), no \(a\cdot 2\).
+? Resolvé: \(6^2 : 6 + (18 - 9)\cdot 5 - \sqrt{81} + \sqrt[3]{125} =\)
++ \(47\)
+- \(71\)
+- \(43\)
+- \(37\)
+= 1.° \(6^2 = 36\), \(18 - 9 = 9\), \(\sqrt{81} = 9\), \(\sqrt[3]{125} = 5\). 2.° \(36 : 6 = 6\) y \(9\cdot 5 = 45\). 3.° Sumas y restas en orden: \(6 + 45 - 9 + 5 = 47\).
+@ Números enteros
+? En \(\sqrt[3]{-8}\cdot \sqrt[3]{-125} + \left[(-3)^2\right]^3 : \left[(-3)^2\right]^2 - 4\cdot (-6)\), ¿cuánto da \(\left[(-3)^2\right]^3 : \left[(-3)^2\right]^2\)?
++ \(9\)
+- \(-3\)
+- \(-9\)
+- \(27\)
+= \((-3)^2 = 9\) (exponente par: da positivo). Queda \(9^3 : 9^2 = 729 : 81 = 9\). También se puede pensar con potencia de potencia: \((-3)^6 : (-3)^4 = (-3)^2 = 9\).
+? Resolvé: \(\sqrt[3]{-8}\cdot \sqrt[3]{-125} + \left[(-3)^2\right]^3 : \left[(-3)^2\right]^2 - 4\cdot (-6) =\)
++ \(43\)
+- \(23\)
+- \(-5\)
+- \(31\)
+= 1.° Raíces cúbicas: \(\sqrt[3]{-8} = -2\) y \(\sqrt[3]{-125} = -5\), y \((-2)\cdot (-5) = 10\) (menos por menos da más). 2.° Potencias: \(729 : 81 = 9\). 3.° \(4\cdot (-6) = -24\), y como está precedido por un signo menos: \(-(-24) = +24\). Resultado: \(10 + 9 + 24 = 43\).
+@ Ecuaciones con números enteros
+? En la ecuación \((x + 3)^2 - 18 = 5^2\cdot (-6)^0 + \sqrt{36}\), ¿cuánto vale el lado derecho?
++ \(31\)
+- \(6\)
+- \(-19\)
+- \(156\)
+= Cualquier número distinto de 0 elevado a la 0 da 1: \((-6)^0 = 1\). Entonces \(5^2\cdot 1 + \sqrt{36} = 25 + 6 = 31\).
+? Resolvé la ecuación: \((x + 3)^2 - 18 = 5^2\cdot (-6)^0 + \sqrt{36}\)
++ \(x = 4 \text{ ó } x = -10\)
+- \(x = 4\)
+- \(x = 10 \text{ ó } x = -4\)
+- \(x = 10 \text{ ó } x = -10\)
+= Nos queda \((x + 3)^2 - 18 = 31\). Despejamos el cuadrado: \((x + 3)^2 = 31 + 18 = 49\). Como es un cuadrado, hay dos soluciones: \(x + 3 = 7\) o \(x + 3 = -7\). Entonces \(x = 4\) ó \(x = -10\).
+@ Números racionales
+? En \(\left(0{,}5 + \left(\frac{1}{2}\right)^2\right)\cdot \frac{4}{3} - \sqrt{\frac{9}{16}} : \frac{3}{2} + \left(\frac{2}{5}\right)^{3}\cdot \left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^{1}\), ¿cuánto da el paréntesis \(\left(0{,}5 + \left(\frac{1}{2}\right)^2\right)\)?
++ \(\frac{3}{4}\)
+- \(\frac{3}{2}\)
+- \(1\)
+- \(\frac{3}{7}\)
+= Pasamos el decimal a fracción: \(0{,}5 = \frac{1}{2}\). \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\) (se elevan numerador y denominador). Sumamos: \(\frac{1}{2} + \frac{1}{4} = \frac{3}{4}\).
+? En el mismo cálculo, ¿cuánto da el último término \(\left(\frac{2}{5}\right)^{3}\cdot \left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^{1}\)?
++ \(\frac{2}{5}\)
+- \(\frac{8}{125}\)
+- \(\frac{4}{25}\)
+- \(\frac{5}{2}\)
+= Todas las potencias tienen la misma base: en el producto se suman los exponentes y en el cociente se restan. \(3 + (-1) - 1 = 1\), entonces queda \(\left(\frac{2}{5}\right)^{1}\) \(= \frac{2}{5}\).
+? Resolvé: \(\left(0{,}5 + \left(\frac{1}{2}\right)^2\right)\cdot \frac{4}{3} - \sqrt{\frac{9}{16}} : \frac{3}{2} + \left(\frac{2}{5}\right)^{3}\cdot \left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^{1} =\)
++ \(\frac{9}{10}\)
+- \(\frac{11}{40}\)
+- \(\frac{3}{2}\)
+- \(\frac{19}{10}\)
+= 1.° Paréntesis: \(\frac{3}{4}\). 2.° Raíz: \(\sqrt{\frac{9}{16}} = \frac{3}{4}\). 3.° Último término: \(\frac{2}{5}\). 4.° Multiplicamos y dividimos: \(\frac{3}{4}\cdot \frac{4}{3} = 1\) y \(\frac{3}{4} : \frac{3}{2} = \frac{3}{4}\cdot \frac{2}{3} = \frac{1}{2}\). 5.° Sumamos y restamos: \(1 - \frac{1}{2} + \frac{2}{5} = \frac{9}{10}\).
+@ Ecuaciones con números racionales
+? En la ecuación \(\frac{2}{5}x - 0{,}6 = (-0{,}2)^2 + \sqrt{\frac{1}{4}}\), ¿cuánto vale el lado derecho?
++ \(\frac{27}{50}\)
+- \(\frac{23}{50}\)
+- \(\frac{9}{10}\)
+- \(\frac{29}{100}\)
+= \((-0{,}2)^2 = 0{,}04\) (exponente par: da positivo; ¡ojo con las comas! \(0{,}2\cdot 0{,}2 = 0{,}04\)). \(\sqrt{\frac{1}{4}} = \frac{1}{2}\). Sumamos: \(0{,}04 + \frac{1}{2} = \frac{1}{25} + \frac{1}{2} = \frac{27}{50}\).
+? Resolvé la ecuación: \(\frac{2}{5}x - 0{,}6 = (-0{,}2)^2 + \sqrt{\frac{1}{4}}\)
++ \(x = \frac{57}{20}\)
+- \(x = -\frac{3}{20}\)
+- \(x = \frac{57}{125}\)
+- \(x = \frac{37}{50}\)
+= Nos queda \(\frac{2}{5}x - 0{,}6 = \frac{27}{50}\). Pasamos \(-0{,}6\) sumando: \(\frac{2}{5}x = \frac{27}{50} + \frac{3}{5} = \frac{57}{50}\). Pasamos \(\frac{2}{5}\) dividiendo: \(x = \frac{57}{50} : \frac{2}{5} = \frac{57}{50}\cdot \frac{5}{2} = \frac{57}{20}\).
+@ Teorema de Pitágoras
+? Un barrilete está volando a 63 m de altura, justo arriba de un punto que está a 16 m de donde se ató el hilo al piso. Si el hilo está bien tirante, ¿cuánto mide? {tri:63 m,16 m,x}
++ \(x = \sqrt{16^2 + 63^2}\)
+- \(x = \sqrt{63^2 - 16^2}\)
+- \(x = 16 + 63\)
+- \(x = (16 + 63)^2\)
+= Se forma un triángulo rectángulo y lo que buscamos es el lado opuesto al ángulo recto: la hipotenusa. Hipotenusa² = cateto² + cateto².
+? ¿Cuánto mide x? (mismo problema: catetos de 16 m y 63 m)
++ 65 m
+- 79 m
+- 60,9 m
+- 4225 m
+= \(x^2 = 16^2 + 63^2 = 256 + 3969 = 4225\). Sacamos raíz cuadrada: \(x = \sqrt{4225} = 65\) m.
+
+% h2 | Evaluación integradora 2
+@ Números naturales
+? En el cálculo \(4^2 : 4 + (25 - 13)\cdot 2 - \sqrt{16} + \sqrt[3]{216}\), ¿qué se resuelve primero?
++ Las potencias, las raíces y el paréntesis: \(4^2 = 16\), \(25 - 13 = 12\), \(\sqrt{16} = 4\) y \(\sqrt[3]{216} = 6\)
+- La suma \(4 + (25 - 13)\), porque está primera de izquierda a derecha
+- Las potencias, las raíces y el paréntesis: \(4^2 = 8\), \(25 - 13 = 12\), \(\sqrt{16} = 4\) y \(\sqrt[3]{216} = 6\)
+- Todo de izquierda a derecha, sin importar las operaciones
+= Jerarquía de las operaciones: 1.° paréntesis, 2.° potencias y raíces, 3.° productos y cocientes, 4.° sumas y restas (en el orden en que aparecen). ¡Ojo! \(a^2\) es \(a\cdot a\), no \(a\cdot 2\).
+? Resolvé: \(4^2 : 4 + (25 - 13)\cdot 2 - \sqrt{16} + \sqrt[3]{216} =\)
++ \(30\)
+- \(34\)
+- \(28\)
+- \(18\)
+= 1.° \(4^2 = 16\), \(25 - 13 = 12\), \(\sqrt{16} = 4\), \(\sqrt[3]{216} = 6\). 2.° \(16 : 4 = 4\) y \(12\cdot 2 = 24\). 3.° Sumas y restas en orden: \(4 + 24 - 4 + 6 = 30\).
+@ Números enteros
+? En \(\sqrt[3]{-1}\cdot \sqrt[3]{-27} + \left[(-6)^2\right]^3 : \left[(-6)^2\right]^2 - 5\cdot (-3)\), ¿cuánto da \(\left[(-6)^2\right]^3 : \left[(-6)^2\right]^2\)?
++ \(36\)
+- \(-6\)
+- \(-36\)
+- \(216\)
+= \((-6)^2 = 36\) (exponente par: da positivo). Queda \(36^3 : 36^2 = 46656 : 1296 = 36\). También se puede pensar con potencia de potencia: \((-6)^6 : (-6)^4 = (-6)^2 = 36\).
+? Resolvé: \(\sqrt[3]{-1}\cdot \sqrt[3]{-27} + \left[(-6)^2\right]^3 : \left[(-6)^2\right]^2 - 5\cdot (-3) =\)
++ \(54\)
+- \(48\)
+- \(24\)
+- \(12\)
+= 1.° Raíces cúbicas: \(\sqrt[3]{-1} = -1\) y \(\sqrt[3]{-27} = -3\), y \((-1)\cdot (-3) = 3\) (menos por menos da más). 2.° Potencias: \(46656 : 1296 = 36\). 3.° \(5\cdot (-3) = -15\), y como está precedido por un signo menos: \(-(-15) = +15\). Resultado: \(3 + 36 + 15 = 54\).
+@ Ecuaciones con números enteros
+? En la ecuación \((x + 6)^2 - 37 = 6^2\cdot (-3)^0 + \sqrt{64}\), ¿cuánto vale el lado derecho?
++ \(44\)
+- \(8\)
+- \(-28\)
+- \(116\)
+= Cualquier número distinto de 0 elevado a la 0 da 1: \((-3)^0 = 1\). Entonces \(6^2\cdot 1 + \sqrt{64} = 36 + 8 = 44\).
+? Resolvé la ecuación: \((x + 6)^2 - 37 = 6^2\cdot (-3)^0 + \sqrt{64}\)
++ \(x = 3 \text{ ó } x = -15\)
+- \(x = 3\)
+- \(x = 15 \text{ ó } x = -3\)
+- \(x = 1 \text{ ó } x = -15\)
+= Nos queda \((x + 6)^2 - 37 = 44\). Despejamos el cuadrado: \((x + 6)^2 = 44 + 37 = 81\). Como es un cuadrado, hay dos soluciones: \(x + 6 = 9\) o \(x + 6 = -9\). Entonces \(x = 3\) ó \(x = -15\).
+@ Números racionales
+? En \(\left(0{,}4 + \left(\frac{1}{5}\right)^2\right)\cdot \frac{5}{11} - \sqrt{\frac{4}{25}} : \frac{4}{5} + \left(\frac{3}{4}\right)^{2}\cdot \left(\frac{3}{4}\right)^{-1} : \left(\frac{3}{4}\right)^{1}\), ¿cuánto da el paréntesis \(\left(0{,}4 + \left(\frac{1}{5}\right)^2\right)\)?
++ \(\frac{11}{25}\)
+- \(\frac{4}{5}\)
+- \(\frac{3}{5}\)
+- \(\frac{1}{7}\)
+= Pasamos el decimal a fracción: \(0{,}4 = \frac{2}{5}\). \(\left(\frac{1}{5}\right)^2 = \frac{1}{25}\) (se elevan numerador y denominador). Sumamos: \(\frac{2}{5} + \frac{1}{25} = \frac{11}{25}\).
+? En el mismo cálculo, ¿cuánto da el último término \(\left(\frac{3}{4}\right)^{2}\cdot \left(\frac{3}{4}\right)^{-1} : \left(\frac{3}{4}\right)^{1}\)?
++ \(1\)
+- \(\frac{9}{16}\)
+- \(\frac{3}{4}\)
+- \(0\)
+= Todas las potencias tienen la misma base: en el producto se suman los exponentes y en el cociente se restan. \(2 + (-1) - 1 = 0\), entonces queda \(\left(\frac{3}{4}\right)^{0}\) \(= 1\). ¡Ojo! Todo número (distinto de 0) elevado a la 0 da 1.
+? Resolvé: \(\left(0{,}4 + \left(\frac{1}{5}\right)^2\right)\cdot \frac{5}{11} - \sqrt{\frac{4}{25}} : \frac{4}{5} + \left(\frac{3}{4}\right)^{2}\cdot \left(\frac{3}{4}\right)^{-1} : \left(\frac{3}{4}\right)^{1} =\)
++ \(\frac{7}{10}\)
+- \(\frac{22}{25}\)
+- \(-\frac{3}{10}\)
+- \(\frac{19}{22}\)
+= 1.° Paréntesis: \(\frac{11}{25}\). 2.° Raíz: \(\sqrt{\frac{4}{25}} = \frac{2}{5}\). 3.° Último término: \(1\). 4.° Multiplicamos y dividimos: \(\frac{11}{25}\cdot \frac{5}{11} = \frac{1}{5}\) y \(\frac{2}{5} : \frac{4}{5} = \frac{2}{5}\cdot \frac{5}{4} = \frac{1}{2}\). 5.° Sumamos y restamos: \(\frac{1}{5} - \frac{1}{2} + 1 = \frac{7}{10}\).
+@ Ecuaciones con números racionales
+? En la ecuación \(\frac{3}{4}x - 0{,}5 = (-0{,}4)^2 + \sqrt{\frac{1}{25}}\), ¿cuánto vale el lado derecho?
++ \(\frac{9}{25}\)
+- \(\frac{1}{25}\)
+- \(1\)
+- \(\frac{1}{5}\)
+= \((-0{,}4)^2 = 0{,}16\) (exponente par: da positivo; ¡ojo con las comas! \(0{,}4\cdot 0{,}4 = 0{,}16\)). \(\sqrt{\frac{1}{25}} = \frac{1}{5}\). Sumamos: \(0{,}16 + \frac{1}{5} = \frac{4}{25} + \frac{1}{5} = \frac{9}{25}\).
+? Resolvé la ecuación: \(\frac{3}{4}x - 0{,}5 = (-0{,}4)^2 + \sqrt{\frac{1}{25}}\)
++ \(x = \frac{86}{75}\)
+- \(x = -\frac{14}{75}\)
+- \(x = \frac{129}{200}\)
+- \(x = \frac{11}{100}\)
+= Nos queda \(\frac{3}{4}x - 0{,}5 = \frac{9}{25}\). Pasamos \(-0{,}5\) sumando: \(\frac{3}{4}x = \frac{9}{25} + \frac{1}{2} = \frac{43}{50}\). Pasamos \(\frac{3}{4}\) dividiendo: \(x = \frac{43}{50} : \frac{3}{4} = \frac{43}{50}\cdot \frac{4}{3} = \frac{86}{75}\).
+@ Teorema de Pitágoras
+? La pantalla de un televisor mide 45 cm de ancho y 28 cm de alto. ¿Cuánto mide su diagonal? {tri:28 cm,45 cm,x}
++ \(x = \sqrt{28^2 + 45^2}\)
+- \(x = \sqrt{45^2 - 28^2}\)
+- \(x = 28 + 45\)
+- \(x = (28 + 45)^2\)
+= Se forma un triángulo rectángulo y lo que buscamos es el lado opuesto al ángulo recto: la hipotenusa. Hipotenusa² = cateto² + cateto².
+? ¿Cuánto mide x? (mismo problema: catetos de 28 cm y 45 cm)
++ 53 cm
+- 73 cm
+- 35,2 cm
+- 2809 cm
+= \(x^2 = 28^2 + 45^2 = 784 + 2025 = 2809\). Sacamos raíz cuadrada: \(x = \sqrt{2809} = 53\) cm.
+
+% h3 | Evaluación integradora 3
+@ Números naturales
+? En el cálculo \(10^2 : 10 + (30 - 16)\cdot 3 - \sqrt{100} + \sqrt[3]{8}\), ¿qué se resuelve primero?
++ Las potencias, las raíces y el paréntesis: \(10^2 = 100\), \(30 - 16 = 14\), \(\sqrt{100} = 10\) y \(\sqrt[3]{8} = 2\)
+- La suma \(10 + (30 - 16)\), porque está primera de izquierda a derecha
+- Las potencias, las raíces y el paréntesis: \(10^2 = 20\), \(30 - 16 = 14\), \(\sqrt{100} = 10\) y \(\sqrt[3]{8} = 2\)
+- Todo de izquierda a derecha, sin importar las operaciones
+= Jerarquía de las operaciones: 1.° paréntesis, 2.° potencias y raíces, 3.° productos y cocientes, 4.° sumas y restas (en el orden en que aparecen). ¡Ojo! \(a^2\) es \(a\cdot a\), no \(a\cdot 2\).
+? Resolvé: \(10^2 : 10 + (30 - 16)\cdot 3 - \sqrt{100} + \sqrt[3]{8} =\)
++ \(44\)
+- \(64\)
+- \(36\)
+- \(40\)
+= 1.° \(10^2 = 100\), \(30 - 16 = 14\), \(\sqrt{100} = 10\), \(\sqrt[3]{8} = 2\). 2.° \(100 : 10 = 10\) y \(14\cdot 3 = 42\). 3.° Sumas y restas en orden: \(10 + 42 - 10 + 2 = 44\).
+@ Números enteros
+? En \(\sqrt[3]{-64}\cdot \sqrt[3]{-8} + \left[(-2)^2\right]^3 : \left[(-2)^2\right]^2 - 9\cdot (-2)\), ¿cuánto da \(\left[(-2)^2\right]^3 : \left[(-2)^2\right]^2\)?
++ \(4\)
+- \(-2\)
+- \(-4\)
+- \(8\)
+= \((-2)^2 = 4\) (exponente par: da positivo). Queda \(4^3 : 4^2 = 64 : 16 = 4\). También se puede pensar con potencia de potencia: \((-2)^6 : (-2)^4 = (-2)^2 = 4\).
+? Resolvé: \(\sqrt[3]{-64}\cdot \sqrt[3]{-8} + \left[(-2)^2\right]^3 : \left[(-2)^2\right]^2 - 9\cdot (-2) =\)
++ \(30\)
+- \(14\)
+- \(-6\)
+- \(24\)
+= 1.° Raíces cúbicas: \(\sqrt[3]{-64} = -4\) y \(\sqrt[3]{-8} = -2\), y \((-4)\cdot (-2) = 8\) (menos por menos da más). 2.° Potencias: \(64 : 16 = 4\). 3.° \(9\cdot (-2) = -18\), y como está precedido por un signo menos: \(-(-18) = +18\). Resultado: \(8 + 4 + 18 = 30\).
+@ Ecuaciones con números enteros
+? En la ecuación \((x + 2)^2 - 11 = 3^2\cdot (-7)^0 + \sqrt{25}\), ¿cuánto vale el lado derecho?
++ \(14\)
+- \(5\)
+- \(-4\)
+- \(68\)
+= Cualquier número distinto de 0 elevado a la 0 da 1: \((-7)^0 = 1\). Entonces \(3^2\cdot 1 + \sqrt{25} = 9 + 5 = 14\).
+? Resolvé la ecuación: \((x + 2)^2 - 11 = 3^2\cdot (-7)^0 + \sqrt{25}\)
++ \(x = 3 \text{ ó } x = -7\)
+- \(x = 3\)
+- \(x = 7 \text{ ó } x = -3\)
+- \(x = 1 \text{ ó } x = -7\)
+= Nos queda \((x + 2)^2 - 11 = 14\). Despejamos el cuadrado: \((x + 2)^2 = 14 + 11 = 25\). Como es un cuadrado, hay dos soluciones: \(x + 2 = 5\) o \(x + 2 = -5\). Entonces \(x = 3\) ó \(x = -7\).
+@ Números racionales
+? En \(\left(0{,}1 + \left(\frac{1}{2}\right)^2\right)\cdot \frac{8}{7} - \sqrt{\frac{36}{49}} : \frac{3}{7} + \left(\frac{5}{3}\right)^{4}\cdot \left(\frac{5}{3}\right)^{-2} : \left(\frac{5}{3}\right)^{1}\), ¿cuánto da el paréntesis \(\left(0{,}1 + \left(\frac{1}{2}\right)^2\right)\)?
++ \(\frac{7}{20}\)
+- \(\frac{11}{10}\)
+- \(\frac{3}{5}\)
+- \(\frac{1}{7}\)
+= Pasamos el decimal a fracción: \(0{,}1 = \frac{1}{10}\). \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\) (se elevan numerador y denominador). Sumamos: \(\frac{1}{10} + \frac{1}{4} = \frac{7}{20}\).
+? En el mismo cálculo, ¿cuánto da el último término \(\left(\frac{5}{3}\right)^{4}\cdot \left(\frac{5}{3}\right)^{-2} : \left(\frac{5}{3}\right)^{1}\)?
++ \(\frac{5}{3}\)
+- \(\frac{125}{27}\)
+- \(\frac{25}{9}\)
+- \(\frac{3}{5}\)
+= Todas las potencias tienen la misma base: en el producto se suman los exponentes y en el cociente se restan. \(4 + (-2) - 1 = 1\), entonces queda \(\left(\frac{5}{3}\right)^{1}\) \(= \frac{5}{3}\).
+? Resolvé: \(\left(0{,}1 + \left(\frac{1}{2}\right)^2\right)\cdot \frac{8}{7} - \sqrt{\frac{36}{49}} : \frac{3}{7} + \left(\frac{5}{3}\right)^{4}\cdot \left(\frac{5}{3}\right)^{-2} : \left(\frac{5}{3}\right)^{1} =\)
++ \(\frac{1}{15}\)
+- \(\frac{1249}{735}\)
+- \(-\frac{3}{5}\)
+- \(\frac{97}{105}\)
+= 1.° Paréntesis: \(\frac{7}{20}\). 2.° Raíz: \(\sqrt{\frac{36}{49}} = \frac{6}{7}\). 3.° Último término: \(\frac{5}{3}\). 4.° Multiplicamos y dividimos: \(\frac{7}{20}\cdot \frac{8}{7} = \frac{2}{5}\) y \(\frac{6}{7} : \frac{3}{7} = \frac{6}{7}\cdot \frac{7}{3} = 2\). 5.° Sumamos y restamos: \(\frac{2}{5} - 2 + \frac{5}{3} = \frac{1}{15}\).
+@ Ecuaciones con números racionales
+? En la ecuación \(\frac{4}{3}x - 0{,}1 = (-0{,}5)^2 + \sqrt{\frac{1}{9}}\), ¿cuánto vale el lado derecho?
++ \(\frac{7}{12}\)
+- \(\frac{1}{12}\)
+- \(\frac{4}{3}\)
+- \(\frac{13}{36}\)
+= \((-0{,}5)^2 = 0{,}25\) (exponente par: da positivo; ¡ojo con las comas! \(0{,}5\cdot 0{,}5 = 0{,}25\)). \(\sqrt{\frac{1}{9}} = \frac{1}{3}\). Sumamos: \(0{,}25 + \frac{1}{3} = \frac{1}{4} + \frac{1}{3} = \frac{7}{12}\).
+? Resolvé la ecuación: \(\frac{4}{3}x - 0{,}1 = (-0{,}5)^2 + \sqrt{\frac{1}{9}}\)
++ \(x = \frac{41}{80}\)
+- \(x = \frac{29}{80}\)
+- \(x = \frac{41}{45}\)
+- \(x = -\frac{13}{20}\)
+= Nos queda \(\frac{4}{3}x - 0{,}1 = \frac{7}{12}\). Pasamos \(-0{,}1\) sumando: \(\frac{4}{3}x = \frac{7}{12} + \frac{1}{10} = \frac{41}{60}\). Pasamos \(\frac{4}{3}\) dividiendo: \(x = \frac{41}{60} : \frac{4}{3} = \frac{41}{60}\cdot \frac{3}{4} = \frac{41}{80}\).
+@ Teorema de Pitágoras
+? Para sostener un poste de 24 m de altura se coloca un cable desde la punta hasta un punto del suelo que está a 45 m de la base. ¿Cuánto mide el cable? {tri:24 m,45 m,x}
++ \(x = \sqrt{24^2 + 45^2}\)
+- \(x = \sqrt{45^2 - 24^2}\)
+- \(x = 24 + 45\)
+- \(x = (24 + 45)^2\)
+= Se forma un triángulo rectángulo y lo que buscamos es el lado opuesto al ángulo recto: la hipotenusa. Hipotenusa² = cateto² + cateto².
+? ¿Cuánto mide x? (mismo problema: catetos de 24 m y 45 m)
++ 51 m
+- 69 m
+- 38,1 m
+- 2601 m
+= \(x^2 = 24^2 + 45^2 = 576 + 2025 = 2601\). Sacamos raíz cuadrada: \(x = \sqrt{2601} = 51\) m.
 `;
