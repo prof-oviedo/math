@@ -156,6 +156,97 @@ I: \(\sqrt[4]{(-3)^3\cdot(-3)} + \sqrt[3]{(-6)^3} =\) || \(-3\)
 I: \(\sqrt[3]{-8}\cdot\sqrt[3]{-64} + \left[(-2)^4\right]^3 : \left[(-2)^4\right]^2 + 20\cdot 3 : 5 =\) || \(36\)
 I: \(\sqrt[5]{(-2)^4\cdot(-2)^6} + \sqrt[3]{(-1)^9} =\) || \(3\)
 
+# eal | Unidad 2 | Expresiones algebraicas
+> Para repasar y practicar **expresiones algebraicas**: cómo clasificarlas, cómo reducir términos semejantes, cómo sumarlas y restarlas, cómo multiplicarlas y dividirlas, cómo resolver cálculos combinados y cómo desarrollar el cuadrado de un binomio. Cada tema tiene una explicación paso a paso, un ejemplo resuelto y ejercicios con sus soluciones.
+## Clasificación de expresiones algebraicas
+T: Una expresión algebraica combina números y letras (variables) con las operaciones básicas. Cada parte que está separada por un + o un − se llama **término**. Según la cantidad de términos, se clasifica así:
+R: 1 término :: monomio
+R: 2 términos :: binomio
+R: 3 términos :: trinomio
+R: 4 términos :: cuatrinomio
+R: 2 o más términos (en general) :: polinomio
+E: clasificar
+Q: \(7x^{3} - 2x^{2} + 5x - 9\)
+P: Contamos los términos separados por + o −: \(7x^{3}\), \(-2x^{2}\), \(5x\), \(-9\).
+P: Son 4 términos.
+A: es un cuatrinomio.
+X: Clasificá cada expresión algebraica.
+I: \(4x^{2} - 9\) || binomio
+I: \(-6a^{3}b^{2}\) || monomio
+I: \(2x^{3} + x^{2} - 5x + 7\) || cuatrinomio
+I: \(x^{2} - 3x + 1\) || trinomio
+## Términos semejantes
+T: Dos términos son **semejantes** cuando tienen exactamente la misma parte literal (la misma letra con el mismo exponente). Para reducir una expresión a su mínima expresión, sumamos o restamos los **coeficientes** de los términos semejantes y dejamos la parte literal sin tocar.
+E: reducir
+Q: \(7x^{2} - 3x^{2} + 4x - x\)
+P: Agrupamos los términos semejantes: \((7x^{2} - 3x^{2}) + (4x - x)\).
+P: Sumamos o restamos los coeficientes de cada grupo: \(7 - 3 = 4\) y \(4 - 1 = 3\).
+A: \(4x^{2} + 3x\)
+X: Reducí cada expresión a su mínima expresión.
+I: \(8x^{2} - 5x^{2} + 3x + 2x\) || \(3x^{2} + 5x\)
+I: \(9a - 3a + 5b - 2b\) || \(6a + 3b\)
+I: \(6x^{2} + 2x - 7x + 2x^{2}\) || \(8x^{2} - 5x\)
+I: \(11m - 4m - 6n + n\) || \(7m - 5n\)
+## Suma y resta de expresiones algebraicas
+T: Para sumar o restar dos expresiones algebraicas, agrupamos y reducimos los términos semejantes. **Atención en la resta:** el signo menos que está delante del segundo paréntesis **cambia el signo de todos los términos** que están adentro.
+E: suma
+Q: \((5x^{2} + 3x - 2) + (2x^{2} - 5x + 4)\)
+P: Como es una suma, mantenemos todos los signos y agrupamos los términos semejantes: \((5x^{2} + 2x^{2}) + (3x - 5x) + (-2 + 4)\).
+P: Resolvemos cada grupo: \(5x^{2} + 2x^{2} = 7x^{2}\), \(3x - 5x = -2x\), \(-2 + 4 = 2\).
+A: \(7x^{2} - 2x + 2\)
+E: resta
+Q: \((7x^{2} + 5x - 1) - (3x^{2} + 2x - 6)\)
+P: El menos cambia el signo de todo el segundo paréntesis: \(7x^{2} + 5x - 1 - 3x^{2} - 2x + 6\).
+P: Agrupamos los semejantes: \((7x^{2} - 3x^{2}) + (5x - 2x) + (-1 + 6)\).
+A: \(4x^{2} + 3x + 5\)
+X: Resolvé las siguientes sumas y restas.
+I: \((6x^{2} + 4x - 3) + (2x^{2} - x + 5)\) || \(8x^{2} + 3x + 2\)
+I: \((9x^{2} - 2x + 6) + (3x^{2} + 5x - 4)\) || \(12x^{2} + 3x + 2\)
+I: \((10x^{2} - 4x + 8) - (4x^{2} - 6x + 3)\) || \(10x^{2} - 4x + 8 - 4x^{2} + 6x - 3 = 6x^{2} + 2x + 5\)
+I: \((8x^{2} + x - 2) - (5x^{2} - 4x + 7)\) || \(8x^{2} + x - 2 - 5x^{2} + 4x - 7 = 3x^{2} + 5x - 9\)
+## Multiplicación y división de expresiones algebraicas
+T: Para **multiplicar** un monomio por un polinomio, aplicamos la propiedad distributiva: multiplicamos el monomio por cada término del polinomio, respetando la regla de los signos. Las potencias de x se multiplican **sumando los exponentes**.
+T: Para **dividir** un polinomio por un monomio, dividimos cada término del polinomio por el monomio. Las potencias de x se dividen **restando los exponentes**.
+E: multiplicación
+Q: \(-3x\cdot (2x^{2} - 4x + 6)\)
+P: Multiplicamos \(-3x\) por cada término: \((-3x)\cdot (2x^{2}) = -6x^{3}\), \((-3x)\cdot (-4x) = 12x^{2}\), \((-3x)\cdot 6 = -18x\).
+A: \(-6x^{3} + 12x^{2} - 18x\)
+E: división
+Q: \((12x^{3} - 8x^{2} + 4x) : (4x)\)
+P: Dividimos cada término por \(4x\): \(12x^{3} : 4x = 3x^{2}\), \(-8x^{2} : 4x = -2x\), \(4x : 4x = 1\).
+A: \(3x^{2} - 2x + 1\)
+X: Resolvé las siguientes multiplicaciones y divisiones.
+I: \(5x\cdot (3x^{2} - 2x + 1)\) || \(15x^{3} - 10x^{2} + 5x\)
+I: \(-2x\cdot (4x^{2} + 3x - 5)\) || \(-8x^{3} - 6x^{2} + 10x\)
+I: \((18x^{3} - 12x^{2} + 6x) : (6x)\) || \(3x^{2} - 2x + 1\)
+I: \((20x^{3} + 15x^{2} - 10x) : (-5x)\) || \(-4x^{2} - 3x + 2\)
+## Cálculos combinados
+T: Cuando un cálculo combina multiplicaciones, divisiones, sumas y restas, primero resolvemos las **multiplicaciones y divisiones** (en el orden en que aparecen), y recién al final sumamos o restamos los resultados, reduciendo los términos semejantes.
+E: cálculo combinado
+Q: \((16x^{3} - 8x^{2}) : (4x) + 3x\cdot (x - 2)\)
+P: Resolvemos la división: \((16x^{3} - 8x^{2}) : 4x = 4x^{2} - 2x\).
+P: Resolvemos la multiplicación: \(3x\cdot (x - 2) = 3x^{2} - 6x\).
+P: Sumamos y reducimos los términos semejantes: \((4x^{2} - 2x) + (3x^{2} - 6x) = 7x^{2} - 8x\).
+A: \(7x^{2} - 8x\)
+X: Resolvé los siguientes cálculos combinados.
+I: \((10x^{3} + 5x^{2}) : (5x) + 2x\cdot (x + 3)\) || \((2x^{2} + x) + (2x^{2} + 6x) = 4x^{2} + 7x\)
+I: \(4x\cdot (2x - 1) - (9x^{3} - 6x^{2}) : (3x)\) || \((8x^{2} - 4x) - (3x^{2} - 2x) = 5x^{2} - 2x\)
+I: \((21x^{3} - 14x^{2}) : (7x) + 3x\cdot (2x - 1)\) || \((3x^{2} - 2x) + (6x^{2} - 3x) = 9x^{2} - 5x\)
+I: \(5x\cdot (3x + 2) - (16x^{3} + 8x^{2}) : (4x)\) || \((15x^{2} + 10x) - (4x^{2} + 2x) = 11x^{2} + 8x\)
+## Cuadrado de un binomio
+T: El cuadrado de un binomio es multiplicar ese binomio **por sí mismo**. Se resuelve aplicando la propiedad distributiva dos veces: multiplicamos cada término del primer binomio por cada término del segundo.
+R: \((a + b)\cdot (a + b)\) :: \(a^{2} + 2ab + b^{2}\)
+R: \((a - b)\cdot (a - b)\) :: \(a^{2} - 2ab + b^{2}\)
+E: cuadrado de un binomio
+Q: \((x + 4)\cdot (x + 4)\)
+P: Multiplicamos cada término del primer binomio por cada término del segundo: \(x\cdot x = x^{2}\), \(x\cdot 4 = 4x\), \(4\cdot x = 4x\), \(4\cdot 4 = 16\).
+P: Sumamos todo y reducimos los términos semejantes: \(x^{2} + 4x + 4x + 16 = x^{2} + 8x + 16\).
+A: \(x^{2} + 8x + 16\)
+X: Desarrollá cada cuadrado de un binomio.
+I: \((x + 3)\cdot (x + 3)\) || \(x^{2} + 6x + 9\)
+I: \((x - 5)\cdot (x - 5)\) || \(x^{2} - 10x + 25\)
+I: \((x + 6)\cdot (x + 6)\) || \(x^{2} + 12x + 36\)
+I: \((x - 8)\cdot (x - 8)\) || \(x^{2} - 16x + 64\)
 # ecz | Unidad 2 | Ecuaciones en Z
 > Para repasar y practicar cómo **plantear y resolver ecuaciones**. Cada tema tiene una explicación paso a paso, ejemplos resueltos y ejercicios con sus soluciones, para que puedas autocorregirte.
 ## Plantear ecuaciones a partir de un problema
