@@ -1,5 +1,114 @@
 // Contenido de Aprendé y practicá de 1.º año (formato explicado en notes.js)
 window.AP1=String.raw`
+# int1 | Evaluación integradora | Repaso integrador
+> Un **repaso rápido** de los 5 temas de la Evaluación integradora: números naturales (M.C.M. y D.C.M.), ecuaciones con potencias, sistema sexagesimal, ángulos opuestos por el vértice y construcción de triángulos (caso LLL). Para la teoría completa y más práctica de cada tema, mirá el apunte de ese tema. Al final está el **Repaso integrador**: un ejercicio de cada tema, como en la evaluación, con sus respuestas.
+## Números naturales: M.C.M. y D.C.M.
+R: M.C.M. (mínimo común múltiplo) :: se usa cuando algo **se repite** cada cierta cantidad de tiempo y buscamos **cuándo vuelve a coincidir**.
+R: D.C.M. (divisor común mayor) :: se usa cuando hay que **repartir en grupos o kits iguales**, sin que sobre nada.
+T: En los dos casos se **factorizan** los números en primos. Para el **M.C.M.** se toman **todos los factores** (comunes y no comunes) con su **mayor exponente**. Para el **D.C.M.** se toman **solo los factores comunes** con su **menor exponente**.
+E: M.C.M. y D.C.M.
+Q: M.C.M.(8, 12, 20) y D.C.M.(60, 84)
+P: Factorizamos: \(8 = 2^{3}\), \(12 = 2^{2}\cdot 3\), \(20 = 2^{2}\cdot 5\).
+P: M.C.M.: todos los factores con el mayor exponente: \(2^{3}\cdot 3\cdot 5 = 120\).
+P: Factorizamos: \(60 = 2^{2}\cdot 3\cdot 5\), \(84 = 2^{2}\cdot 3\cdot 7\).
+P: D.C.M.: solo los factores comunes con el menor exponente: \(2^{2}\cdot 3 = 12\).
+A: M.C.M.(8, 12, 20) = 120 y D.C.M.(60, 84) = 12
+E: problema de M.C.M. con horario
+Q: Tres colectivos pasan por la parada cada 9, 12 y 15 minutos. Hoy coinciden los tres a las 7:40. ¿A qué hora vuelven a coincidir?
+P: Se repiten y queremos saber cuándo vuelven a coincidir: usamos el M.C.M. \(9 = 3^{2}\), \(12 = 2^{2}\cdot 3\), \(15 = 3\cdot 5\).
+P: M.C.M. \(= 2^{2}\cdot 3^{2}\cdot 5 = 180\) minutos, o sea 3 horas.
+P: 7:40 + 3 h = 10:40.
+A: Vuelven a coincidir a las 10:40.
+X: Resolvé cada problema. Primero decidí si es de M.C.M. o de D.C.M.
+I: Dos faros se encienden cada 18 y 24 segundos. Si se encendieron juntos, ¿cuántos segundos después vuelven a encenderse juntos? || M.C.M.(18, 24) = 72: a los 72 segundos.
+I: Hay 72 figuritas y 108 stickers para armar sobres iguales, la mayor cantidad posible, sin que sobre nada. ¿Cuántos sobres se arman y qué tiene cada uno? || D.C.M.(72, 108) = 36 sobres, con 2 figuritas y 3 stickers cada uno.
+I: Tres alarmas suenan cada 10, 25 y 30 minutos. Sonaron juntas a las 8:20. ¿A qué hora vuelven a sonar juntas? || M.C.M.(10, 25, 30) = 150 minutos = 2 h 30 min: a las 10:50.
+## Ecuaciones con potencias
+R: Producto de potencias de igual base :: se **suman** los exponentes: \(a^{n}\cdot a^{m} = a^{n+m}\).
+R: Cociente de potencias de igual base :: se **restan** los exponentes: \(a^{n} : a^{m} = a^{n-m}\).
+T: En estas ecuaciones **no hace falta desarrollar** \((x + a)^2\): se despeja el **paréntesis completo** y después se saca la raíz cuadrada.
+E: ecuación con potencias
+Q: \((x + 3)^2 + 6^{26}\cdot 6^{10} : 6^{34} = 10^2\)
+P: Resolvemos las potencias de igual base: \(26 + 10 - 34 = 2\), queda \(6^{2} = 36\).
+P: Resolvemos \(10^2 = 100\).
+P: Despejamos el paréntesis completo: \((x + 3)^2 = 100 - 36 = 64\).
+P: Sacamos la raíz: \(x + 3 = \sqrt{64} = 8\), entonces \(x = 8 - 3 = 5\).
+A: \(x = 5\)
+X: Resolvé cada ecuación.
+I: \((x + 1)^2 + 3^{11}\cdot 3^{5} : 3^{14} = 5^2\) || \(3^{2} = 9\); \((x + 1)^2 = 25 - 9 = 16\); \(x + 1 = 4\); \(x = 3\).
+I: \((x + 2)^2 + 2^{13}\cdot 2^{6} : 2^{15} = 5^2\) || \(2^{4} = 16\); \((x + 2)^2 = 25 - 16 = 9\); \(x + 2 = 3\); \(x = 1\).
+I: \((x + 4)^2 + 7^{10}\cdot 7^{8} : 7^{16} = 25^2\) || \(7^{2} = 49\); \((x + 4)^2 = 625 - 49 = 576\); \(x + 4 = 24\); \(x = 20\).
+## Sistema sexagesimal
+R: Equivalencias :: 1° = 60' y 1' = 60".
+R: Suma :: si los segundos o los minutos llegan a 60 o más, se restan 60 y se suma 1 a la columna de la izquierda.
+R: Resta :: si arriba hay menos que lo que se resta, se **pide prestado** 1 a la columna de la izquierda (que vale 60 de la columna siguiente).
+R: Multiplicación :: se multiplica cada columna y se ajusta de a 60, empezando por los segundos.
+R: División :: se empieza por los **grados**; lo que sobra se pasa a minutos (× 60) y se suma a los minutos, y lo mismo de minutos a segundos.
+E: suma
+Q: 14° 36' 48" + 22° 45' 57" + 9° 38' 25"
+P: Segundos: 48 + 57 + 25 = 130" = 2' 10". Anoto 10" y llevo 2'.
+P: Minutos: 36 + 45 + 38 + 2 = 121' = 2° 1'. Anoto 1' y llevo 2°.
+P: Grados: 14 + 22 + 9 + 2 = 47°.
+A: 47° 1' 10"
+E: división exacta
+Q: 52° 3' 0" : 5
+P: Grados: 52 : 5 = 10 y sobran 2° = 120'. 120' + 3' = 123'.
+P: Minutos: 123 : 5 = 24 y sobran 3' = 180". 180" + 0" = 180".
+P: Segundos: 180 : 5 = 36.
+A: 10° 24' 36"
+X: Resolvé cada cálculo.
+I: 26° 47' 38" + 35° 29' 51" || 62° 17' 29"
+I: 12° 58' 44" + 28° 16' 39" + 7° 45' 52" || 49° 1' 15"
+I: 83° 14' 22" − 46° 38' 47" || 36° 35' 35"
+I: 57° 6' 15" − 19° 42' 38" || 37° 23' 37"
+I: 9° 37' 48" · 6 || 57° 46' 48"
+I: 15° 26' 35" · 4 || 61° 46' 20"
+I: 76° 22' 30" : 6 || 12° 43' 45"
+I: 103° 11' 15" : 9 || 11° 27' 55"
+## Ángulos opuestos por el vértice
+T: {geo:260,200 | 1:ln 157.2,201.4,102.8,-1.4 | 1:ln 39.1,152.5,220.9,47.5 | 1:pt 130,100,0,0 | 1:ano 130,100,30,105,34,52 ω | 1:anb 130,100,210,285,34,52 θ | 1:an 130,100,105,210,26,44 π | 1:ang 130,100,285,390,26,44 ε}
+R: \(\hat{\omega} = \hat{\theta}\) :: dos rectas que se cruzan forman 4 ángulos. Los **opuestos por el vértice** son **iguales**.
+R: \(\hat{\pi} = \hat{\varepsilon} = 180° - \hat{\omega}\) :: los ángulos que están uno al lado del otro (adyacentes) son **suplementarios**: suman 180°.
+E: hallar x y los 4 ángulos
+Q: \(\hat{\omega} = 5x + 15°\) y \(\hat{\theta} = 3x + 31°\)
+P: Como son opuestos por el vértice, son iguales: \(5x + 15° = 3x + 31°\).
+P: Pasamos las x a un lado y los números al otro: \(5x - 3x = 31° - 15°\), \(2x = 16°\), \(x = 8\).
+P: \(\hat{\omega} = \hat{\theta} = 5\cdot 8 + 15° = 55°\).
+P: \(\hat{\pi} = \hat{\varepsilon} = 180° - 55° = 125°\).
+A: \(x = 8\); \(\hat{\omega} = \hat{\theta} = 55°\); \(\hat{\pi} = \hat{\varepsilon} = 125°\)
+G: geo 260,200 | 1:ln 157.2,201.4,102.8,-1.4 | 1:ln 39.1,152.5,220.9,47.5 | 1:pt 130,100,0,0 | 1:ano 130,100,30,105,34,52 5x + 15° | 1:anb 130,100,210,285,34,52 3x + 31° | 4:an 130,100,105,210,26,44 π | 4:ang 130,100,285,390,26,44 ε
+X: En cada caso, hallá x y los 4 ángulos, usando la figura de arriba.
+I: \(\hat{\omega} = 6x + 14°\) y \(\hat{\theta} = 4x + 40°\) || \(2x = 26°\), \(x = 13\). \(\hat{\omega} = \hat{\theta} = 92°\), \(\hat{\pi} = \hat{\varepsilon} = 88°\)
+I: \(\hat{\omega} = 8x - 22°\) y \(\hat{\theta} = 3x + 33°\) || \(5x = 55°\), \(x = 11\). \(\hat{\omega} = \hat{\theta} = 66°\), \(\hat{\pi} = \hat{\varepsilon} = 114°\)
+I: \(\hat{\omega} = 2x + 61°\) y \(\hat{\theta} = 5x + 7°\) || \(3x = 54°\), \(x = 18\). \(\hat{\omega} = \hat{\theta} = 97°\), \(\hat{\pi} = \hat{\varepsilon} = 83°\)
+## Construcción de triángulos (caso LLL)
+R: 1 :: Trazar un lado con la regla.
+R: 2 :: Con el compás, trazar un arco con radio igual al segundo lado, con centro en un extremo.
+R: 3 :: Trazar otro arco con radio igual al tercer lado, con centro en el otro extremo.
+R: 4 :: Unir el punto donde se cortan los arcos con los dos extremos del primer lado.
+T: **Desigualdad triangular:** la suma de los dos lados menores tiene que ser **mayor** que el lado mayor. Si no se cumple, el triángulo no se puede construir. Revisala **antes** de construir.
+E: caso LLL
+Q: Construí el triángulo ABC con AB = 9 cm, BC = 11 cm y AC = 14 cm.
+P: Revisamos la desigualdad triangular: 9 + 11 = 20 > 14. Se cumple: el triángulo existe.
+P: Trazamos AB = 9 cm con la regla.
+P: Con el compás en A, abertura 14 cm (la medida de AC), trazamos un arco por encima del segmento.
+P: Con el compás en B, abertura 11 cm (la medida de BC), trazamos otro arco que corte al anterior: ahí está C.
+P: Unimos A con C y B con C con la regla.
+A: Triángulo ABC construido (AB = 9 cm, BC = 11 cm, AC = 14 cm).
+G: geo 240,230 | 1:txr 120,222 9 + 11 > 14 · 9 + 14 > 11 · 11 + 14 > 9 | 2:sgb 30,190,138.0,190 | 2:pt 30,190,-10,6 A | 2:pt 138.0,190,10,6 B | 2:txb 84.0,205 9 cm | 3:ca 30,190,168.0,37,67 | 4:ca 138.0,190,132.0,77,107 | 4:pt 134.0,58.1,8,-10 C | 5:sgb 30,190,134.0,58.1 | 5:sgb 138.0,190,134.0,58.1 | 5:txb 66.0,124.0 14 cm | 5:txb 152.0,124.0 11 cm
+X: ¿Se puede construir un triángulo con estos lados? Si se puede, construilo en tu carpeta con regla y compás.
+I: 7 cm, 10 cm y 12 cm || **Sí**: 7 + 10 = 17 > 12.
+I: 4 cm, 5 cm y 10 cm || **No**: 4 + 5 = 9, que no es mayor que 10.
+I: 6 cm, 6 cm y 11 cm || **Sí**: 6 + 6 = 12 > 11 (es isósceles).
+I: 3 cm, 8 cm y 11 cm || **No**: 3 + 8 = 11, que no es mayor que 11 (los lados quedan "aplastados" sobre el tercero).
+## Repaso integrador
+T: Un ejercicio de cada tema, con la misma estructura que la Evaluación integradora. Resolvelos en una hoja mostrando todo el procedimiento y después compará con la solución.
+X: Repaso integrador.
+I: **Números naturales.** Tres alarmas suenan cada 6, 16 y 24 minutos respectivamente. Ahora sonaron las tres juntas. ¿Cuándo volverán a sonar juntas? || M.C.M.(6, 16, 24) = 48: vuelven a sonar juntas 48 minutos después.
+I: **Ecuaciones.** Resolvé: \((x + 6)^2 + 3^{15}\cdot 3^{33} : 3^{45} = 14^2\) || \(3^{3} = 27\); \((x + 6)^2 = 196 - 27 = 169\); \(x + 6 = 13\); \(x = 7\).
+I: **Sistema sexagesimal.** Resolvé: 17° 38' 46" + 21° 42' 39" + 12° 19' 57" || 51° 41' 22"
+I: **Ángulos.** \(\hat{\omega} = 7x + 9°\) y \(\hat{\theta} = 3x + 57°\). Hallá x y los cuatro ángulos. || \(4x = 48°\), \(x = 12\). \(\hat{\omega} = \hat{\theta} = 93°\), \(\hat{\pi} = \hat{\varepsilon} = 87°\)
+I: **Triángulos.** Construí (con regla, compás y transportador) el triángulo con lados 8 cm, 15 cm y 19 cm. || 8 + 15 = 23 > 19: sí se puede construir. Trazás uno de los lados y usás el compás desde cada extremo con las otras dos medidas.
 # n1 | Unidad 1 | Números naturales
 > Para repasar y practicar los contenidos de **Números Naturales**. Cada tema tiene la teoría explicada, ejemplos resueltos paso a paso (muy parecidos a los ejercicios de la evaluación) y ejercicios con sus soluciones, para que puedas autocorregirte. Recordá: en 1.º año trabajamos siempre con números naturales, así que ningún resultado, ni siquiera un paso intermedio, puede dar negativo.
 ## Potencias: propiedades de la potenciación
