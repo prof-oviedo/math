@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.928
+¡Hola! En este video vamos a sumar, restar y multiplicar números complejos en forma binómica.
+
+2
+00:00:06.616 --> 00:00:10.694
+Vas a ver que se parece mucho a operar con expresiones algebraicas.
+
+3
+00:00:12.083 --> 00:00:20.205
+Para sumar o restar, se opera parte real con parte real, y parte imaginaria con parte imaginaria. Como juntar términos semejantes.
+
+4
+00:00:20.916 --> 00:00:22.224
+La regla es esta.
+
+5
+00:00:22.916 --> 00:00:27.225
+Tomemos zeta uno, cinco más tres i, y zeta dos, menos dos más siete i.
+
+6
+00:00:27.916 --> 00:00:32.272
+La suma: cinco más menos dos, tres. Tres más siete, diez. Tres más diez i.
+
+7
+00:00:32.983 --> 00:00:38.704
+La resta: cinco menos menos dos, siete. Tres menos siete, menos cuatro. Siete menos cuatro i.
+
+8
+00:00:39.416 --> 00:00:44.007
+Cuidado al restar: el signo menos afecta a las dos partes del segundo número.
+
+9
+00:00:45.416 --> 00:00:50.407
+Para multiplicar, usamos la propiedad distributiva, como al multiplicar dos binomios.
+
+10
+00:00:51.116 --> 00:00:55.536
+Y al final, cada vez que aparece i al cuadrado, lo cambiamos por menos uno.
+
+11
+00:00:56.250 --> 00:00:59.432
+Vamos con dos más tres i, por menos uno más cuatro i.
+
+12
+00:01:00.116 --> 00:01:08.419
+Cada término del primero por cada término del segundo: dos por menos uno, dos por cuatro i, tres i por menos uno, y tres i por cuatro i.
+
+13
+00:01:09.116 --> 00:01:13.067
+Eso da: menos dos, más ocho i, menos tres i, más doce i al cuadrado.
+
+14
+00:01:13.783 --> 00:01:20.015
+Juntamos ocho i menos tres i, cinco i. Y doce i al cuadrado es doce por menos uno, menos doce.
+
+15
+00:01:20.716 --> 00:01:25.861
+Menos dos menos doce, menos catorce. El resultado es menos catorce más cinco i.
+
+16
+00:01:27.250 --> 00:01:30.304
+Uno más: cinco menos dos i, por menos tres más i.
+
+17
+00:01:31.016 --> 00:01:40.854
+Distributiva: cinco por menos tres, menos quince. Cinco por i, cinco i. Menos dos i por menos tres, más seis i. Y menos dos i por i, menos dos i al cuadrado.
+
+18
+00:01:41.550 --> 00:01:46.481
+Juntamos: once i. Y menos dos i al cuadrado es menos dos por menos uno: más dos.
+
+19
+00:01:47.183 --> 00:01:51.645
+Menos quince más dos, menos trece. Resultado: menos trece más once i.
+
+20
+00:01:53.050 --> 00:01:54.480
+¡Muy bien! Repasemos.
+
+21
+00:01:55.183 --> 00:02:05.819
+Para sumar y restar, operamos parte real con parte real, e imaginaria con imaginaria. Para multiplicar, aplicamos la distributiva, y reemplazamos i al cuadrado por menos uno.
+
+22
+00:02:06.516 --> 00:02:10.253
+Ahora te toca a vos: en Aprendé y practicá tenés ejercicios.
+
+23
+00:02:10.950 --> 00:02:14.281
+En el próximo video: la división de complejos. ¡Nos vemos!
+

@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.668
+¡Hola! En este video vamos a pasar un complejo de forma polar a forma binómica.
+
+2
+00:00:05.383 --> 00:00:08.565
+Es el camino de vuelta, y es más corto de lo que parece.
+
+3
+00:00:09.949 --> 00:00:11.638
+Partimos de la forma polar.
+
+4
+00:00:12.349 --> 00:00:15.553
+La parte real es el módulo por el coseno del ángulo.
+
+5
+00:00:16.250 --> 00:00:20.520
+Y la parte imaginaria es el módulo por el seno del ángulo. Nada más.
+
+6
+00:00:21.916 --> 00:00:26.185
+Cuando el ángulo es notable, el seno y el coseno tienen valores exactos.
+
+7
+00:00:26.883 --> 00:00:35.773
+Para treinta, cuarenta y cinco y sesenta grados, estos son los valores. Fijate que el seno de treinta es igual al coseno de sesenta, y al revés.
+
+8
+00:00:36.483 --> 00:00:45.894
+En los otros cuadrantes aparecen los mismos valores, pero cambian los signos: en el segundo, el coseno es negativo; en el tercero, los dos; en el cuarto, el seno.
+
+9
+00:00:46.583 --> 00:00:54.103
+Por ejemplo, trescientos grados está en el cuarto cuadrante. Su coseno es un medio, y su seno es menos raíz de tres sobre dos.
+
+10
+00:00:54.816 --> 00:00:57.935
+La tabla completa la tenés en Aprendé y practicá.
+
+11
+00:00:59.350 --> 00:01:03.769
+Hagamos uno: ocho, por coseno de trescientos más i seno de trescientos.
+
+12
+00:01:04.483 --> 00:01:10.310
+De la tabla: coseno de trescientos, un medio. Seno de trescientos, menos raíz de tres sobre dos.
+
+13
+00:01:11.016 --> 00:01:13.333
+Parte real: ocho por un medio, cuatro.
+
+14
+00:01:14.016 --> 00:01:20.722
+Parte imaginaria: ocho por menos raíz de tres sobre dos. Ocho sobre dos es cuatro: menos cuatro raíz de tres.
+
+15
+00:01:21.416 --> 00:01:31.745
+El complejo es cuatro menos cuatro raíz de tres i. Aproximadamente, cuatro menos seis coma noventa y tres i. Y tiene sentido: está en el cuarto cuadrante, como su ángulo.
+
+16
+00:01:33.150 --> 00:01:34.580
+¡Muy bien! Repasemos.
+
+17
+00:01:35.283 --> 00:01:46.422
+La parte real es el módulo por el coseno, y la parte imaginaria, el módulo por el seno. Con los ángulos notables usamos los valores exactos, cuidando los signos según el cuadrante.
+
+18
+00:01:47.116 --> 00:01:50.853
+Ahora te toca a vos: en Aprendé y practicá tenés ejercicios.
+
+19
+00:01:51.550 --> 00:01:54.604
+En el próximo video: las potencias de i. ¡Nos vemos!
+

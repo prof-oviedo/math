@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.121
+¡Hola! En este video vamos a ver cómo aproximar un número con muchas cifras decimales.
+
+2
+00:00:05.816 --> 00:00:07.975
+Hay dos formas: truncar y redondear.
+
+3
+00:00:09.383 --> 00:00:15.102
+Cuando un número tiene muchas cifras decimales, o infinitas, conviene aproximarlo. Hay dos formas.
+
+4
+00:00:15.816 --> 00:00:21.216
+Truncar es cortar: nos quedamos con las cifras pedidas, y lo demás se descarta, sin mirarlo.
+
+5
+00:00:21.916 --> 00:00:29.557
+Redondear es mirar la cifra que sigue. Si es cinco o más, la última cifra que queda sube uno. Si es menos de cinco, queda igual.
+
+6
+00:00:30.250 --> 00:00:34.145
+Por ejemplo, tres coma uno cuatro uno cinco nueve, a los centésimos.
+
+7
+00:00:34.850 --> 00:00:41.552
+La cifra que sigue es un uno, que es menor que cinco: queda tres coma catorce, tanto truncando como redondeando.
+
+8
+00:00:42.250 --> 00:00:51.512
+En cambio, dos coma treinta y siete a los décimos: la cifra siguiente es siete, mayor que cinco, así que redondeando el tres sube a cuatro. Dos coma cuatro.
+
+9
+00:00:52.916 --> 00:00:57.933
+Hagamos un ejemplo completo: ocho tercios, a los décimos, centésimos y milésimos.
+
+10
+00:00:58.649 --> 00:01:04.420
+Primero lo pasamos a decimal: dividimos ocho por tres, y da dos coma seis seis seis, periódico.
+
+11
+00:01:05.116 --> 00:01:11.284
+Truncando, solo cortamos: dos coma seis, dos coma sesenta y seis, dos coma seiscientos sesenta y seis.
+
+12
+00:01:11.983 --> 00:01:24.082
+Redondeando, miramos la cifra que sigue, que siempre es un seis. Como seis es mayor o igual que cinco, siempre subimos: dos coma siete, dos coma sesenta y siete, dos coma seiscientos sesenta y siete.
+
+13
+00:01:24.783 --> 00:01:30.545
+Fijate que acá truncar y redondear dan distinto, justamente porque la cifra siguiente es grande.
+
+14
+00:01:31.949 --> 00:01:34.748
+Y con un número negativo: menos siete sextos.
+
+15
+00:01:35.449 --> 00:01:38.901
+Como decimal: menos uno coma uno seis seis seis, periódico.
+
+16
+00:01:39.616 --> 00:01:45.314
+Truncando: menos uno coma uno, menos uno coma dieciséis, menos uno coma ciento sesenta y seis.
+
+17
+00:01:46.016 --> 00:01:57.134
+Redondeando: a los décimos, la cifra siguiente es seis, entonces el uno sube a dos. Menos uno coma dos. Después, menos uno coma diecisiete, y menos uno coma ciento sesenta y siete.
+
+18
+00:01:57.849 --> 00:02:03.234
+Con los negativos se trabaja igual: miramos los decimales, sin confundirnos con el signo.
+
+19
+00:02:04.649 --> 00:02:06.080
+¡Muy bien! Repasemos.
+
+20
+00:02:06.783 --> 00:02:15.723
+Truncar es cortar, sin mirar lo que sigue. Redondear es mirar la cifra siguiente: si es cinco o más, se sube uno, y si es menos de cinco, queda igual.
+
+21
+00:02:16.416 --> 00:02:20.751
+Ahora te toca a vos: en Aprendé y practicá tenés números para aproximar.
+
+22
+00:02:21.449 --> 00:02:25.656
+En el próximo video: cálculos combinados con números reales. ¡Nos vemos!
+

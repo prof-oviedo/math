@@ -1,0 +1,114 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.549
+¡Hola! En este video vamos a factorizar una función polinómica usando la Regla de Ruffini.
+
+2
+00:00:06.250 --> 00:00:09.603
+Así encontramos todas sus raíces, con su multiplicidad.
+
+3
+00:00:11.016 --> 00:00:12.408
+Estos son los pasos.
+
+4
+00:00:13.116 --> 00:00:19.297
+Primero, ordenar el polinomio de mayor a menor grado, y completarlo: si falta algún grado, ponemos cero.
+
+5
+00:00:19.983 --> 00:00:25.746
+Después, probamos como posible raíz un divisor del término independiente, positivo o negativo.
+
+6
+00:00:26.449 --> 00:00:30.230
+Aplicamos Ruffini. Si el resto da cero, ese número es raíz.
+
+7
+00:00:30.916 --> 00:00:35.805
+Repetimos con el cociente, que tiene un grado menos, hasta llegar a uno de grado dos.
+
+8
+00:00:36.516 --> 00:00:39.805
+Ese último lo resolvemos con la fórmula resolvente.
+
+9
+00:00:40.516 --> 00:00:44.125
+Y escribimos la función como el producto de todos los factores.
+
+10
+00:00:45.516 --> 00:00:50.576
+Vamos con este polinomio de grado cuatro. El término independiente es menos doce.
+
+11
+00:00:51.283 --> 00:00:53.989
+Probamos con un divisor de doce: menos cuatro.
+
+12
+00:00:54.683 --> 00:01:02.047
+Arriba ponemos los coeficientes: uno, tres, menos nueve, menos veintitrés, menos doce. Y a la izquierda, el menos cuatro.
+
+13
+00:01:02.750 --> 00:01:19.199
+Bajamos el uno. Uno por menos cuatro, menos cuatro, sumado a tres da menos uno. Menos uno por menos cuatro, cuatro, más menos nueve, menos cinco. Menos cinco por menos cuatro, veinte, más menos veintitrés, menos tres. Menos tres por menos cuatro, doce, más menos doce: cero.
+
+14
+00:01:19.883 --> 00:01:22.809
+¡El resto es cero! Entonces menos cuatro es raíz.
+
+15
+00:01:23.516 --> 00:01:32.138
+Y los números de abajo son los coeficientes del cociente, un grado menos: equis al cubo, menos equis al cuadrado, menos cinco equis, menos tres.
+
+16
+00:01:33.549 --> 00:01:38.140
+Ahora trabajamos con el cociente. Su término independiente es menos tres.
+
+17
+00:01:38.849 --> 00:01:40.449
+Probamos con menos uno.
+
+18
+00:01:41.149 --> 00:01:50.773
+Bajamos el uno. Por menos uno, menos uno, más menos uno, menos dos. Por menos uno, dos, más menos cinco, menos tres. Por menos uno, tres, más menos tres: cero.
+
+19
+00:01:51.483 --> 00:01:57.907
+Resto cero: menos uno es raíz. El cociente es de grado dos: equis al cuadrado, menos dos equis, menos tres.
+
+20
+00:01:58.616 --> 00:02:05.724
+Ese lo resolvemos con la resolvente: dos, más o menos raíz de cuatro más doce, sobre dos. Raíz de dieciséis, cuatro.
+
+21
+00:02:06.416 --> 00:02:10.345
+Las raíces son tres y menos uno. ¡Apareció de nuevo el menos uno!
+
+22
+00:02:11.750 --> 00:02:16.979
+Juntamos todo. Las raíces son menos cuatro, menos uno, que apareció dos veces, y tres.
+
+23
+00:02:17.683 --> 00:02:27.564
+La función factorizada queda: equis más cuatro, por equis más uno al cuadrado, por equis menos tres. Fijate que cada raíz cambia de signo al pasar al paréntesis.
+
+24
+00:02:28.250 --> 00:02:34.504
+Y ya sabemos cómo se comporta el gráfico: corta en menos cuatro, rebota en menos uno, y corta en tres.
+
+25
+00:02:35.916 --> 00:02:37.347
+¡Muy bien! Repasemos.
+
+26
+00:02:38.049 --> 00:02:48.065
+Probamos divisores del término independiente. Si el resto de Ruffini es cero, es raíz, y seguimos con el cociente. Cuando llegamos a grado dos, usamos la resolvente.
+
+27
+00:02:48.749 --> 00:02:53.297
+Ahora te toca a vos: en Aprendé y practicá tenés funciones para factorizar.
+
+28
+00:02:53.983 --> 00:02:58.360
+En el próximo video: el cuadro de signos y el gráfico completo. ¡Nos vemos!
+

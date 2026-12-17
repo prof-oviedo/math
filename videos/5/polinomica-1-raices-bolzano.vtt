@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.028
+¡Hola! En este video empezamos a analizar funciones polinómicas.
+
+2
+00:00:04.716 --> 00:00:11.312
+Vamos a ver qué nos dicen las raíces sobre el gráfico, y cómo el Teorema de Bolzano nos asegura que hay una raíz.
+
+3
+00:00:12.716 --> 00:00:17.115
+Un número es raíz de una función si, al reemplazarlo, la función da cero.
+
+4
+00:00:17.816 --> 00:00:24.088
+Cuando la función está factorizada, las raíces se ven enseguida: en este caso, menos dos, uno y cuatro.
+
+5
+00:00:24.783 --> 00:00:29.522
+Y el exponente de cada paréntesis es el orden, o multiplicidad, de esa raíz.
+
+6
+00:00:30.216 --> 00:00:36.961
+Si la multiplicidad es impar, uno, tres, cinco, el gráfico corta el eje equis: lo atraviesa y cambia de signo.
+
+7
+00:00:37.649 --> 00:00:42.752
+Si es par, dos, cuatro, el gráfico rebota en el eje: lo toca y vuelve, sin cruzarlo.
+
+8
+00:00:43.449 --> 00:00:50.771
+Acá: menos dos, orden uno, corta. Uno, orden dos, rebota. Y cuatro, orden tres, corta, pero se aplana un poco al cruzar.
+
+9
+00:00:51.483 --> 00:00:52.855
+Y así queda la curva.
+
+10
+00:00:54.249 --> 00:00:56.451
+El Teorema de Bolzano dice esto.
+
+11
+00:00:57.149 --> 00:01:06.049
+Si en los extremos de un intervalo la función tiene distinto signo, una vez positiva y otra negativa, entonces adentro hay seguro al menos una raíz.
+
+12
+00:01:06.749 --> 00:01:13.219
+Tiene sentido: si la curva está arriba del eje en un lado, y abajo en el otro, en algún lugar tiene que cruzarlo.
+
+13
+00:01:13.916 --> 00:01:20.490
+Lo bueno es que no hace falta resolver la ecuación: alcanza con calcular dos valores y comparar los signos.
+
+14
+00:01:21.183 --> 00:01:27.032
+Ojo: si los dos valores tienen el mismo signo, el teorema no dice nada. Puede haber raíces, o no.
+
+15
+00:01:28.416 --> 00:01:36.839
+Veamos un ejemplo: equis al cubo, menos tres equis al cuadrado, menos veintidós equis, más veinticuatro, en el intervalo de menos dos a tres.
+
+16
+00:01:37.549 --> 00:01:49.103
+Calculamos efe de menos dos: menos dos al cubo, menos ocho. Menos tres por cuatro, menos doce. Menos veintidós por menos dos, más cuarenta y cuatro. Más veinticuatro. Total: cuarenta y ocho.
+
+17
+00:01:49.816 --> 00:01:56.476
+Efe de tres: veintisiete, menos veintisiete, menos sesenta y seis, más veinticuatro. Menos cuarenta y dos.
+
+18
+00:01:57.183 --> 00:02:00.877
+Uno es positivo, y el otro negativo: tienen distinto signo.
+
+19
+00:02:01.583 --> 00:02:06.557
+Entonces el teorema garantiza que hay al menos una raíz entre menos dos y tres.
+
+20
+00:02:07.949 --> 00:02:09.380
+¡Muy bien! Repasemos.
+
+21
+00:02:10.083 --> 00:02:21.144
+Con multiplicidad impar, la curva corta el eje, y con multiplicidad par, rebota. Y si la función cambia de signo en un intervalo, el Teorema de Bolzano nos asegura que hay una raíz.
+
+22
+00:02:21.849 --> 00:02:26.333
+Ahora te toca a vos: en Aprendé y practicá tenés intervalos para analizar.
+
+23
+00:02:27.049 --> 00:02:31.341
+En el próximo video: cómo factorizar con la Regla de Ruffini. ¡Nos vemos!
+

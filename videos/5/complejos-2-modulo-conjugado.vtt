@@ -1,0 +1,70 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.060
+¡Hola! En este video vamos a calcular el módulo y el conjugado de un número complejo.
+
+2
+00:00:05.750 --> 00:00:09.721
+Vamos a trabajar con un mismo número de ejemplo: ocho más seis i.
+
+3
+00:00:11.116 --> 00:00:18.117
+El módulo de un complejo es la distancia del punto al origen. Se escribe con la letra griega rho, o entre barras.
+
+4
+00:00:18.816 --> 00:00:21.785
+Ubicamos ocho más seis i: el punto ocho, seis.
+
+5
+00:00:22.483 --> 00:00:33.665
+Si miramos el dibujo, se forma un triángulo rectángulo: los catetos son ocho y seis, y el módulo es la hipotenusa. Por Pitágoras, el módulo es la raíz de a al cuadrado más be al cuadrado.
+
+6
+00:00:34.350 --> 00:00:40.348
+Reemplazamos: raíz de ocho al cuadrado más seis al cuadrado. Sesenta y cuatro más treinta y seis.
+
+7
+00:00:41.050 --> 00:00:47.794
+Raíz de cien: diez. El punto está a diez unidades del origen. Por ser una distancia, el módulo siempre es positivo.
+
+8
+00:00:49.183 --> 00:00:53.112
+Ahora el conjugado. Se escribe con una rayita arriba: zeta barra.
+
+9
+00:00:53.816 --> 00:00:58.641
+Se obtiene cambiando el signo de la parte imaginaria. La parte real queda igual.
+
+10
+00:00:59.350 --> 00:01:02.681
+El conjugado de ocho más seis i es ocho menos seis i.
+
+11
+00:01:03.383 --> 00:01:10.405
+En el plano, zeta y su conjugado son simétricos respecto del eje real, como un espejo. Por eso tienen el mismo módulo.
+
+12
+00:01:11.116 --> 00:01:22.703
+Y algo muy útil: si multiplicamos un complejo por su conjugado, ocho más seis i por ocho menos seis i, es una diferencia de cuadrados. Sesenta y cuatro, menos treinta y seis i al cuadrado.
+
+13
+00:01:23.416 --> 00:01:33.377
+Como i al cuadrado es menos uno, queda sesenta y cuatro más treinta y seis: cien. Un número real, que es justo el módulo al cuadrado. Esto lo vamos a usar para dividir.
+
+14
+00:01:34.783 --> 00:01:36.213
+¡Muy bien! Repasemos.
+
+15
+00:01:36.916 --> 00:01:48.141
+El módulo es la distancia al origen, y se calcula con Pitágoras. El conjugado se obtiene cambiando el signo de la parte imaginaria. Y un complejo por su conjugado da siempre un número real.
+
+16
+00:01:48.850 --> 00:01:52.587
+Ahora te toca a vos: en Aprendé y practicá tenés ejercicios.
+
+17
+00:01:53.283 --> 00:01:56.124
+En el próximo video: la forma polar. ¡Nos vemos!
+

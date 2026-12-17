@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.474
+¡Hola! En este video empezamos con los números complejos.
+
+2
+00:00:04.183 --> 00:00:07.835
+Vamos a ver de dónde salen, cómo se escriben, y cómo se dibujan.
+
+3
+00:00:09.250 --> 00:00:11.067
+Empecemos con una pregunta.
+
+4
+00:00:11.783 --> 00:00:18.990
+¿Qué número, elevado al cuadrado, da menos uno? En los reales, ninguno: cualquier número al cuadrado da positivo, o cero.
+
+5
+00:00:19.683 --> 00:00:28.057
+Para poder resolverlo, se inventa un número nuevo: la unidad imaginaria, i, que es raíz de menos uno. Entonces, i al cuadrado es menos uno.
+
+6
+00:00:28.750 --> 00:00:34.626
+Con la i armamos los números complejos. Se escriben en forma binómica: zeta igual a más be i.
+
+7
+00:00:35.316 --> 00:00:36.845
+La a es la parte real.
+
+8
+00:00:37.549 --> 00:00:42.097
+Y la be es la parte imaginaria: el número que acompaña a la i, pero sin la i.
+
+9
+00:00:43.483 --> 00:00:46.367
+Los complejos se dibujan en el plano de Gauss.
+
+10
+00:00:47.083 --> 00:00:57.241
+El eje horizontal es el de la parte real, y el vertical, el de la parte imaginaria. El complejo a más be i es el punto a, be, o la flecha que va del origen hasta ese punto.
+
+11
+00:00:57.950 --> 00:01:03.500
+Zeta uno, cinco más cuatro i: cinco a la derecha, cuatro arriba. Queda en el primer cuadrante.
+
+12
+00:01:04.216 --> 00:01:09.382
+Zeta dos, menos tres más dos i: tres a la izquierda, dos arriba. Segundo cuadrante.
+
+13
+00:01:10.083 --> 00:01:14.716
+Zeta tres, menos cuatro menos cinco i: izquierda y abajo. Tercer cuadrante.
+
+14
+00:01:15.416 --> 00:01:19.622
+Y zeta cuatro, seis menos tres i: derecha y abajo. Cuarto cuadrante.
+
+15
+00:01:21.016 --> 00:01:23.452
+¿Y qué pasa si falta una de las dos partes?
+
+16
+00:01:24.149 --> 00:01:29.422
+Zeta igual a menos ocho: no tiene parte imaginaria, es cero. Queda sobre el eje real.
+
+17
+00:01:30.116 --> 00:01:35.581
+Zeta igual a cuatro i: la parte real es cero. Queda sobre el eje imaginario, cuatro arriba.
+
+18
+00:01:36.283 --> 00:01:39.977
+Y menos tres i, también sobre el eje imaginario, tres abajo.
+
+19
+00:01:40.683 --> 00:01:47.436
+Por eso decimos que todo número real es también un número complejo: es un complejo con parte imaginaria cero.
+
+20
+00:01:48.850 --> 00:01:50.280
+¡Muy bien! Repasemos.
+
+21
+00:01:50.983 --> 00:02:02.037
+La unidad imaginaria es raíz de menos uno, y su cuadrado es menos uno. Un complejo se escribe a más be i, con parte real a y parte imaginaria be, y se dibuja como el punto a, be.
+
+22
+00:02:02.750 --> 00:02:07.063
+Ahora te toca a vos: en Aprendé y practicá tenés complejos para ubicar.
+
+23
+00:02:07.750 --> 00:02:10.975
+En el próximo video: el módulo y el conjugado. ¡Nos vemos!
+
