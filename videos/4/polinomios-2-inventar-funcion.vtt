@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.375
+¡Hola! Hoy hacemos un ejercicio que aparece mucho: inventar una función que cumpla ciertas condiciones.
+
+2
+00:00:07.083 --> 00:00:10.329
+La buena noticia es que hay muchas respuestas correctas.
+
+3
+00:00:11.716 --> 00:00:13.377
+Las condiciones son estas.
+
+4
+00:00:14.083 --> 00:00:20.550
+Grado cinco. Exactamente tres raíces distintas. Y al menos una de multiplicidad impar mayor que uno.
+
+5
+00:00:21.250 --> 00:00:26.211
+Primero elegimos tres raíces. Las que queramos: por ejemplo, menos dos, uno y tres.
+
+6
+00:00:26.916 --> 00:00:36.627
+Ahora repartimos las multiplicidades, para que sumen cinco, que es el grado. Y una tiene que ser impar y mayor que uno: el tres. Tres, uno y uno: suman cinco.
+
+7
+00:00:37.316 --> 00:00:43.400
+Escribimos la función factorizada: equis más dos al cubo, por equis menos uno, por equis menos tres.
+
+8
+00:00:44.816 --> 00:00:55.209
+Y la graficamos con lo que ya sabemos. En menos dos, la multiplicidad es tres, impar: corta. Pero como es mayor que uno, la curva se aplana al pasar. En uno y en tres, corta.
+
+9
+00:00:55.916 --> 00:01:03.088
+El grado es cinco, impar, y el número de adelante es positivo: empieza abajo a la izquierda y termina arriba a la derecha.
+
+10
+00:01:03.783 --> 00:01:10.890
+Trazamos: viene de abajo, corta aplanándose en menos dos, sube, baja y corta en uno, y vuelve a subir cortando en tres.
+
+11
+00:01:11.583 --> 00:01:19.608
+Y recordá: hay muchas respuestas correctas. Con otras raíces, o repartiendo distinto, también vale si cumple todas las condiciones.
+
+12
+00:01:21.016 --> 00:01:22.447
+¡Muy bien! Repasemos.
+
+13
+00:01:23.150 --> 00:01:32.540
+Elegimos las raíces, repartimos las multiplicidades para que sumen el grado y cumplan las condiciones, escribimos la función factorizada, y la graficamos.
+
+14
+00:01:33.250 --> 00:01:39.056
+Ahora te toca a vos: en Aprendé y practicá tenés condiciones para inventar tus propias funciones.
+
+15
+00:01:39.750 --> 00:01:44.199
+¡Con esto terminamos los videos de cuarto año! Mucha suerte, vos podés.
+
