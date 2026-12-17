@@ -1,56 +1,123 @@
 // Materia pendiente: exámenes de ejemplo con su resolución (formato explicado en notes.js, "Materia pendiente").
 // Para sumar un examen: empezá con "# id | año | título | pdf sin respuestas (opcional)" (el id no se repite; año = 1, 2, 4 o 5).
 window.PEND=String.raw`
-# pe2a | 2 | Examen de ejemplo 1
-> Un examen como los que se toman para acreditar 2.º año. El examen real puede ser distinto: pueden cambiar los ejercicios y la cantidad.
-## Operaciones combinadas con números enteros
-T: Resolvé: \((-3)^2 - 4\cdot(-2) + \sqrt[3]{-27} : (-3)\)
+# k1 | 2 | Modelo 1 (2024) | pdf/2-anio-2024-modelo-1.pdf
+> Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
+## Números naturales (2 puntos)
+T: Resolver aplicando las propiedades de la potenciación: \((3^{12}\cdot 3^{5}) : (3^{4})^{4} + (5^{3})^{2} : 5^{4}\cdot 2 - \sqrt{7^{2} + 51} + 4^{0} =\)
 E:
-P: Separamos en términos (cortamos en cada + y − que no está dentro de un paréntesis): \((-3)^2\) ; \(-\,4\cdot(-2)\) ; \(+\sqrt[3]{-27} : (-3)\)
-P: Resolvemos potencias y raíces: \((-3)^2 = 9\) y \(\sqrt[3]{-27} = -3\)
-P: Resolvemos multiplicaciones y divisiones, con la regla de los signos: \(-4\cdot(-2) = +8\) y \((-3) : (-3) = +1\)
-P: Sumamos los resultados de cada término: \(9 + 8 + 1 = 18\)
+P: Separamos en términos: \((3^{12}\cdot 3^{5}) : (3^{4})^{4}\) ; \(+\,(5^{3})^{2} : 5^{4}\cdot 2\) ; \(-\sqrt{7^{2} + 51}\) ; \(+\,4^{0}\)
+P: Primer término. Producto de igual base (se suman los exponentes): \(3^{12}\cdot 3^{5} = 3^{17}\). Potencia de potencia (se multiplican): \((3^{4})^{4} = 3^{16}\). Cociente de igual base (se restan): \(3^{17} : 3^{16} = 3^{1} = 3\)
+P: Segundo término: \((5^{3})^{2} = 5^{6}\) ; \(5^{6} : 5^{4} = 5^{2} = 25\) ; \(25\cdot 2 = 50\)
+P: Tercer término. Primero resolvemos lo que está dentro de la raíz: \(\sqrt{7^{2} + 51} = \sqrt{49 + 51} = \sqrt{100} = 10\)
+P: Cuarto término. Todo número (distinto de 0) elevado a la 0 da 1: \(4^{0} = 1\)
+P: Juntamos los resultados: \(3 + 50 - 10 + 1 = 44\)
+A: \(44\)
+## Números enteros (2 puntos)
+T: Resolver aplicando las propiedades de la potenciación y de la radicación: \((-2)^{5}\cdot(-2)^{3} : (-2)^{6} - \sqrt[3]{-8}\cdot\sqrt[3]{-27} + \sqrt{\sqrt{256}} + [(-3)^{2}]^{3} : (-3)^{5} - 5\cdot(-2) =\)
+E:
+P: Igual base: \((-2)^{5}\cdot(-2)^{3} : (-2)^{6} = (-2)^{5 + 3 - 6} = (-2)^{2} = 4\) (exponente par: da positivo)
+P: \(\sqrt[3]{-8}\cdot\sqrt[3]{-27} = (-2)\cdot(-3) = 6\) (también se puede hacer \(\sqrt[3]{(-8)\cdot(-27)} = \sqrt[3]{216} = 6\)). Con el signo menos de adelante: \(-6\)
+P: Raíz de raíz (se multiplican los índices): \(\sqrt{\sqrt{256}} = \sqrt[4]{256} = 4\), porque \(4^{4} = 256\)
+P: Potencia de potencia: \([(-3)^{2}]^{3} = (-3)^{6}\) ; cociente de igual base: \((-3)^{6} : (-3)^{5} = (-3)^{1} = -3\)
+P: Regla de los signos: \(-5\cdot(-2) = +10\)
+P: Juntamos los resultados: \(4 - 6 + 4 - 3 + 10 = 9\)
+A: \(9\)
+## Ecuaciones en ℤ (2 puntos: 1 punto cada una)
+T: Resolver las siguientes ecuaciones y verificar:
+T: **a.** \((x - 4)^{2} - x^{2} = (-2)^{3}\)
+T: **b.** \(-3\cdot(2x - 5) + 4 = 2\cdot(x + 4) - 3\cdot(x - 7)\)
+E: a. \((x - 4)^{2} - x^{2} = (-2)^{3}\)
+P: Desarrollamos el cuadrado de binomio: \((x - 4)^{2} = x^{2} - 8x + 16\). Además \((-2)^{3} = -8\)
+P: \(x^{2} - 8x + 16 - x^{2} = -8 \Rightarrow -8x + 16 = -8\)
+P: \(-8x = -8 - 16 \Rightarrow -8x = -24 \Rightarrow x = -24 : (-8) = 3\)
+P: Verificamos: \((3 - 4)^{2} - 3^{2} = 1 - 9 = -8\) y \((-2)^{3} = -8\) ✓
+A: \(x = 3\)
+E: b. \(-3\cdot(2x - 5) + 4 = 2\cdot(x + 4) - 3\cdot(x - 7)\)
+P: Aplicamos la propiedad distributiva en ambos miembros: \(-6x + 15 + 4 = 2x + 8 - 3x + 21\)
+P: Agrupamos: \(-6x + 19 = -x + 29\)
+P: \(-6x + x = 29 - 19 \Rightarrow -5x = 10 \Rightarrow x = 10 : (-5) = -2\)
+P: Verificamos: \(-3\cdot(-4 - 5) + 4 = -3\cdot(-9) + 4 = 31\) y \(2\cdot(-2 + 4) - 3\cdot(-2 - 7) = 4 + 27 = 31\) ✓
+A: \(x = -2\)
+## Números racionales (2 puntos)
+T: Resolver aplicando propiedades (expresar el resultado como fracción irreducible): \(\left[0,5 + \left(\frac{2}{3}\right)^{2}\right] : \frac{17}{9} - \sqrt{\frac{16}{25}}\cdot\frac{5}{8} + \left(\frac{3}{4}\right)^{5}\cdot\left(\frac{3}{4}\right)^{-3} : \left(\frac{3}{4}\right)^{4} =\)
+E:
+P: Pasamos el decimal a fracción: \(0,5 = \frac{5}{10} = \frac{1}{2}\)
+P: Dentro del corchete: \(\left(\frac{2}{3}\right)^{2} = \frac{4}{9}\) ; \(\frac{1}{2} + \frac{4}{9} = \frac{9}{18} + \frac{8}{18} = \frac{17}{18}\)
+P: Dividimos (multiplicamos por la fracción inversa): \(\frac{17}{18} : \frac{17}{9} = \frac{17}{18}\cdot\frac{9}{17} = \frac{9}{18} = \frac{1}{2}\)
+P: \(\sqrt{\frac{16}{25}} = \frac{4}{5}\) ; \(\frac{4}{5}\cdot\frac{5}{8} = \frac{20}{40} = \frac{1}{2}\)
+P: Igual base, sumamos y restamos los exponentes: \(\left(\frac{3}{4}\right)^{5 + (-3) - 4} = \left(\frac{3}{4}\right)^{-2}\)
+P: Exponente negativo: invertimos la base y el exponente pasa a positivo: \(\left(\frac{4}{3}\right)^{2} = \frac{16}{9}\)
+P: Juntamos los resultados: \(\frac{1}{2} - \frac{1}{2} + \frac{16}{9} = \frac{16}{9}\)
+A: \(\frac{16}{9}\)
+## Ecuaciones en ℚ (2 puntos)
+T: Resolver la siguiente ecuación y verificar: \(\frac{2}{3}x - 0,5 = (-0,5)^{2} + \sqrt{\frac{9}{16}}\)
+E:
+P: Pasamos los decimales a fracción: \(0,5 = \frac{1}{2}\) y \((-0,5)^{2} = \left(-\frac{1}{2}\right)^{2} = \frac{1}{4}\)
+P: \(\sqrt{\frac{9}{16}} = \frac{3}{4}\). Segundo miembro: \(\frac{1}{4} + \frac{3}{4} = 1\)
+P: \(\frac{2}{3}x - \frac{1}{2} = 1 \Rightarrow \frac{2}{3}x = 1 + \frac{1}{2} = \frac{3}{2}\)
+P: \(x = \frac{3}{2} : \frac{2}{3} = \frac{3}{2}\cdot\frac{3}{2} = \frac{9}{4}\)
+P: Verificamos: \(\frac{2}{3}\cdot\frac{9}{4} - \frac{1}{2} = \frac{3}{2} - \frac{1}{2} = 1\) ✓
+A: \(x = \frac{9}{4}\)
+
+# k2 | 2 | Modelo 2 (2024) | pdf/2-anio-2024-modelo-2.pdf
+> Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
+## Números naturales (2 puntos)
+T: Resolver aplicando las propiedades de la potenciación: \((2^{9}\cdot 2^{6}) : (2^{3})^{4} + (4^{2})^{3} : 4^{4}\cdot 3 - \sqrt{8^{2} + 36} + 9^{0} =\)
+E:
+P: Separamos en términos: \((2^{9}\cdot 2^{6}) : (2^{3})^{4}\) ; \(+\,(4^{2})^{3} : 4^{4}\cdot 3\) ; \(-\sqrt{8^{2} + 36}\) ; \(+\,9^{0}\)
+P: Primer término. Producto de igual base (se suman los exponentes): \(2^{9}\cdot 2^{6} = 2^{15}\). Potencia de potencia (se multiplican): \((2^{3})^{4} = 2^{12}\). Cociente de igual base (se restan): \(2^{15} : 2^{12} = 2^{3} = 8\)
+P: Segundo término: \((4^{2})^{3} = 4^{6}\) ; \(4^{6} : 4^{4} = 4^{2} = 16\) ; \(16\cdot 3 = 48\)
+P: Tercer término. Primero resolvemos lo que está dentro de la raíz: \(\sqrt{8^{2} + 36} = \sqrt{64 + 36} = \sqrt{100} = 10\)
+P: Cuarto término. Todo número (distinto de 0) elevado a la 0 da 1: \(9^{0} = 1\)
+P: Juntamos los resultados: \(8 + 48 - 10 + 1 = 47\)
+A: \(47\)
+## Números enteros (2 puntos)
+T: Resolver aplicando las propiedades de la potenciación y de la radicación: \((-3)^{4}\cdot(-3)^{3} : (-3)^{5} - \sqrt[3]{-4}\cdot\sqrt[3]{-16} + \sqrt{\sqrt{81}} + [(-2)^{3}]^{2} : (-2)^{5} - 4\cdot(-3) =\)
+E:
+P: Igual base: \((-3)^{4}\cdot(-3)^{3} : (-3)^{5} = (-3)^{4 + 3 - 5} = (-3)^{2} = 9\) (exponente par: da positivo)
+P: Estas raíces no son exactas por separado, así que las juntamos en una sola (mismo índice): \(\sqrt[3]{-4}\cdot\sqrt[3]{-16} = \sqrt[3]{(-4)\cdot(-16)} = \sqrt[3]{64} = 4\). Con el signo menos de adelante: \(-4\)
+P: Raíz de raíz (se multiplican los índices): \(\sqrt{\sqrt{81}} = \sqrt[4]{81} = 3\), porque \(3^{4} = 81\)
+P: Potencia de potencia: \([(-2)^{3}]^{2} = (-2)^{6}\) ; cociente de igual base: \((-2)^{6} : (-2)^{5} = (-2)^{1} = -2\)
+P: Regla de los signos: \(-4\cdot(-3) = +12\)
+P: Juntamos los resultados: \(9 - 4 + 3 - 2 + 12 = 18\)
 A: \(18\)
-## Ecuación con números enteros
-T: Resolvé la ecuación: \(3\cdot(x - 4) + 5 = 2x - 1\)
+## Ecuaciones en ℤ (2 puntos: 1 punto cada una)
+T: Resolver las siguientes ecuaciones y verificar:
+T: **a.** \((x + 5)^{2} - x^{2} = -3\cdot 5\)
+T: **b.** \(4\cdot(3x - 2) - 5 = -2\cdot(x - 6) + 3\cdot(x - 1)\)
+E: a. \((x + 5)^{2} - x^{2} = -3\cdot 5\)
+P: Desarrollamos el cuadrado de binomio: \((x + 5)^{2} = x^{2} + 10x + 25\). Además \(-3\cdot 5 = -15\)
+P: \(x^{2} + 10x + 25 - x^{2} = -15 \Rightarrow 10x + 25 = -15\)
+P: \(10x = -15 - 25 \Rightarrow 10x = -40 \Rightarrow x = -40 : 10 = -4\)
+P: Verificamos: \((-4 + 5)^{2} - (-4)^{2} = 1 - 16 = -15\) y \(-3\cdot 5 = -15\) ✓
+A: \(x = -4\)
+E: b. \(4\cdot(3x - 2) - 5 = -2\cdot(x - 6) + 3\cdot(x - 1)\)
+P: Aplicamos la propiedad distributiva en ambos miembros: \(12x - 8 - 5 = -2x + 12 + 3x - 3\)
+P: Agrupamos: \(12x - 13 = x + 9\)
+P: \(12x - x = 9 + 13 \Rightarrow 11x = 22 \Rightarrow x = 22 : 11 = 2\)
+P: Verificamos: \(4\cdot(6 - 2) - 5 = 16 - 5 = 11\) y \(-2\cdot(2 - 6) + 3\cdot(2 - 1) = 8 + 3 = 11\) ✓
+A: \(x = 2\)
+## Números racionales (2 puntos)
+T: Resolver aplicando propiedades (expresar el resultado como fracción irreducible): \(\left[0,2 + \left(\frac{1}{2}\right)^{2}\right] : \frac{9}{10} - \sqrt{\frac{9}{49}}\cdot\frac{7}{6} + \left(\frac{2}{5}\right)^{4}\cdot\left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^{5} =\)
 E:
-P: Aplicamos la propiedad distributiva: \(3x - 12 + 5 = 2x - 1\)
-P: Juntamos los números del primer miembro: \(3x - 7 = 2x - 1\)
-P: Pasamos las \(x\) a un miembro y los números al otro: \(3x - 2x = -1 + 7\)
-P: Resolvemos: \(x = 6\)
-P: Verificamos: \(3\cdot(6 - 4) + 5 = 11\) y \(2\cdot 6 - 1 = 11\). Da lo mismo en los dos miembros.
-A: \(x = 6\)
-## Ecuación con potencia
-T: Resolvé la ecuación: \(2x^2 - 5 = 45\)
+P: Pasamos el decimal a fracción: \(0,2 = \frac{2}{10} = \frac{1}{5}\)
+P: Dentro del corchete: \(\left(\frac{1}{2}\right)^{2} = \frac{1}{4}\) ; \(\frac{1}{5} + \frac{1}{4} = \frac{4}{20} + \frac{5}{20} = \frac{9}{20}\)
+P: Dividimos (multiplicamos por la fracción inversa): \(\frac{9}{20} : \frac{9}{10} = \frac{9}{20}\cdot\frac{10}{9} = \frac{10}{20} = \frac{1}{2}\)
+P: \(\sqrt{\frac{9}{49}} = \frac{3}{7}\) ; \(\frac{3}{7}\cdot\frac{7}{6} = \frac{21}{42} = \frac{1}{2}\)
+P: Igual base, sumamos y restamos los exponentes: \(\left(\frac{2}{5}\right)^{4 + (-1) - 5} = \left(\frac{2}{5}\right)^{-2}\)
+P: Exponente negativo: invertimos la base y el exponente pasa a positivo: \(\left(\frac{5}{2}\right)^{2} = \frac{25}{4}\)
+P: Juntamos los resultados: \(\frac{1}{2} - \frac{1}{2} + \frac{25}{4} = \frac{25}{4}\)
+A: \(\frac{25}{4}\)
+## Ecuaciones en ℚ (2 puntos)
+T: Resolver la siguiente ecuación y verificar: \(\frac{3}{4}x - 0,25 = (-0,5)^{2} + \sqrt{\frac{4}{25}}\)
 E:
-P: Despejamos: \(2x^2 = 45 + 5 = 50\)
-P: \(x^2 = 50 : 2 = 25\)
-P: Sacamos raíz cuadrada. Como el exponente es par, hay dos soluciones: \(x = 5\) o \(x = -5\)
-A: \(x = 5\) o \(x = -5\)
-## Operaciones combinadas con números racionales
-T: Resolvé, pasando primero el número decimal a fracción: \(0,\overset{\frown}{3} + \frac{5}{6} : \frac{5}{4} - \left(\frac{1}{2}\right)^2\)
-E:
-P: Pasamos el decimal a fracción: \(0,\overset{\frown}{3} = \frac{3}{9} = \frac{1}{3}\)
-P: Resolvemos la potencia: \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\)
-P: Resolvemos la división (multiplicamos por la fracción inversa): \(\frac{5}{6} : \frac{5}{4} = \frac{5}{6}\cdot\frac{4}{5} = \frac{4}{6} = \frac{2}{3}\)
-P: Sumamos y restamos: \(\frac{1}{3} + \frac{2}{3} - \frac{1}{4} = 1 - \frac{1}{4} = \frac{3}{4}\)
-A: \(\frac{3}{4}\)
-## Problema con ecuación
-T: La suma de un número y su doble, disminuida en 7, es igual a 20. ¿Cuál es el número?
-E:
-P: Llamamos \(x\) al número. Su doble es \(2x\).
-P: Planteamos la ecuación: \(x + 2x - 7 = 20\)
-P: Resolvemos: \(3x = 27\), entonces \(x = 9\)
-P: Verificamos: \(9 + 18 - 7 = 20\)
-A: El número es 9.
-## Teorema de Pitágoras
-T: Los catetos de un triángulo rectángulo miden 9 cm y 12 cm. Calculá la medida de la hipotenusa.
-T: {tri:9,12,x}
-E:
-P: Por el teorema de Pitágoras: \(x^2 = 9^2 + 12^2\)
-P: \(x^2 = 81 + 144 = 225\)
-P: \(x = \sqrt{225} = 15\)
-A: La hipotenusa mide 15 cm.
+P: Pasamos los decimales a fracción: \(0,25 = \frac{25}{100} = \frac{1}{4}\) y \((-0,5)^{2} = \left(-\frac{1}{2}\right)^{2} = \frac{1}{4}\)
+P: \(\sqrt{\frac{4}{25}} = \frac{2}{5}\). Segundo miembro: \(\frac{1}{4} + \frac{2}{5} = \frac{5}{20} + \frac{8}{20} = \frac{13}{20}\)
+P: \(\frac{3}{4}x - \frac{1}{4} = \frac{13}{20} \Rightarrow \frac{3}{4}x = \frac{13}{20} + \frac{5}{20} = \frac{18}{20} = \frac{9}{10}\)
+P: \(x = \frac{9}{10} : \frac{3}{4} = \frac{9}{10}\cdot\frac{4}{3} = \frac{36}{30} = \frac{6}{5}\)
+P: Verificamos: \(\frac{3}{4}\cdot\frac{6}{5} - \frac{1}{4} = \frac{18}{20} - \frac{5}{20} = \frac{13}{20}\) ✓
+A: \(x = \frac{6}{5}\)
 
 # r1 | 4 | Modelo 1 (2024) | pdf/4-anio-2024-modelo-1.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
