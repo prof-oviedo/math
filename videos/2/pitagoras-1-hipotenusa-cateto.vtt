@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.098
+¡Hola! Hoy vamos a conocer uno de los teoremas más famosos de la Matemática: el teorema de Pitágoras.
+
+2
+00:00:06.783 --> 00:00:11.437
+Vamos a ver qué dice, cómo calcular la hipotenusa, y cómo calcular un cateto.
+
+3
+00:00:12.849 --> 00:00:17.092
+Pitágoras funciona solo en un tipo de triángulo: el triángulo rectángulo.
+
+4
+00:00:17.783 --> 00:00:22.459
+Es el que tiene un ángulo recto, de noventa grados. Se marca con un cuadradito.
+
+5
+00:00:23.149 --> 00:00:26.865
+Los dos lados que forman ese ángulo recto se llaman catetos.
+
+6
+00:00:27.549 --> 00:00:33.143
+Y el lado que queda enfrente del ángulo recto se llama hipotenusa. Es siempre el lado más largo.
+
+7
+00:00:34.549 --> 00:00:36.094
+Y ahora sí, el teorema.
+
+8
+00:00:36.783 --> 00:00:42.909
+En todo triángulo rectángulo, la hipotenusa al cuadrado es igual a la suma de los catetos al cuadrado.
+
+9
+00:00:43.616 --> 00:00:48.804
+Entonces, para calcular la hipotenusa: elevamos los catetos al cuadrado, los sumamos,
+
+10
+00:00:49.516 --> 00:00:52.421
+y a ese resultado le sacamos la raíz cuadrada.
+
+11
+00:00:53.816 --> 00:01:00.753
+Vamos con un ejemplo. Un triángulo rectángulo tiene catetos de cinco y doce centímetros. ¿Cuánto mide la hipotenusa?
+
+12
+00:01:01.449 --> 00:01:05.613
+Equis al cuadrado es igual a cinco al cuadrado más doce al cuadrado.
+
+13
+00:01:06.316 --> 00:01:11.077
+Cinco al cuadrado, veinticinco. Doce al cuadrado, ciento cuarenta y cuatro.
+
+14
+00:01:11.783 --> 00:01:13.772
+Sumamos: ciento sesenta y nueve.
+
+15
+00:01:14.483 --> 00:01:18.604
+Y sacamos la raíz cuadrada: raíz de ciento sesenta y nueve, trece.
+
+16
+00:01:19.316 --> 00:01:25.592
+La hipotenusa mide trece centímetros. Y fijate: es más larga que los dos catetos, como tiene que ser.
+
+17
+00:01:26.983 --> 00:01:29.952
+Ahora, ¿qué pasa si lo que no conocemos es un cateto?
+
+18
+00:01:30.650 --> 00:01:39.123
+Hacemos casi lo mismo, pero en vez de sumar, restamos: la hipotenusa al cuadrado, menos el cateto que conocemos al cuadrado. Y después, raíz.
+
+19
+00:01:39.816 --> 00:01:47.201
+Un triángulo rectángulo tiene un cateto de nueve centímetros, y la hipotenusa mide cuarenta y uno. ¿Cuánto mide el otro cateto?
+
+20
+00:01:47.916 --> 00:01:55.344
+Equis al cuadrado es cuarenta y uno al cuadrado, menos nueve al cuadrado. Siempre la hipotenusa primero, porque es la más larga.
+
+21
+00:01:56.050 --> 00:02:01.805
+Cuarenta y uno al cuadrado, mil seiscientos ochenta y uno. Nueve al cuadrado, ochenta y uno.
+
+22
+00:02:02.516 --> 00:02:04.206
+Restamos: mil seiscientos.
+
+23
+00:02:04.916 --> 00:02:10.210
+Raíz cuadrada de mil seiscientos: cuarenta. El otro cateto mide cuarenta centímetros.
+
+24
+00:02:11.616 --> 00:02:13.047
+¡Muy bien! Repasemos.
+
+25
+00:02:13.750 --> 00:02:26.176
+Pitágoras vale en los triángulos rectángulos. Para la hipotenusa, sumamos los catetos al cuadrado y sacamos raíz. Para un cateto, restamos: hipotenusa al cuadrado menos el otro cateto al cuadrado, y raíz.
+
+26
+00:02:26.883 --> 00:02:31.367
+Ahora te toca a vos: en Aprendé y practicá tenés triángulos para resolver.
+
+27
+00:02:32.083 --> 00:02:36.588
+En el próximo video usamos Pitágoras en problemas de la vida real. ¡Nos vemos!
+
