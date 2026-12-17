@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.223
+¡Hola! Hoy vamos a ver cómo las raíces de un polinomio nos dicen la forma de su gráfico.
+
+2
+00:00:05.916 --> 00:00:10.491
+Con la fórmula factorizada vas a poder graficar sin hacer una tabla enorme.
+
+3
+00:00:11.883 --> 00:00:15.001
+Mirá esta función, escrita en forma factorizada.
+
+4
+00:00:15.716 --> 00:00:25.661
+Equis más tres, por equis menos uno al cuadrado, por equis menos cuatro. Las raíces son menos tres, uno y cuatro. Y el exponente de cada paréntesis es su multiplicidad.
+
+5
+00:00:26.350 --> 00:00:32.945
+Si la multiplicidad es impar, uno, tres, cinco, la curva corta el eje equis: lo atraviesa, y cambia de signo.
+
+6
+00:00:33.649 --> 00:00:39.946
+Si la multiplicidad es par, dos, cuatro, la curva toca el eje y vuelve para el mismo lado, sin atravesarlo.
+
+7
+00:00:40.649 --> 00:00:47.331
+Acá: menos tres tiene multiplicidad uno, corta. Uno tiene multiplicidad dos, toca. Y cuatro tiene uno, corta.
+
+8
+00:00:48.016 --> 00:00:52.350
+Y así queda la curva: corta en menos tres, toca en uno, y corta en cuatro.
+
+9
+00:00:53.750 --> 00:00:59.556
+Lo otro que necesitamos saber es qué pasa en los extremos: bien a la izquierda y bien a la derecha.
+
+10
+00:01:00.250 --> 00:01:07.123
+Eso lo deciden dos cosas: el grado, que es la suma de todas las multiplicidades, y el signo del número de adelante.
+
+11
+00:01:07.816 --> 00:01:13.366
+Si el grado es par y el número es positivo, los dos extremos van hacia arriba, como una parábola.
+
+12
+00:01:14.083 --> 00:01:20.273
+Si el grado es impar y el número es positivo, empieza abajo a la izquierda, y termina arriba a la derecha.
+
+13
+00:01:20.983 --> 00:01:24.400
+Y si el número de adelante es negativo, se da todo vuelta.
+
+14
+00:01:25.816 --> 00:01:27.911
+Ahora juntamos todo para graficar.
+
+15
+00:01:28.616 --> 00:01:36.712
+Primero, las raíces: menos tres, multiplicidad uno, corta. Uno, multiplicidad uno, corta. Y cuatro, multiplicidad dos, toca.
+
+16
+00:01:37.416 --> 00:01:45.164
+Segundo, el grado: uno más uno más dos, cuatro. Es par, y el número de adelante es uno, positivo. Los dos extremos van hacia arriba.
+
+17
+00:01:45.849 --> 00:01:54.599
+Tercero, la ordenada al origen: reemplazamos equis por cero. Tres, por menos uno, por menos cuatro al cuadrado, dieciséis. Menos cuarenta y ocho.
+
+18
+00:01:55.283 --> 00:02:05.654
+Y trazamos de izquierda a derecha: viene de arriba, corta en menos tres, baja hasta pasar por menos cuarenta y ocho, sube y corta en uno, baja, toca en cuatro, y vuelve a subir.
+
+19
+00:02:07.049 --> 00:02:08.480
+¡Muy bien! Repasemos.
+
+20
+00:02:09.183 --> 00:02:20.607
+Con multiplicidad impar la curva corta el eje, y con multiplicidad par, toca. El grado y el signo nos dicen qué pasa en los extremos. Y la ordenada al origen nos ayuda a ubicar la curva.
+
+21
+00:02:21.316 --> 00:02:25.715
+Ahora te toca a vos: en Aprendé y practicá tenés funciones para graficar.
+
+22
+00:02:26.416 --> 00:02:31.305
+En el próximo video: cómo inventar una función que cumpla condiciones. ¡Nos vemos!
+
