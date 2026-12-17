@@ -1,0 +1,162 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.291
+¡Hola! ¿Listos para otro tema? Hoy vamos con dos siglas que aparecen siempre: el de ce eme y el eme ce eme.
+
+2
+00:00:06.983 --> 00:00:14.688
+O sea, el Divisor Común Mayor y el Múltiplo Común Menor. Parecen difíciles, pero con un buen método salen solitos. ¡Vamos!
+
+3
+00:00:16.083 --> 00:00:21.311
+Para los dos, el primer paso es el mismo: descomponer cada número en sus factores primos.
+
+4
+00:00:22.016 --> 00:00:29.572
+Los números primos son los que solo se pueden dividir por uno y por sí mismos: dos, tres, cinco, siete, once, trece, y así.
+
+5
+00:00:30.283 --> 00:00:37.476
+Hagamos el dieciocho. Lo ponemos a la izquierda de una rayita. Dieciocho es par, así que lo dividimos por dos: nos da nueve.
+
+6
+00:00:38.183 --> 00:00:44.394
+Nueve no es par, pero sus cifras suman nueve, así que es divisible por tres. Nueve dividido tres, tres.
+
+7
+00:00:45.083 --> 00:00:46.724
+Tres dividido tres, uno.
+
+8
+00:00:47.416 --> 00:00:49.554
+Cuando llegamos a uno, terminamos.
+
+9
+00:00:50.250 --> 00:00:57.357
+Ahora miramos la columna de la derecha: un dos y dos tres. Entonces, dieciocho es igual a dos, por tres al cuadrado.
+
+10
+00:00:58.750 --> 00:01:01.036
+Hacemos lo mismo con el veinticuatro.
+
+11
+00:01:01.750 --> 00:01:08.516
+Veinticuatro es par: dividido dos, doce. Doce también es par: dividido dos, seis. Y seis, dividido dos, tres.
+
+12
+00:01:09.216 --> 00:01:11.206
+Tres dividido tres, uno. ¡Listo!
+
+13
+00:01:11.916 --> 00:01:17.551
+Tenemos tres veces el dos, y una vez el tres. Veinticuatro es igual a dos al cubo, por tres.
+
+14
+00:01:18.250 --> 00:01:22.584
+Ya tenemos los dos números descompuestos. Ahora sí, vamos a calcular.
+
+15
+00:01:23.983 --> 00:01:27.080
+Arrancamos por el de ce eme, el Divisor Común Mayor.
+
+16
+00:01:27.783 --> 00:01:34.058
+La regla es: tomamos los factores comunes, o sea, los que aparecen en los dos números, con el menor exponente.
+
+17
+00:01:34.750 --> 00:01:40.812
+Miremos las dos descomposiciones. ¿Qué factores aparecen en las dos? El dos y el tres. Los dos son comunes.
+
+18
+00:01:41.516 --> 00:01:47.898
+Del dos: en el dieciocho está a la uno, y en el veinticuatro, al cubo. El menor es dos a la uno, o sea, dos.
+
+19
+00:01:48.583 --> 00:01:53.962
+Del tres: en el dieciocho está al cuadrado, y en el veinticuatro, a la uno. El menor es tres.
+
+20
+00:01:54.649 --> 00:01:59.773
+Multiplicamos: dos por tres, seis. El de ce eme entre dieciocho y veinticuatro es seis.
+
+21
+00:02:00.483 --> 00:02:09.724
+Y si queremos estar seguros, comprobamos: dieciocho dividido seis, tres. Y veinticuatro dividido seis, cuatro. Las dos divisiones son exactas. ¡Perfecto!
+
+22
+00:02:11.116 --> 00:02:13.936
+Ahora, el eme ce eme: el Múltiplo Común Menor.
+
+23
+00:02:14.649 --> 00:02:20.776
+Acá la regla cambia: tomamos todos los factores, los comunes y los no comunes, con el mayor exponente.
+
+24
+00:02:21.483 --> 00:02:23.940
+Volvemos a mirar las descomposiciones.
+
+25
+00:02:24.649 --> 00:02:32.247
+Del dos, el mayor exponente lo tiene el veinticuatro: dos al cubo. Y del tres, el mayor lo tiene el dieciocho: tres al cuadrado.
+
+26
+00:02:32.949 --> 00:02:40.846
+Multiplicamos: dos al cubo es ocho, tres al cuadrado es nueve, y ocho por nueve, setenta y dos. El eme ce eme es setenta y dos.
+
+27
+00:02:41.549 --> 00:02:49.148
+Comprobamos: setenta y dos dividido dieciocho, cuatro. Y setenta y dos dividido veinticuatro, tres. ¡Es múltiplo de los dos!
+
+28
+00:02:50.549 --> 00:02:52.772
+Un cuadrito para que no se te mezcle.
+
+29
+00:02:53.483 --> 00:02:57.134
+De ce eme: solo los factores comunes, con el menor exponente.
+
+30
+00:02:57.849 --> 00:03:01.096
+Eme ce eme: todos los factores, con el mayor exponente.
+
+31
+00:03:01.783 --> 00:03:12.090
+Y una pista para controlar: el de ce eme siempre da más chico que los números, porque los divide. Y el eme ce eme da más grande, porque es múltiplo de ellos. Si te da al revés, ¡revisá!
+
+32
+00:03:13.483 --> 00:03:19.908
+Y si son tres números, se hace exactamente igual. Probemos con veinticuatro, treinta y seis y sesenta.
+
+33
+00:03:20.616 --> 00:03:27.041
+Descomponemos cada uno con su rayita. Pausá el video si querés hacerlo vos primero, y después comparás.
+
+34
+00:03:27.749 --> 00:03:36.798
+Nos queda: veinticuatro, dos al cubo por tres. Treinta y seis, dos al cuadrado por tres al cuadrado. Y sesenta, dos al cuadrado, por tres, por cinco.
+
+35
+00:03:37.483 --> 00:03:48.377
+Para el de ce eme, los comunes a los tres son el dos y el tres. El cinco solo está en el sesenta, así que no va. Con el menor exponente: dos al cuadrado por tres, cuatro por tres, doce.
+
+36
+00:03:49.083 --> 00:03:58.335
+Para el eme ce eme, todos los factores con el mayor exponente: dos al cubo, tres al cuadrado, y cinco. Ocho por nueve por cinco... trescientos sesenta.
+
+37
+00:03:59.749 --> 00:04:01.180
+¡Muy bien! Repasemos.
+
+38
+00:04:01.883 --> 00:04:10.661
+Primero, descomponemos en factores primos. Para el de ce eme, los comunes con el menor exponente. Para el eme ce eme, todos, con el mayor exponente.
+
+39
+00:04:11.349 --> 00:04:16.452
+Ahora te toca a vos: en Aprendé y practicá tenés más ejercicios con sus soluciones.
+
+40
+00:04:17.149 --> 00:04:22.486
+Y en el próximo video vamos a usar todo esto para resolver problemas. ¡No te lo pierdas!
+
