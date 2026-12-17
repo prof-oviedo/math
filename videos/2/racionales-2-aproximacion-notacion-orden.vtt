@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:02.429
+¡Hola! Seguimos con números racionales.
+
+2
+00:00:03.116 --> 00:00:10.416
+Hoy vamos a ver tres cosas: cómo aproximar un decimal, qué es la notación científica, y cómo ordenar números racionales.
+
+3
+00:00:11.816 --> 00:00:17.495
+Muchas veces un decimal tiene infinitas cifras, y necesitamos aproximarlo. Hay dos formas.
+
+4
+00:00:18.183 --> 00:00:23.647
+Truncar es cortar el número en un lugar, sin cambiar ninguna cifra. Como pasarle una tijera.
+
+5
+00:00:24.350 --> 00:00:33.014
+Redondear es mirar la cifra que viene después del corte. Si es cinco o más, la última cifra que queda sube uno. Si es menos de cinco, queda igual.
+
+6
+00:00:33.716 --> 00:00:37.784
+Por ejemplo: siete novenos es cero coma siete siete siete, periódico.
+
+7
+00:00:38.483 --> 00:00:43.883
+Truncamiento a los décimos: cortamos después de la primera cifra decimal. Cero coma siete.
+
+8
+00:00:44.583 --> 00:00:55.658
+Redondeo a los centésimos: nos quedamos con dos cifras, y miramos la tercera. Es un siete, que es cinco o más. Entonces el segundo siete sube a ocho: cero coma setenta y ocho.
+
+9
+00:00:57.050 --> 00:01:03.603
+Ahora, la notación científica. Sirve para escribir números muy grandes o muy chiquitos de forma cortita.
+
+10
+00:01:04.316 --> 00:01:07.755
+Se escribe un número entre uno y diez, por una potencia de diez.
+
+11
+00:01:08.450 --> 00:01:17.378
+Cuatrocientos cincuenta mil: corremos la coma hasta que quede cuatro coma cinco. La corrimos cinco lugares a la izquierda, así que va por diez a la quinta.
+
+12
+00:01:18.083 --> 00:01:27.110
+Cero coma cero cero cero dos: corremos la coma hasta el dos. Son cuatro lugares a la derecha, así que el exponente es negativo: diez a la menos cuatro.
+
+13
+00:01:27.816 --> 00:01:34.476
+Del mismo modo: cero coma cero cero tres es tres por diez a la menos tres. Y tres mil, tres por diez a la tres.
+
+14
+00:01:35.883 --> 00:01:39.215
+Y con notación científica se hacen cuentas muy fácil.
+
+15
+00:01:39.916 --> 00:01:46.465
+Cuatrocientos cincuenta mil por cero coma cero cero cero dos, dividido cero coma cero cero tres por tres mil.
+
+16
+00:01:47.150 --> 00:01:50.624
+Pasamos cada número a notación científica, como recién.
+
+17
+00:01:51.316 --> 00:02:05.357
+Arriba: cuatro coma cinco por dos, nueve. Y diez a la quinta por diez a la menos cuatro: sumamos los exponentes, cinco menos cuatro, uno. Abajo: tres por tres, nueve. Y diez a la menos tres por diez a la tres: menos tres más tres, cero.
+
+18
+00:02:06.050 --> 00:02:11.707
+Acordate: al multiplicar potencias de diez, los exponentes se suman. Al dividir, se restan.
+
+19
+00:02:12.416 --> 00:02:20.718
+Nueve dividido nueve, uno. Y diez a la uno dividido diez a la cero: uno menos cero, uno. Resultado: uno por diez a la uno. O sea, diez.
+
+20
+00:02:22.116 --> 00:02:26.214
+Por último, ordenar. Nos dan estos números para ordenar de menor a mayor.
+
+21
+00:02:26.916 --> 00:02:38.653
+El truco es pasar todos a la misma forma, por ejemplo a decimal. Un medio, cero coma cinco. Menos tres cuartos, menos cero coma setenta y cinco. Cinco octavos, cero coma seiscientos veinticinco.
+
+22
+00:02:39.350 --> 00:02:51.577
+Y cuidado con los negativos: es menor el que está más lejos del cero. Menos dos es menor que menos cero coma setenta y cinco. Pensalo como deuda: deber dos es peor que deber setenta y cinco centavos.
+
+23
+00:02:52.283 --> 00:02:58.729
+Entonces: menos dos, menos tres cuartos, menos cero coma seis, cero coma tres, un medio, cinco octavos, y uno.
+
+24
+00:03:00.116 --> 00:03:01.547
+¡Muy bien! Repasemos.
+
+25
+00:03:02.250 --> 00:03:14.924
+Truncar es cortar, y redondear es mirar la cifra siguiente. En notación científica, un número entre uno y diez, por una potencia de diez. Y para ordenar, pasamos todo a decimal y tenemos cuidado con los negativos.
+
+26
+00:03:15.616 --> 00:03:20.420
+Ahora te toca a vos: en Aprendé y practicá tenés ejercicios con sus soluciones.
+
+27
+00:03:21.116 --> 00:03:25.131
+En el próximo video: cálculos combinados con fracciones. ¡Nos vemos!
+
