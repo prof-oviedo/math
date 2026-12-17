@@ -16,6 +16,7 @@ const parseNotes=txt=>{const out=[];let ap,sec,blk;
   if(k==='>'){ap.intro=v;continue}
   if(k==='##'){sec={t:v,parts:[]};ap.secs.push(sec);blk=null;continue}
   const P=sec.parts,last=P[P.length-1];
+  if(k==='V:'){const [src,dur]=v.split('|').map(x=>x.trim());sec.vid={src,dur};continue}
   if(k==='T:')P.push({k:'t',v});
   else if(k==='H:')P.push({k:'h',v});
   else if(k==='R:'){const r=v.split('::').map(s=>s.trim());if(last&&last.k==='r')last.rows.push(r);else P.push({k:'r',rows:[r]})}
@@ -183,10 +184,12 @@ const notesChange=e=>{const c=e.target;if(c.matches('[data-dv]'))return true;if(
  const chip=panel.querySelector(`[data-note="${c.dataset.ap}"] span`);if(chip)chip.textContent=`${n} temas${d.length?` · ${d.length} repasado${d.length>1?'s':''}`:''}`;return true};
 // ---- Materia pendiente (window.PEND). Mismo formato que los apuntes:
 // # id | año | título | pdf sin respuestas (opcional) · > aclaración · ## Ejercicio (tema) · T:/TB:/R:/DIV: enunciado, que se ve siempre
+// V: videos/p/<año>/<archivo>.mp4 | duración = video con la resolución (botón "Mirá el video"; al lado van .jpg y .vtt)
 // E: (a, b, …) · Q: · P: pasos · G: gráfico · A: resultado = la resolución, que queda oculta hasta tocar "Ver cómo se resuelve"
 const pendBody=m=>`<article class="note pend"><header class="nh"><p class="hand">${m.pdf?'Modelo de examen':'Examen de ejemplo'}</p><h3>${esc(m.title)}</h3>${m.intro?`<p>${fmt(m.intro)}</p>`:''}<p>Primero resolvé cada ejercicio en una hoja, sin mirar. Después tocá <b>Ver cómo se resuelve</b> y compará paso a paso.</p>${m.pdf?`<p class="dl"><a class="btn" href="${esc(m.pdf)}" download>Descargar el PDF para imprimir</a><span>Es el examen solo, sin las respuestas.</span></p>`:''}</header>
- ${m.secs.map((s,i)=>{const st=s.parts.filter(p=>p.k!=='e'),rs=s.parts.filter(p=>p.k==='e');return `<section class="pq"><h4><span class="sn">${i+1}</span><span>${fmt(s.t)}</span></h4>${st.map(p=>part(p)).join('')}${rs.length?`<button type="button" class="sv" data-how aria-expanded="false">Ver cómo se resuelve</button><div class="how" hidden>${rs.map(p=>part(p,'Resolución')).join('')}</div>`:''}</section>`}).join('')}</article>`;
+ ${m.secs.map((s,i)=>{const st=s.parts.filter(p=>p.k!=='e'),rs=s.parts.filter(p=>p.k==='e');return `<section class="pq"><h4><span class="sn">${i+1}</span><span>${fmt(s.t)}</span></h4>${st.map(p=>part(p)).join('')}${s.vid?`<button type="button" class="sv" data-pvid aria-expanded="false">▶ Mirá el video${s.vid.dur?` <small>(${esc(s.vid.dur)})</small>`:''}</button><div class="pvid" hidden>${(b=>`<video controls playsinline preload="none" poster="${esc(b)}.jpg"><source src="${esc(s.vid.src)}" type="video/mp4"><track kind="subtitles" srclang="es" label="Español" src="${esc(b)}.vtt"></video>`)(s.vid.src.replace(/\.mp4$/,''))}</div>`:''}${rs.length?`<button type="button" class="sv" data-how aria-expanded="false">Ver cómo se resuelve</button><div class="how" hidden>${rs.map(p=>part(p,'Resolución')).join('')}</div>`:''}</section>`}).join('')}</article>`;
 const pendClick=e=>{const t=e.target.closest('button');if(!t)return false;
+ if(t.hasAttribute('data-pvid')){const h=t.nextElementSibling,o=h.hidden;h.hidden=!o;t.setAttribute('aria-expanded',String(o));if(!o){const v=h.querySelector('video');if(v)v.pause()}return true}
  if(t.hasAttribute('data-how')){const h=t.nextElementSibling,o=h.hidden;h.hidden=!o;t.setAttribute('aria-expanded',String(o));t.textContent=o?'Ocultar la resolución':'Ver cómo se resuelve';return true}
  return notesClick(e)};
 window.NOTES={pend:pendBody,pendClick,parse:parseNotes,body:notesBody,parseExams,exams:examBody,submit:examSubmit,click:notesClick,change:notesChange,mathify,init(o){panel=o.panel;render=o.render;window.__km=()=>mathify(panel);panel.addEventListener('submit',examSubmit)}};

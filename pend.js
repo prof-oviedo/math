@@ -4,6 +4,7 @@ window.PEND=String.raw`
 # n1p | 1 | Modelo 1 (2025) | pdf/1-anio-2025-modelo-1.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Los ejercicios 5 y 6 se hacen en la hoja del examen, con regla, compás y transportador; los demás, en hoja aparte y con todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Números naturales (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej1.mp4 | 5 min
 T: Resolver aplicando propiedades de la potenciación y de la radicación:
 T: **a.** \((5^{8}\cdot 5^{6}) : (5^{3})^{4} + \sqrt{2}\cdot\sqrt{32} - \sqrt[3]{500} : \sqrt[3]{4} + 7^{0} =\)
 T: **b.** \([(3^{4})^{3} : 3^{10} + 2^{4}] : 5 + \sqrt{6^{2} + 8^{2}} =\)
