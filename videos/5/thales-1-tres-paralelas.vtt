@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.239
+¡Hola! En este video vamos a ver el Teorema de Thales.
+
+2
+00:00:03.950 --> 00:00:08.390
+Nos permite calcular segmentos usando rectas paralelas y proporciones.
+
+3
+00:00:09.783 --> 00:00:12.261
+El Teorema de Thales dice lo siguiente.
+
+4
+00:00:12.949 --> 00:00:18.029
+Tenemos tres rectas paralelas: las que pasan por a y de, por be y e, y por ce y efe.
+
+5
+00:00:18.716 --> 00:00:23.776
+Y dos rectas transversales que las cortan: una por a, be, ce, y la otra por de, e, efe.
+
+6
+00:00:24.483 --> 00:00:30.566
+En una transversal quedan los segmentos a be y be ce. En la otra, sus correspondientes: de e y e efe.
+
+7
+00:00:31.283 --> 00:00:34.508
+Los de abajo también se corresponden: be ce con e efe.
+
+8
+00:00:35.216 --> 00:00:40.297
+El teorema dice que son proporcionales: a be sobre be ce es igual a de e sobre e efe.
+
+9
+00:00:40.983 --> 00:00:47.557
+Es decir, los segmentos que las paralelas cortan en una transversal son proporcionales a los que cortan en la otra.
+
+10
+00:00:48.949 --> 00:00:51.322
+Ahora, un ejemplo con la misma figura.
+
+11
+00:00:52.016 --> 00:00:57.673
+Sabemos que de efe mide quince, de e mide nueve, a be es equis más cuatro, y be ce es equis menos uno.
+
+12
+00:00:58.383 --> 00:01:02.154
+Primero buscamos e efe: el total, quince, menos nueve. Seis.
+
+13
+00:01:02.850 --> 00:01:08.116
+Planteamos la proporción: equis más cuatro, sobre equis menos uno, igual a nueve sextos.
+
+14
+00:01:08.816 --> 00:01:14.004
+Multiplicamos cruzado: seis por equis más cuatro, igual a nueve por equis menos uno.
+
+15
+00:01:14.716 --> 00:01:25.493
+Distributiva: seis equis más veinticuatro, igual a nueve equis menos nueve. Pasamos las equis a un lado y los números al otro: treinta y tres igual a tres equis. Equis vale once.
+
+16
+00:01:26.183 --> 00:01:36.127
+Reemplazamos: a be es once más cuatro, quince. Y be ce, once menos uno, diez. Y verificamos: quince sobre diez es igual a nueve sobre seis, los dos dan uno coma cinco.
+
+17
+00:01:37.516 --> 00:01:38.947
+¡Muy bien! Repasemos.
+
+18
+00:01:39.650 --> 00:01:49.848
+Cuando rectas paralelas son cortadas por dos transversales, los segmentos que se forman son proporcionales. Planteamos la proporción, multiplicamos cruzado, y despejamos.
+
+19
+00:01:50.550 --> 00:01:54.287
+Ahora te toca a vos: en Aprendé y practicá tenés ejercicios.
+
+20
+00:01:54.983 --> 00:01:59.509
+En el próximo video: otras dos figuras donde también se usa Thales. ¡Nos vemos!
+

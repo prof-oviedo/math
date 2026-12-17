@@ -1,0 +1,90 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.283
+¡Hola! En este video terminamos el análisis de una función polinómica.
+
+2
+00:00:04.983 --> 00:00:09.551
+Vamos a armar el cuadro de signos, y con todo lo que sabemos, hacer el gráfico.
+
+3
+00:00:10.949 --> 00:00:14.580
+Seguimos con la función que factorizamos en el video anterior.
+
+4
+00:00:15.283 --> 00:00:20.228
+Primero, ordenamos las raíces de menor a mayor: menos cuatro, menos uno y tres.
+
+5
+00:00:20.916 --> 00:00:29.794
+Las raíces parten la recta en intervalos: de menos infinito a menos cuatro, de menos cuatro a menos uno, de menos uno a tres, y de tres a más infinito.
+
+6
+00:00:30.483 --> 00:00:37.185
+En cada intervalo elegimos un valor de prueba, cualquier número de adentro: menos cinco, menos tres, cero y cuatro.
+
+7
+00:00:37.883 --> 00:00:48.553
+Reemplazamos en la función factorizada, y solo miramos el signo. Con menos cinco: menos uno, por dieciséis, por menos ocho. Negativo por positivo por negativo: positivo.
+
+8
+00:00:49.250 --> 00:00:52.659
+Con menos tres: uno, por cuatro, por menos seis. Negativo.
+
+9
+00:00:53.350 --> 00:00:58.320
+Con cero: cuatro, por uno, por menos tres, negativo. Y con cuatro: todo positivo.
+
+10
+00:00:59.716 --> 00:01:01.952
+Con los signos armamos los conjuntos.
+
+11
+00:01:02.649 --> 00:01:10.163
+El conjunto de positividad, donde la función es positiva: de menos infinito a menos cuatro, unión, de tres a más infinito.
+
+12
+00:01:10.849 --> 00:01:15.248
+Y el de negatividad: de menos cuatro a menos uno, unión, de menos uno a tres.
+
+13
+00:01:15.949 --> 00:01:21.585
+El menos uno no está en ninguno de los dos, porque ahí la función vale cero: es la raíz donde rebota.
+
+14
+00:01:22.983 --> 00:01:24.425
+Y ahora, el gráfico.
+
+15
+00:01:25.116 --> 00:01:31.861
+Marcamos las raíces, indicando si cortan o rebotan: corta en menos cuatro, rebota en menos uno, corta en tres.
+
+16
+00:01:32.549 --> 00:01:38.569
+El grado es cuatro, par, y el coeficiente principal es uno, positivo: las dos puntas van hacia arriba.
+
+17
+00:01:39.283 --> 00:01:47.222
+La ordenada al origen: reemplazamos equis por cero. Cuatro, por uno al cuadrado, por menos tres: menos doce. El punto cero, menos doce.
+
+18
+00:01:47.916 --> 00:02:00.165
+Y trazamos de izquierda a derecha, siguiendo el cuadro de signos: viene de arriba, corta en menos cuatro, va por abajo, rebota en menos uno sin cruzar, sigue por abajo pasando por menos doce, corta en tres, y sube.
+
+19
+00:02:01.549 --> 00:02:02.980
+¡Muy bien! Repasemos.
+
+20
+00:02:03.683 --> 00:02:15.702
+Con un valor de prueba en cada intervalo armamos el cuadro de signos, y de ahí salen los conjuntos de positividad y negatividad. Con las raíces, las puntas y la ordenada al origen, hacemos el gráfico.
+
+21
+00:02:16.416 --> 00:02:21.476
+Ahora te toca a vos: en Aprendé y practicá tenés funciones para analizar completas.
+
+22
+00:02:22.183 --> 00:02:25.131
+En el próximo video: el Teorema de Thales. ¡Nos vemos!
+

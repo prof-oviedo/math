@@ -1,0 +1,86 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.412
+¡Hola! En este video vamos a calcular potencias de la unidad imaginaria.
+
+2
+00:00:05.116 --> 00:00:09.216
+Vas a ver que, aunque el exponente sea enorme, se resuelve en un segundo.
+
+3
+00:00:10.616 --> 00:00:13.152
+Calculemos las primeras potencias de i.
+
+4
+00:00:13.850 --> 00:00:15.159
+I a la uno es i.
+
+5
+00:00:15.850 --> 00:00:18.840
+I al cuadrado es menos uno: eso ya lo sabemos.
+
+6
+00:00:19.550 --> 00:00:23.286
+I al cubo es i al cuadrado por i: menos uno por i, menos i.
+
+7
+00:00:23.983 --> 00:00:28.872
+I a la cuarta es i al cuadrado por i al cuadrado: menos uno por menos uno, uno.
+
+8
+00:00:29.583 --> 00:00:36.114
+Y a partir de ahí, se repite: i a la quinta es i, a la sexta menos uno, a la séptima menos i, a la octava uno.
+
+9
+00:00:36.816 --> 00:00:40.340
+Siempre el mismo ciclo de cuatro: i, menos uno, menos i, uno.
+
+10
+00:00:41.750 --> 00:00:46.355
+Como se repite cada cuatro, para un exponente grande alcanza con una división.
+
+11
+00:00:47.049 --> 00:00:50.360
+Dividimos el exponente por cuatro, y miramos el resto.
+
+12
+00:00:51.049 --> 00:00:56.216
+Si el resto es cero, da uno. Si es uno, da i. Si es dos, menos uno. Y si es tres, menos i.
+
+13
+00:00:57.616 --> 00:00:58.374
+Probemos.
+
+14
+00:00:59.083 --> 00:01:04.270
+I a la quince: quince dividido cuatro da tres, y sobran tres. Resto tres: menos i.
+
+15
+00:01:04.983 --> 00:01:10.617
+I a la veintiséis: veintiséis dividido cuatro da seis, y sobran dos. Resto dos: menos uno.
+
+16
+00:01:11.316 --> 00:01:15.928
+I a la cuarenta: cuarenta dividido cuatro da diez, exacto. Resto cero: uno.
+
+17
+00:01:16.616 --> 00:01:23.660
+Y uno grande: i a la ciento diecisiete. Ciento diecisiete dividido cuatro da veintinueve, y sobra uno. Resto uno: i.
+
+18
+00:01:25.049 --> 00:01:26.480
+¡Muy bien! Repasemos.
+
+19
+00:01:27.183 --> 00:01:34.098
+Las potencias de i se repiten cada cuatro. Para un exponente grande, lo dividimos por cuatro y miramos el resto.
+
+20
+00:01:34.783 --> 00:01:39.096
+Ahora te toca a vos: en Aprendé y practicá tenés potencias para reducir.
+
+21
+00:01:39.783 --> 00:01:44.373
+En el próximo video: suma, resta y multiplicación de complejos. ¡Nos vemos!
+

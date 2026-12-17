@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.967
+¡Hola! En este video vamos a escribir un complejo en forma polar, o trigonométrica.
+
+2
+00:00:05.683 --> 00:00:10.743
+En vez de usar la parte real y la imaginaria, vamos a usar una distancia y un ángulo.
+
+3
+00:00:12.150 --> 00:00:15.311
+Un complejo también queda determinado por dos datos.
+
+4
+00:00:16.016 --> 00:00:19.241
+El módulo, rho: qué tan lejos está del origen.
+
+5
+00:00:19.949 --> 00:00:27.910
+Y el argumento, fi: el ángulo que forma la flecha con el semieje real positivo, medido en sentido contrario a las agujas del reloj.
+
+6
+00:00:28.616 --> 00:00:34.771
+Con esos dos datos, la forma polar es: rho, por paréntesis, coseno de fi, más i por seno de fi.
+
+7
+00:00:36.183 --> 00:00:44.745
+Para hallar el ángulo usamos la tangente: cateto opuesto sobre cateto adyacente. Pero hay que mirar el cuadrante, porque la calculadora no lo sabe.
+
+8
+00:00:45.450 --> 00:00:51.128
+En el primer cuadrante, a y be positivos, el ángulo es directamente arco tangente de be sobre a.
+
+9
+00:00:51.816 --> 00:00:57.388
+En el segundo, a negativo y be positivo: ciento ochenta grados menos el arco tangente.
+
+10
+00:00:58.083 --> 00:01:03.079
+En el tercero, los dos negativos: ciento ochenta grados más el arco tangente.
+
+11
+00:01:03.783 --> 00:01:12.234
+Y en el cuarto, a positivo y be negativo: trescientos sesenta grados menos el arco tangente. En todos, usamos los números sin el signo.
+
+12
+00:01:12.950 --> 00:01:24.479
+Y si la calculadora da decimales de grado, los pasamos a minutos multiplicando por sesenta. Treinta y seis coma ochenta y siete grados son treinta y seis grados, cincuenta y dos minutos.
+
+13
+00:01:25.883 --> 00:01:27.719
+Vamos con ocho más seis i.
+
+14
+00:01:28.416 --> 00:01:30.553
+El módulo ya lo calculamos: diez.
+
+15
+00:01:31.250 --> 00:01:35.862
+A es ocho, positivo, y be es seis, positivo. Está en el primer cuadrante.
+
+16
+00:01:36.549 --> 00:01:45.129
+Entonces el ángulo es directamente arco tangente de seis octavos. Con la calculadora: treinta y seis grados, cincuenta y dos minutos.
+
+17
+00:01:45.816 --> 00:01:52.369
+La forma polar es: diez, por coseno de treinta y seis grados cincuenta y dos, más i por seno del mismo ángulo.
+
+18
+00:01:53.783 --> 00:01:57.861
+Ahora uno donde importa el cuadrante: menos nueve más cuarenta i.
+
+19
+00:01:58.549 --> 00:02:04.761
+Módulo: raíz de ochenta y uno más mil seiscientos, raíz de mil seiscientos ochenta y uno: cuarenta y uno.
+
+20
+00:02:05.450 --> 00:02:09.101
+A es negativo y be positivo: está en el segundo cuadrante.
+
+21
+00:02:09.816 --> 00:02:19.045
+Calculamos arco tangente de cuarenta novenos: setenta y siete grados, diecinueve minutos. Pero ese ángulo es del primer cuadrante, no sirve tal cual.
+
+22
+00:02:19.750 --> 00:02:26.494
+Como está en el segundo, hacemos ciento ochenta grados menos ese ángulo: ciento dos grados, cuarenta y un minutos.
+
+23
+00:02:27.183 --> 00:02:34.077
+La forma polar: cuarenta y uno, por coseno de ciento dos grados cuarenta y uno, más i por seno del mismo ángulo.
+
+24
+00:02:35.483 --> 00:02:36.913
+¡Muy bien! Repasemos.
+
+25
+00:02:37.616 --> 00:02:49.246
+La forma polar usa el módulo y el argumento. El ángulo se calcula con la tangente, pero siempre mirando el cuadrante. Y los decimales de grado se pasan a minutos multiplicando por sesenta.
+
+26
+00:02:49.950 --> 00:02:54.967
+Ahora te toca a vos: en Aprendé y practicá tenés complejos para pasar a forma polar.
+
+27
+00:02:55.683 --> 00:02:59.868
+En el próximo video: el camino de vuelta, de polar a binómica. ¡Nos vemos!
+
