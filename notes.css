@@ -143,3 +143,8 @@ details .sb .pc{color:var(--soft);font-style:italic;margin:6px 0 12px}
 .pend .ea[hidden],.pend .how[hidden]{display:none}
 .pend .dl,.exam .dl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:14px 0 0}
 .pend .dl span,.exam .dl span{color:var(--soft);font-size:15px}
+.pend .pvid{margin-top:10px;max-width:720px}
+.pend .pvid[hidden]{display:none}
+.pend .pvid video{display:block;width:100%;aspect-ratio:16/9;background:#0e1529;border-radius:12px}
+.pend .sv small{font-weight:400}
+.pend .sv+.sv{margin-left:8px}

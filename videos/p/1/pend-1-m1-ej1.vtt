@@ -1,0 +1,186 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.552
+¡Hola! En este video vamos a resolver juntos, paso a paso, el ejercicio uno del modelo uno de primer año.
+
+2
+00:00:07.250 --> 00:00:14.741
+Un consejo antes de empezar: pausá el video e intentalo primero vos, en tu carpeta. Después lo miramos juntos y comparás.
+
+3
+00:00:16.149 --> 00:00:17.551
+Leamos la consigna.
+
+4
+00:00:18.250 --> 00:00:22.668
+Dice: resolver aplicando propiedades de la potenciación y de la radicación.
+
+5
+00:00:23.383 --> 00:00:33.584
+Ojo con eso: nos piden usar las propiedades. No es hacer cada potencia por separado con la calculadora, sino aprovechar las propiedades para que las cuentas queden cortitas.
+
+6
+00:00:34.283 --> 00:00:39.001
+El punto a es este cálculo, con potencias de cinco, raíces y un siete a la cero.
+
+7
+00:00:39.716 --> 00:00:43.368
+Y el punto b tiene un corchete y una raíz cuadrada de una suma.
+
+8
+00:00:44.083 --> 00:00:53.302
+En los dos, el primer paso es siempre el mismo: separar en términos. Los signos más y menos que están afuera de paréntesis y corchetes son los que separan.
+
+9
+00:00:54.716 --> 00:00:56.067
+Empecemos por el a.
+
+10
+00:00:56.783 --> 00:00:59.837
+Miramos dónde están los más y los menos de afuera.
+
+11
+00:01:00.550 --> 00:01:07.145
+El primer término es cinco a la ocho por cinco a la seis, entre paréntesis, dividido cinco al cubo, a la cuarta.
+
+12
+00:01:07.850 --> 00:01:12.631
+Después del más viene el segundo término: raíz de dos por raíz de treinta y dos.
+
+13
+00:01:13.316 --> 00:01:18.547
+Después del menos, el tercero: raíz cúbica de quinientos dividido raíz cúbica de cuatro.
+
+14
+00:01:19.250 --> 00:01:21.472
+Y el último término: siete a la cero.
+
+15
+00:01:22.183 --> 00:01:26.475
+Ahora resolvemos cada término por separado, y al final juntamos todo.
+
+16
+00:01:27.883 --> 00:01:29.594
+Vamos con el primer término.
+
+17
+00:01:30.283 --> 00:01:40.270
+Cinco a la ocho por cinco a la seis, dividido cinco al cubo a la cuarta. Todas las potencias tienen la misma base: cinco. Eso es lo que nos permite usar las propiedades.
+
+18
+00:01:40.983 --> 00:01:50.757
+Adentro del paréntesis hay un producto de potencias de igual base. Se conserva la base y se suman los exponentes: ocho más seis, catorce. Cinco a la catorce.
+
+19
+00:01:51.450 --> 00:02:00.349
+Después tenemos una potencia de potencia: cinco al cubo, a la cuarta. Ahí los exponentes se multiplican: tres por cuatro, doce. Cinco a la doce.
+
+20
+00:02:01.050 --> 00:02:10.909
+Nos queda cinco a la catorce dividido cinco a la doce. Es un cociente de igual base, así que se restan los exponentes: catorce menos doce, dos. Cinco al cuadrado.
+
+21
+00:02:11.616 --> 00:02:15.225
+Y cinco al cuadrado es veinticinco. ¡Primer término listo!
+
+22
+00:02:16.616 --> 00:02:17.797
+Ahora las raíces.
+
+23
+00:02:18.483 --> 00:02:29.004
+Raíz de dos no es un número natural, y raíz de treinta y dos tampoco. Pero las dos son raíces cuadradas, tienen el mismo índice. Entonces podemos juntarlas en una sola raíz.
+
+24
+00:02:29.716 --> 00:02:36.738
+Raíz de dos por raíz de treinta y dos es igual a la raíz de dos por treinta y dos, o sea, raíz de sesenta y cuatro.
+
+25
+00:02:37.450 --> 00:02:42.253
+Y raíz de sesenta y cuatro es ocho, porque ocho al cuadrado es sesenta y cuatro.
+
+26
+00:02:42.950 --> 00:02:53.429
+Con el tercer término hacemos lo mismo, pero con una división. Las dos son raíces cúbicas: raíz cúbica de quinientos dividido cuatro, que es raíz cúbica de ciento veinticinco.
+
+27
+00:02:54.116 --> 00:03:00.401
+¿Qué número al cubo da ciento veinticinco? Cinco, porque cinco por cinco por cinco es ciento veinticinco.
+
+28
+00:03:01.116 --> 00:03:07.904
+Atención: esto de juntar las raíces vale para la multiplicación y la división. Con la suma y la resta no se puede.
+
+29
+00:03:09.316 --> 00:03:16.893
+Último término: siete a la cero. Cualquier número distinto de cero, elevado a la cero, da uno. Así que siete a la cero es uno.
+
+30
+00:03:17.583 --> 00:03:22.579
+Ahora sí, juntamos los resultados: veinticinco, más ocho, menos cinco, más uno.
+
+31
+00:03:23.283 --> 00:03:29.622
+Vamos de izquierda a derecha: veinticinco más ocho, treinta y tres. Menos cinco, veintiocho. Más uno...
+
+32
+00:03:30.316 --> 00:03:33.093
+¡Veintinueve! Ese es el resultado del punto a.
+
+33
+00:03:34.483 --> 00:03:39.434
+Pasamos al punto b. Acá hay dos términos: el corchete dividido cinco, y la raíz.
+
+34
+00:03:40.149 --> 00:03:47.833
+Empezamos por adentro del corchete. Tres a la cuarta, al cubo, es potencia de potencia: cuatro por tres, doce. Tres a la doce.
+
+35
+00:03:48.549 --> 00:03:56.953
+Tres a la doce dividido tres a la diez: misma base, restamos los exponentes, y queda tres al cuadrado. Y dos a la cuarta es dieciséis.
+
+36
+00:03:57.649 --> 00:04:03.877
+Tres al cuadrado es nueve. Nueve más dieciséis, veinticinco. Y veinticinco dividido cinco... cinco.
+
+37
+00:04:05.283 --> 00:04:09.447
+Ahora la raíz. Y acá viene un error muy común, así que prestá atención.
+
+38
+00:04:10.149 --> 00:04:19.582
+La raíz no se puede repartir en una suma. Raíz de seis al cuadrado más ocho al cuadrado no es seis más ocho. Si hacés eso, te daría catorce, y está mal.
+
+39
+00:04:20.283 --> 00:04:28.223
+Lo correcto es resolver primero lo que está adentro de la raíz: seis al cuadrado, treinta y seis; ocho al cuadrado, sesenta y cuatro.
+
+40
+00:04:28.916 --> 00:04:32.903
+Treinta y seis más sesenta y cuatro, cien. Y raíz de cien es diez.
+
+41
+00:04:33.616 --> 00:04:36.904
+Por último, juntamos los dos términos: cinco más diez...
+
+42
+00:04:37.616 --> 00:04:40.129
+¡Quince! Ese es el resultado del punto b.
+
+43
+00:04:41.516 --> 00:04:45.786
+¡Muy bien! Repasemos: el punto a da veintinueve, y el punto b da quince.
+
+44
+00:04:46.483 --> 00:04:58.198
+Las claves fueron: separar en términos, usar las propiedades de potencias de igual base, juntar raíces del mismo índice cuando se multiplican o dividen, y nunca repartir la raíz en una suma.
+
+45
+00:04:58.883 --> 00:05:06.843
+En la evaluación, acordate de escribir todo el procedimiento, renglón por renglón. Los resultados sin desarrollo no se tienen en cuenta.
+
+46
+00:05:07.549 --> 00:05:13.569
+Si algo no te quedó claro, volvé a mirar el paso que necesites. ¡Nos vemos en el próximo ejercicio!
+
