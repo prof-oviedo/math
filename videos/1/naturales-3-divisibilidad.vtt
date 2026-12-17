@@ -1,0 +1,174 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.453
+¡Hola, hola! ¿Cómo va eso? Arrancamos con un tema nuevo.
+
+2
+00:00:04.150 --> 00:00:12.559
+Hoy vamos a ver los criterios de divisibilidad: unos trucos buenísimos para saber si un número se puede dividir por otro... ¡sin hacer la cuenta!
+
+3
+00:00:13.950 --> 00:00:17.943
+Antes que nada: ¿qué quiere decir que un número sea divisible por otro?
+
+4
+00:00:18.650 --> 00:00:25.032
+Doce dividido tres da cuatro, y no sobra nada: el resto es cero. Entonces, doce es divisible por tres.
+
+5
+00:00:25.716 --> 00:00:33.016
+En cambio, catorce dividido tres da cuatro, pero sobran dos. El resto es dos. Así que catorce no es divisible por tres.
+
+6
+00:00:33.716 --> 00:00:42.723
+O sea: un número es divisible por otro cuando la división da exacta, con resto cero. Y los criterios nos ayudan a saberlo mirando solamente el número.
+
+7
+00:00:44.116 --> 00:00:47.021
+Empecemos por el más fácil: divisible por dos.
+
+8
+00:00:47.716 --> 00:00:53.459
+Un número es divisible por dos cuando termina en una cifra par: cero, dos, cuatro, seis u ocho.
+
+9
+00:00:54.150 --> 00:01:00.369
+Por ejemplo, trescientos cuarenta y seis termina en seis, que es par. Entonces, sí, es divisible por dos.
+
+10
+00:01:01.083 --> 00:01:06.626
+Quinientos setenta y uno termina en uno, que es impar. No es divisible por dos. ¡Así de fácil!
+
+11
+00:01:08.016 --> 00:01:11.092
+Ahora, dos que se parecen mucho: por cinco y por diez.
+
+12
+00:01:11.783 --> 00:01:15.776
+Un número es divisible por cinco cuando termina en cero o en cinco.
+
+13
+00:01:16.483 --> 00:01:20.604
+Y es divisible por diez cuando termina en cero. Solamente en cero.
+
+14
+00:01:21.316 --> 00:01:27.016
+Miremos: doscientos treinta y cinco termina en cinco. Es divisible por cinco, pero no por diez.
+
+15
+00:01:27.716 --> 00:01:32.583
+Cuatrocientos setenta termina en cero: es divisible por cinco, y también por diez.
+
+16
+00:01:33.283 --> 00:01:38.150
+Y ciento veintiocho termina en ocho: no es divisible ni por cinco, ni por diez.
+
+17
+00:01:39.550 --> 00:01:42.945
+Vamos con el divisible por tres. Este tiene su truquito.
+
+18
+00:01:43.650 --> 00:01:51.077
+Un número es divisible por tres cuando la suma de todas sus cifras da un múltiplo de tres. O sea, un número de la tabla del tres.
+
+19
+00:01:51.783 --> 00:01:57.576
+Por ejemplo, cuatrocientos setenta y uno. Sumamos sus cifras: cuatro más siete más uno, doce.
+
+20
+00:01:58.283 --> 00:02:05.220
+¿Doce es múltiplo de tres? ¡Sí! Está en la tabla del tres. Entonces cuatrocientos setenta y uno es divisible por tres.
+
+21
+00:02:05.916 --> 00:02:10.136
+Probemos con quinientos veinticuatro: cinco más dos más cuatro, once.
+
+22
+00:02:10.849 --> 00:02:16.400
+¿Once está en la tabla del tres? No. Así que quinientos veinticuatro no es divisible por tres.
+
+23
+00:02:17.816 --> 00:02:19.868
+Y el último: divisible por seis.
+
+24
+00:02:20.583 --> 00:02:26.688
+Un número es divisible por seis cuando es divisible por dos y por tres, las dos cosas al mismo tiempo.
+
+25
+00:02:27.383 --> 00:02:34.800
+Quinientos treinta y cuatro: ¿es divisible por dos? Termina en cuatro, sí. ¿Y por tres? Cinco más tres más cuatro, doce. ¡También!
+
+26
+00:02:35.516 --> 00:02:38.935
+Cumple las dos condiciones, así que es divisible por seis.
+
+27
+00:02:39.650 --> 00:02:48.123
+Ahora, cuatrocientos treinta y cinco. Por tres sí, porque sus cifras suman doce. Pero termina en cinco, que es impar: no es divisible por dos.
+
+28
+00:02:48.816 --> 00:02:54.333
+Con que falle una sola condición, ya no es divisible por seis. Las dos tienen que cumplirse.
+
+29
+00:02:55.716 --> 00:03:03.037
+Hagamos uno completo, como en el cuadro de la evaluación. ¿Quinientos cuarenta es divisible por dos, tres, cinco, seis y diez?
+
+30
+00:03:03.750 --> 00:03:06.037
+Por dos: termina en cero, que es par. Sí.
+
+31
+00:03:06.750 --> 00:03:10.908
+Por tres: cinco más cuatro más cero, nueve. Nueve es múltiplo de tres. Sí.
+
+32
+00:03:11.616 --> 00:03:13.493
+Por cinco: termina en cero. Sí.
+
+33
+00:03:14.183 --> 00:03:18.131
+Por seis: ya vimos que es divisible por dos y por tres. Entonces, sí.
+
+34
+00:03:18.816 --> 00:03:23.364
+Y por diez: termina en cero. ¡Sí! Quinientos cuarenta es divisible por todos.
+
+35
+00:03:24.750 --> 00:03:29.425
+Y algo muy importante: en la evaluación, muchas veces te piden que justifiques.
+
+36
+00:03:30.116 --> 00:03:35.205
+Por ejemplo: ¿setecientos treinta y cinco es divisible por tres y por cinco? Justificá.
+
+37
+00:03:35.916 --> 00:03:45.328
+Escribimos: sí, setecientos treinta y cinco es divisible por tres, porque la suma de sus cifras es siete más tres más cinco, quince, y quince es múltiplo de tres.
+
+38
+00:03:46.016 --> 00:03:49.753
+Y también: sí, es divisible por cinco, porque termina en cinco.
+
+39
+00:03:50.450 --> 00:03:56.340
+Fijate que no alcanza con poner sí o no. Siempre tenés que explicar el porqué, usando el criterio.
+
+40
+00:03:57.750 --> 00:04:00.036
+¡Genial! Repasemos todos los criterios.
+
+41
+00:04:00.750 --> 00:04:13.079
+Por dos, termina en cifra par. Por cinco, termina en cero o en cinco. Por diez, termina en cero. Por tres, la suma de sus cifras es múltiplo de tres. Y por seis, tiene que ser divisible por dos y por tres.
+
+42
+00:04:13.783 --> 00:04:20.827
+Ahora te toca a vos: en Aprendé y practicá tenés un cuadro para marcar, igual al de la evaluación, que se corrige solo.
+
+43
+00:04:21.516 --> 00:04:25.360
+Y acordate: siempre justificá. ¡Nos vemos en el próximo video!
+

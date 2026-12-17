@@ -1,0 +1,78 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.197
+¡Hola! Hoy: potencias y raíces con números enteros.
+
+2
+00:00:03.883 --> 00:00:10.606
+La clave está en el signo. Vamos a ver cuándo da positivo, cuándo da negativo, y cuándo directamente no existe.
+
+3
+00:00:12.016 --> 00:00:15.638
+Primero, el signo de una potencia cuando la base es negativa.
+
+4
+00:00:16.349 --> 00:00:24.780
+Si el exponente es par, el resultado es positivo. Menos dos a la cuarta: los menos se van juntando de a pares, y cada par da más. Dieciséis.
+
+5
+00:00:25.483 --> 00:00:32.910
+Si el exponente es impar, el resultado es negativo. Menos dos al cubo: queda un menos solito sin pareja. Menos ocho.
+
+6
+00:00:33.616 --> 00:00:43.753
+Y un detalle importante: menos dos, entre paréntesis, al cuadrado, es cuatro. Pero si no hay paréntesis, el cuadrado es solo del dos, y el menos queda afuera: menos cuatro.
+
+7
+00:00:45.149 --> 00:00:46.455
+Ahora, las raíces.
+
+8
+00:00:47.149 --> 00:00:57.969
+Si el índice es impar, como la raíz cúbica, y lo de adentro es negativo, la raíz existe y es negativa. Raíz cúbica de menos ocho es menos dos, porque menos dos al cubo da menos ocho.
+
+9
+00:00:58.683 --> 00:01:08.480
+Pero si el índice es par, como la raíz cuadrada, y lo de adentro es negativo, la raíz no existe en los enteros. ¿Por qué? Porque ningún número elevado al cuadrado da negativo.
+
+10
+00:01:09.883 --> 00:01:15.092
+Las propiedades que ya conocés también valen con enteros. Veamos una en cada renglón.
+
+11
+00:01:15.783 --> 00:01:25.521
+Producto de igual base: menos dos al cubo por menos dos al cuadrado. Sumamos los exponentes: menos dos a la quinta. Exponente impar: menos treinta y dos.
+
+12
+00:01:26.216 --> 00:01:31.773
+Cociente de igual base: restamos. Siete menos cuatro, tres. Menos dos al cubo: menos ocho.
+
+13
+00:01:32.483 --> 00:01:39.709
+Potencia de potencia: multiplicamos. Dos por tres, seis. Menos tres a la sexta, exponente par: setecientos veintinueve.
+
+14
+00:01:40.416 --> 00:01:50.595
+Raíz de un producto: sacamos la raíz de cada factor. Raíz cúbica de menos ocho, menos dos. Raíz cúbica de menos veintisiete, menos tres. Y menos dos por menos tres, seis.
+
+15
+00:01:51.283 --> 00:02:04.982
+Y un atajo: raíz cuarta de menos dos a la séptima, por menos dos. Primero juntamos: menos dos a la octava. Como el índice cuatro divide al exponente ocho, la raíz desaparece: ocho dividido cuatro, dos. Menos dos al cuadrado, cuatro.
+
+16
+00:02:06.383 --> 00:02:07.881
+¡Excelente! Repasemos.
+
+17
+00:02:08.583 --> 00:02:18.911
+Base negativa con exponente par, da positivo. Con exponente impar, negativo. Una raíz de índice impar de un negativo es negativa, y una de índice par, no existe.
+
+18
+00:02:19.616 --> 00:02:24.719
+Ahora te toca a vos: en Aprendé y practicá tenés más ejercicios con sus soluciones.
+
+19
+00:02:25.416 --> 00:02:29.495
+En el próximo video juntamos todo en cálculos combinados. ¡Nos vemos!
+

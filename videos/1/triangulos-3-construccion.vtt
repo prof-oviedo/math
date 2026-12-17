@@ -1,0 +1,106 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.307
+¡Hola! Hoy construimos triángulos con regla, compás y transportador.
+
+2
+00:00:05.016 --> 00:00:09.863
+Hay tres casos, según los datos que te dan. Vamos a hacer los tres, paso a paso.
+
+3
+00:00:11.250 --> 00:00:13.729
+Según qué datos te den, hay tres casos.
+
+4
+00:00:14.416 --> 00:00:17.364
+L L L: te dan los tres lados. L de lado.
+
+5
+00:00:18.050 --> 00:00:22.448
+L A L: te dan dos lados y el ángulo que forman entre ellos. A de ángulo.
+
+6
+00:00:23.149 --> 00:00:26.972
+Y A L A: te dan un lado y los dos ángulos que están en sus extremos.
+
+7
+00:00:28.383 --> 00:00:34.827
+Caso L L L. Construí el triángulo A B C, con A B de siete centímetros, A C de ocho, y B C de seis.
+
+8
+00:00:35.516 --> 00:00:46.683
+Primero revisamos la desigualdad triangular: siete más ocho es mayor que seis, siete más seis es mayor que ocho, y ocho más seis es mayor que siete. Se cumple: el triángulo existe.
+
+9
+00:00:47.383 --> 00:00:50.851
+Con la regla, trazamos el lado A B, de siete centímetros.
+
+10
+00:00:51.549 --> 00:00:57.996
+Abrimos el compás ocho centímetros, que es lo que mide A C. Pinchamos en A y trazamos un arco por arriba.
+
+11
+00:00:58.683 --> 00:01:07.369
+Ahora abrimos el compás seis centímetros, lo que mide B C. Pinchamos en B y trazamos otro arco, que corte al anterior. Ese punto de cruce es C.
+
+12
+00:01:08.083 --> 00:01:11.116
+Unimos A con C, y B con C. ¡Listo el triángulo!
+
+13
+00:01:12.516 --> 00:01:18.982
+Caso L A L. A B mide seis centímetros, el ángulo A mide cincuenta grados, y A C mide ocho centímetros.
+
+14
+00:01:19.683 --> 00:01:21.862
+Trazamos A B, de seis centímetros.
+
+15
+00:01:22.549 --> 00:01:31.642
+Apoyamos el transportador en A, con el centro justo en el vértice, y marcamos cincuenta grados. Trazamos una semirrecta desde A, pasando por esa marca.
+
+16
+00:01:32.349 --> 00:01:38.353
+Con el compás abierto ocho centímetros, pinchamos en A, y marcamos el punto C sobre la semirrecta.
+
+17
+00:01:39.049 --> 00:01:41.421
+Unimos B con C. ¡Triángulo terminado!
+
+18
+00:01:42.816 --> 00:01:49.838
+Y el caso A L A. A B mide siete centímetros, el ángulo A sesenta grados, y el ángulo B cincuenta y cinco grados.
+
+19
+00:01:50.549 --> 00:01:52.814
+Trazamos A B, de siete centímetros.
+
+20
+00:01:53.516 --> 00:01:58.283
+Con el transportador en A, marcamos sesenta grados y trazamos una semirrecta.
+
+21
+00:01:58.983 --> 00:02:06.096
+Con el transportador en B, marcamos cincuenta y cinco grados y trazamos otra semirrecta, del mismo lado que la anterior.
+
+22
+00:02:06.783 --> 00:02:16.898
+El punto donde se cruzan las dos semirrectas es C. Y de yapa: el tercer ángulo mide ciento ochenta menos sesenta menos cincuenta y cinco, sesenta y cinco grados.
+
+23
+00:02:18.283 --> 00:02:19.713
+¡Muy bien! Repasemos.
+
+24
+00:02:20.416 --> 00:02:31.458
+En el L L L usamos el compás con las medidas de los lados. En el L A L, transportador para el ángulo y compás para el otro lado. Y en el A L A, dos ángulos con el transportador.
+
+25
+00:02:32.149 --> 00:02:38.404
+Ahora te toca a vos: agarrá tus útiles y practicá. En Aprendé y practicá tenés los pasos con dibujos.
+
+26
+00:02:39.116 --> 00:02:42.739
+Con esto terminamos triángulos. ¡Nos vemos en el próximo tema!
+
