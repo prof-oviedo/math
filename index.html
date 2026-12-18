@@ -90,6 +90,13 @@ details p b{color:var(--red)}
 .hi p{margin:0;font-size:26px;line-height:1.15;color:var(--red)}
 .emp{display:flex;align-items:center;gap:16px}
 .emp .av{width:72px;height:72px}
+.fecha[hidden]{display:none}
+.fecha{display:flex;align-items:center;gap:14px;margin:0 0 22px;padding:16px 20px;border-radius:14px;background:var(--blue);color:light-dark(#fff,#0e1529);box-shadow:0 4px 14px rgba(29,63,166,.25)}
+.fecha .dia{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;width:62px;padding:6px 0;border-radius:10px;background:light-dark(#fff,#0e1529);color:var(--red);font-weight:800;font-size:28px;line-height:1}
+.fecha .dia small{font-size:12px;letter-spacing:.08em;color:var(--ink)}
+.fecha p{margin:0;font-size:18px;line-height:1.4}
+.fecha b{font-size:21px;display:block}
+@media(max-width:600px){.fecha{padding:14px 16px}.fecha b{font-size:18px}.fecha p{font-size:16px}}
 .hh{display:flex;align-items:center;gap:16px}
 .hh .av{width:76px;height:76px}
 .hh h2{margin:0}
@@ -175,6 +182,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
    <div id="panel"></div>
   </div>
   <div id="pendiente" hidden>
+   <div class="fecha" id="pfecha" role="note" data-hasta="2026-12-21T23:59:00-03:00"><span class="dia" aria-hidden="true"><small>LUN</small>21<small>DIC</small></span><p><b>Próxima instancia: lunes 21/12 a las 11 h</b>Es la próxima instancia para acreditar Matemática pendiente de otros años.</p></div>
    <div class="hh"><img class="av" src="img/yopuedo.webp" alt="" width="76" height="76"><h3 class="ph">¿Tenés Matemática pendiente de otro año?</h3></div>
    <p class="lead">Si te quedó Matemática de un año anterior, acá tenés modelos de examen para practicar. Resolvelos primero solo y después mirá cómo se resuelve cada ejercicio, paso a paso.</p>
    <div class="warn"><b>Importante:</b> una vez terminado el ciclo lectivo, se puede evaluar la materia completa, es decir, <b>cualquier tema del programa</b>. Por eso, además de practicar con los modelos, repasá todas las unidades del programa de contenidos.</div>
@@ -325,6 +333,8 @@ yearsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(
 panel.addEventListener('click',e=>{if(NT&&NT.click(e))return;const sb=e.target.closest('[data-s]');if(sb){go(sb.dataset.s);return}const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;render();const t=document.getElementById('t-'+tab);if(t)t.focus()});
 panel.addEventListener('change',e=>{if(NT&&NT.change(e))return;const c=e.target;if(!c.matches('input[type=checkbox]'))return;let d=store.get('mate-hechos-'+cur)||[];const i=+c.dataset.i;d=c.checked?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set('mate-hechos-'+cur,d);render();const el=document.getElementById(c.id);if(el)el.focus()});
 q.addEventListener('input',render);
+// ---- Banner de fecha de pendientes: se oculta solo cuando pasa la fecha (data-hasta) ----
+{const f=document.getElementById('pfecha');if(f&&Date.now()>Date.parse(f.dataset.hasta))f.hidden=true}
 // ---- Dos caminos: "Debo Matemática de este año" (material) o "Tengo Matemática pendiente de otros años" ----
 const modeBtns=[...document.querySelectorAll('.modes button')];
 function setMode(m,save){modeBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===m)));document.getElementById('mcurso').hidden=m!=='curso';document.getElementById('pendiente').hidden=m!=='pend';if(save!==false)store.set('mate-modo',m)}
