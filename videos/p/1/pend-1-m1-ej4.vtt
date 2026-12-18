@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:09.107
+¡Hola! Vamos con el ejercicio cuatro del modelo uno: un cálculo combinado con el sistema sexagesimal, o sea, con grados, minutos y segundos.
+
+2
+00:00:09.816 --> 00:00:13.227
+Pausá, intentalo vos, y después lo resolvemos juntos.
+
+3
+00:00:14.616 --> 00:00:17.005
+Primero miremos el cálculo completo.
+
+4
+00:00:17.716 --> 00:00:33.571
+Abro paréntesis: doce grados, veinticinco minutos, cuarenta segundos, más ocho grados, treinta y cuatro minutos, cincuenta segundos. Cierro paréntesis, por tres. Menos cuarenta y cinco grados, dieciocho minutos, treinta y seis segundos, dividido cuatro.
+
+5
+00:00:34.283 --> 00:00:37.572
+Respetamos el orden de siempre. Primero, el paréntesis.
+
+6
+00:00:38.283 --> 00:00:42.020
+Después, la multiplicación por tres y la división por cuatro.
+
+7
+00:00:42.716 --> 00:00:44.239
+Y al final, la resta.
+
+8
+00:00:44.950 --> 00:00:52.249
+Y lo más importante del sistema sexagesimal: sesenta segundos forman un minuto, y sesenta minutos forman un grado.
+
+9
+00:00:53.650 --> 00:01:00.821
+Empezamos por el paréntesis. Para sumar, encolumnamos: grados con grados, minutos con minutos, segundos con segundos.
+
+10
+00:01:01.516 --> 00:01:08.517
+Doce grados, veinticinco minutos, cuarenta segundos, más ocho grados, treinta y cuatro minutos, cincuenta segundos.
+
+11
+00:01:09.216 --> 00:01:18.990
+Sumamos cada columna: cuarenta más cincuenta, noventa segundos. Veinticinco más treinta y cuatro, cincuenta y nueve minutos. Doce más ocho, veinte grados.
+
+12
+00:01:19.683 --> 00:01:30.442
+Pero noventa segundos es más de sesenta. Noventa segundos son un minuto y treinta segundos. Ese minuto se suma a los minutos: cincuenta y nueve más uno, sesenta minutos.
+
+13
+00:01:31.150 --> 00:01:36.721
+Y sesenta minutos es un grado. Nos queda: veintiún grados, cero minutos, treinta segundos.
+
+14
+00:01:37.416 --> 00:01:39.255
+Ahora multiplicamos por tres.
+
+15
+00:01:39.950 --> 00:01:46.484
+Treinta segundos por tres, noventa. Cero minutos por tres, cero. Veintiún grados por tres, sesenta y tres.
+
+16
+00:01:47.183 --> 00:01:54.910
+Otra vez, noventa segundos son un minuto y treinta segundos. Resultado: sesenta y tres grados, un minuto, treinta segundos.
+
+17
+00:01:56.316 --> 00:02:05.621
+Ahora la división: cuarenta y cinco grados, dieciocho minutos, treinta y seis segundos, dividido cuatro. Se divide de a una unidad, empezando por los grados.
+
+18
+00:02:06.316 --> 00:02:18.756
+Grados: cuarenta y cinco dividido cuatro, once, y sobra un grado. Ese grado que sobra no se pierde: lo pasamos a minutos. Un grado son sesenta minutos. Sesenta más dieciocho, setenta y ocho minutos.
+
+19
+00:02:19.449 --> 00:02:30.994
+Minutos: setenta y ocho dividido cuatro, diecinueve, y sobran dos minutos. Dos minutos son ciento veinte segundos. Ciento veinte más treinta y seis, ciento cincuenta y seis segundos.
+
+20
+00:02:31.683 --> 00:02:36.252
+Segundos: ciento cincuenta y seis dividido cuatro, treinta y nueve, justo.
+
+21
+00:02:36.949 --> 00:02:42.436
+El resultado de la división es: once grados, diecinueve minutos, treinta y nueve segundos.
+
+22
+00:02:43.849 --> 00:02:51.768
+Último paso: sesenta y tres grados, un minuto, treinta segundos, menos once grados, diecinueve minutos, treinta y nueve segundos.
+
+23
+00:02:52.483 --> 00:03:00.543
+Problema: a treinta segundos no le puedo restar treinta y nueve. Y a un minuto tampoco le puedo restar diecinueve. Hay que pedir prestado.
+
+24
+00:03:01.250 --> 00:03:10.106
+Le pedimos un grado a los grados: sesenta y tres pasa a sesenta y dos, y ese grado son sesenta minutos que se suman al uno: sesenta y un minutos.
+
+25
+00:03:10.816 --> 00:03:20.143
+Ahora le pedimos un minuto a los minutos: sesenta y uno pasa a sesenta, y ese minuto son sesenta segundos que se suman a los treinta: noventa segundos.
+
+26
+00:03:20.849 --> 00:03:35.637
+Ahora sí restamos: noventa menos treinta y nueve, cincuenta y uno. Sesenta menos diecinueve, cuarenta y uno. Sesenta y dos menos once, cincuenta y uno. Resultado: cincuenta y un grados, cuarenta y un minutos, cincuenta y un segundos.
+
+27
+00:03:37.049 --> 00:03:42.579
+¡Muy bien! El resultado es cincuenta y un grados, cuarenta y un minutos, cincuenta y un segundos.
+
+28
+00:03:43.283 --> 00:03:54.977
+Lo clave: cuando pasás de sesenta, convertís a la unidad de arriba. Cuando dividís y sobra, lo pasás a la unidad de abajo multiplicando por sesenta. Y en la resta, si no alcanza, pedís prestado.
+
+29
+00:03:55.683 --> 00:04:00.679
+En la evaluación, escribí cada operación por separado, encolumnada, como en el video.
+
+30
+00:04:01.383 --> 00:04:03.648
+¡Nos vemos en el próximo ejercicio!
+
