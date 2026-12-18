@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.608
+¡Hola! Ejercicio cuatro del modelo uno: función polinómica. Este también es obligatorio.
+
+2
+00:00:06.316 --> 00:00:11.376
+Hay que factorizar, graficar y analizar dos funciones. Pausá cuando lo necesites.
+
+3
+00:00:12.783 --> 00:00:23.304
+Empezamos por la a: efe de equis igual equis al cubo menos tres equis menos dos. Para factorizar, buscamos una raíz entre los divisores del término independiente, menos dos.
+
+4
+00:00:24.016 --> 00:00:27.981
+Probamos con menos uno. Completamos con cero equis al cuadrado.
+
+5
+00:00:28.683 --> 00:00:38.389
+Bajamos el uno. Por menos uno, menos uno; cero menos uno, menos uno. Por menos uno, uno; menos tres más uno, menos dos. Por menos uno, dos; menos dos más dos, cero.
+
+6
+00:00:39.083 --> 00:00:44.377
+Resto cero: menos uno es raíz. El cociente es equis al cuadrado menos equis menos dos.
+
+7
+00:00:45.083 --> 00:00:50.299
+Con la resolvente, las raíces del cociente son dos y menos uno. ¡Otra vez menos uno!
+
+8
+00:00:50.983 --> 00:00:55.829
+Entonces la factorización es: equis más uno, al cuadrado, por equis menos dos.
+
+9
+00:00:57.216 --> 00:00:58.120
+Analizamos.
+
+10
+00:00:58.816 --> 00:01:05.817
+Raíces: menos uno, de orden dos, porque está al cuadrado: ahí la curva rebota. Y dos, de orden uno: ahí atraviesa.
+
+11
+00:01:06.516 --> 00:01:09.208
+Ordenada al origen: efe de cero, menos dos.
+
+12
+00:01:09.916 --> 00:01:18.154
+Signos: a la derecha de dos es positiva. Entre menos uno y dos, negativa. Y en menos uno rebota, así que a la izquierda sigue negativa.
+
+13
+00:01:18.850 --> 00:01:33.680
+Extremos: en menos uno la curva sube, toca y vuelve a bajar: es un máximo. Entre menos uno y dos baja y vuelve a subir. Con una tabla de valores, efe de cero, menos dos, efe de uno, menos cuatro, vemos que el punto más bajo es uno, menos cuatro: un mínimo.
+
+14
+00:01:34.383 --> 00:01:41.000
+Entonces crece de menos infinito a menos uno, y de uno a más infinito. Y decrece entre menos uno y uno.
+
+15
+00:01:42.416 --> 00:01:43.405
+Graficamos.
+
+16
+00:01:44.116 --> 00:01:48.472
+Marcamos las raíces: menos uno, donde rebota, y dos, donde atraviesa.
+
+17
+00:01:49.183 --> 00:01:51.171
+La ordenada, cero, menos dos.
+
+18
+00:01:51.883 --> 00:01:53.785
+El mínimo, uno, menos cuatro.
+
+19
+00:01:54.483 --> 00:02:00.353
+Y unimos: viene desde abajo, rebota en menos uno, baja hasta el mínimo, y sube atravesando en dos.
+
+20
+00:02:01.750 --> 00:02:05.849
+Ahora la be: ge de equis igual equis al cubo más tres equis al cuadrado.
+
+21
+00:02:06.549 --> 00:02:13.380
+Acá no hace falta Ruffini: sacamos factor común equis al cuadrado. Queda equis al cuadrado, por equis más tres.
+
+22
+00:02:14.083 --> 00:02:20.913
+Raíces: cero, de orden dos, rebota. Y menos tres, de orden uno, atraviesa. La ordenada al origen es cero, cero.
+
+23
+00:02:21.616 --> 00:02:28.745
+Signos: a la izquierda de menos tres, negativa. Entre menos tres y cero, positiva. En cero rebota, y sigue positiva.
+
+24
+00:02:29.450 --> 00:02:41.016
+Extremos: en cero baja, toca y vuelve a subir: es un mínimo. Entre menos tres y cero sube y baja; con la tabla, ge de menos dos es cuatro, y ge de menos uno es dos. El máximo es menos dos, cuatro.
+
+25
+00:02:41.716 --> 00:02:47.545
+Crece de menos infinito a menos dos, y de cero a más infinito. Decrece entre menos dos y cero.
+
+26
+00:02:48.950 --> 00:02:50.088
+Graficamos ge.
+
+27
+00:02:50.783 --> 00:02:53.859
+Las raíces: menos tres, atraviesa; cero, rebota.
+
+28
+00:02:54.550 --> 00:02:56.473
+El máximo, menos dos, cuatro.
+
+29
+00:02:57.183 --> 00:03:02.882
+Unimos: viene de abajo, atraviesa en menos tres, sube al máximo, baja hasta cero, rebota, y sube.
+
+30
+00:03:04.283 --> 00:03:11.369
+¡Excelente! Las factorizaciones: equis más uno al cuadrado por equis menos dos, y equis al cuadrado por equis más tres.
+
+31
+00:03:12.083 --> 00:03:20.428
+La clave: con orden par, la curva rebota; con orden impar, atraviesa. Y los extremos que no son raíces, se buscan con una tabla de valores.
+
+32
+00:03:21.116 --> 00:03:26.176
+Este ejercicio es obligatorio: mostrá la factorización, el análisis y el gráfico.
+
+33
+00:03:26.883 --> 00:03:29.738
+¡Con esto terminamos el modelo uno! ¡Vos podés!
+

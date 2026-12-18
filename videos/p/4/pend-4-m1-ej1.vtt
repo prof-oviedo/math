@@ -1,0 +1,122 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:05.736
+¡Hola! Vamos a resolver juntos el ejercicio uno del modelo uno de cuarto año: función lineal.
+
+2
+00:00:06.450 --> 00:00:10.931
+Pausá el video, intentalo vos primero, y después lo resolvemos juntos.
+
+3
+00:00:12.316 --> 00:00:13.717
+Leamos la consigna.
+
+4
+00:00:14.416 --> 00:00:17.044
+Hallar la ecuación de la recta en cada caso.
+
+5
+00:00:17.750 --> 00:00:22.340
+En el a: la recta que pasa por los puntos menos uno, menos cinco, y dos, cuatro.
+
+6
+00:00:23.050 --> 00:00:26.978
+En el be: una recta paralela a la del a, que pasa por menos uno, dos.
+
+7
+00:00:27.683 --> 00:00:31.591
+La palabra paralela es la pista clave: ya vamos a ver por qué.
+
+8
+00:00:32.283 --> 00:00:36.489
+Y en el ce: calcular las raíces de las dos rectas y graficarlas juntas.
+
+9
+00:00:37.883 --> 00:00:45.012
+Empezamos por el a. La ecuación de una recta es y igual eme equis más be. Necesitamos la pendiente eme y la ordenada be.
+
+10
+00:00:45.716 --> 00:00:54.786
+La pendiente es la diferencia de las y dividido la diferencia de las equis. Cuatro menos menos cinco, nueve. Dos menos menos uno, tres. Nueve tercios, tres.
+
+11
+00:00:55.483 --> 00:00:57.983
+Ya tenemos: y igual tres equis más be.
+
+12
+00:00:58.683 --> 00:01:07.363
+Para hallar be, reemplazamos uno de los puntos, por ejemplo dos, cuatro. Cuatro igual tres por dos más be: cuatro igual seis más be. Be es menos dos.
+
+13
+00:01:08.050 --> 00:01:10.976
+La recta del a es y igual tres equis menos dos.
+
+14
+00:01:12.383 --> 00:01:13.244
+Ahora el be.
+
+15
+00:01:13.950 --> 00:01:19.585
+Las rectas paralelas tienen la misma pendiente. Así que la pendiente es tres, igual que la del a.
+
+16
+00:01:20.283 --> 00:01:27.454
+Reemplazamos el punto menos uno, dos: dos igual tres por menos uno más be. Dos igual menos tres más be. Be es cinco.
+
+17
+00:01:28.149 --> 00:01:31.396
+La recta paralela es y igual tres equis más cinco.
+
+18
+00:01:32.783 --> 00:01:38.802
+En el ce, primero las raíces. La raíz es donde la recta corta al eje equis, o sea, donde y vale cero.
+
+19
+00:01:39.516 --> 00:01:44.874
+Recta a: tres equis menos dos igual cero. Tres equis igual dos, equis igual dos tercios.
+
+20
+00:01:45.583 --> 00:01:52.008
+Recta be: tres equis más cinco igual cero. Tres equis igual menos cinco, equis igual menos cinco tercios.
+
+21
+00:01:53.416 --> 00:01:59.350
+Y ahora graficamos. Para cada recta: marcamos la ordenada al origen, y con la pendiente nos movemos.
+
+22
+00:02:00.049 --> 00:02:04.981
+Recta a: la ordenada al origen es menos dos. Marcamos el punto cero, menos dos.
+
+23
+00:02:05.683 --> 00:02:10.929
+Pendiente tres: desde ahí, avanzamos uno a la derecha y subimos tres. Trazamos la recta.
+
+24
+00:02:11.616 --> 00:02:15.735
+Fijate que corta al eje equis en dos tercios, la raíz que calculamos.
+
+25
+00:02:16.450 --> 00:02:19.504
+Recta be: ordenada cinco. Marcamos cero, cinco.
+
+26
+00:02:20.216 --> 00:02:29.862
+Misma pendiente: avanzamos uno y subimos tres. Corta al eje equis en menos cinco tercios. Y como tienen la misma pendiente, son paralelas: nunca se cortan.
+
+27
+00:02:31.250 --> 00:02:37.632
+¡Muy bien! Repasemos: la recta a es y igual tres equis menos dos, y la paralela, y igual tres equis más cinco.
+
+28
+00:02:38.316 --> 00:02:45.957
+Las paralelas tienen la misma pendiente. Las raíces salen de igualar a cero. Y para graficar: ordenada al origen y pendiente.
+
+29
+00:02:46.650 --> 00:02:50.771
+En la evaluación, mostrá el cálculo de la pendiente, de be y de las raíces.
+
+30
+00:02:51.483 --> 00:02:53.748
+¡Nos vemos en el próximo ejercicio!
+
