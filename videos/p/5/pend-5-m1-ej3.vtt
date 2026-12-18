@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:07.490
+¡Hola! Ejercicio tres del modelo uno: dos divisiones con la regla de Ruffini, y la verificación con el teorema del resto.
+
+2
+00:00:08.183 --> 00:00:11.445
+Pausá, intentalas, y después las resolvemos juntos.
+
+3
+00:00:12.850 --> 00:00:14.243
+Empezamos por la a.
+
+4
+00:00:14.950 --> 00:00:26.970
+Primero completamos el dividendo: falta el término de equis al cuadrado, así que ponemos cero equis al cuadrado. Y como dividimos por equis menos dos, en Ruffini usamos el dos, con el signo cambiado.
+
+5
+00:00:27.683 --> 00:00:33.063
+Arriba, los coeficientes: tres, menos cinco, cero, dos, menos cuatro. A la izquierda, el dos.
+
+6
+00:00:33.750 --> 00:00:45.314
+Bajamos el tres. Tres por dos, seis; menos cinco más seis, uno. Uno por dos, dos; cero más dos, dos. Dos por dos, cuatro; dos más cuatro, seis. Seis por dos, doce; menos cuatro más doce, ocho.
+
+7
+00:00:46.016 --> 00:00:56.388
+El último número es el resto: ocho. Los demás son los coeficientes del cociente, que tiene un grado menos: tres equis al cubo, más equis al cuadrado, más dos equis, más seis.
+
+8
+00:00:57.083 --> 00:01:09.523
+Verificamos con el teorema del resto: reemplazamos equis por dos en el dividendo. Tres por dieciséis, cuarenta y ocho; menos cinco por ocho, cuarenta; más cuatro, menos cuatro. Da ocho, ¡igual que el resto!
+
+9
+00:01:10.916 --> 00:01:11.798
+Ahora la be.
+
+10
+00:01:12.483 --> 00:01:20.123
+Completamos: faltan equis al cubo y equis, así que ponemos ceros. Y como dividimos por equis más uno, usamos el menos uno.
+
+11
+00:01:20.816 --> 00:01:25.982
+Coeficientes: menos uno, dos, cero, tres, cero, menos uno. A la izquierda, menos uno.
+
+12
+00:01:26.683 --> 00:01:41.893
+Bajamos el menos uno. Por menos uno, uno; dos más uno, tres. Por menos uno, menos tres; cero menos tres, menos tres. Por menos uno, tres; tres más tres, seis. Por menos uno, menos seis; cero menos seis, menos seis. Por menos uno, seis; menos uno más seis, cinco.
+
+13
+00:01:42.583 --> 00:01:50.565
+Resto: cinco. Cociente: menos equis a la cuarta, más tres equis al cubo, menos tres equis al cuadrado, más seis equis, menos seis.
+
+14
+00:01:51.249 --> 00:02:02.152
+Teorema del resto: reemplazamos menos uno. Menos, menos uno a la quinta, da uno. Dos por uno, dos. Tres por uno, tres. Menos uno. Uno más dos más tres menos uno, cinco. ¡Verifica!
+
+15
+00:02:03.549 --> 00:02:05.793
+¡Muy bien! Repasemos los resultados.
+
+16
+00:02:06.483 --> 00:02:13.740
+Las claves: completar el dividendo con ceros, usar el número con el signo cambiado, y verificar con el teorema del resto.
+
+17
+00:02:14.449 --> 00:02:18.101
+En la evaluación, mostrá la tabla completa y la verificación.
+
+18
+00:02:18.816 --> 00:02:21.081
+¡Nos vemos en el próximo ejercicio!
+

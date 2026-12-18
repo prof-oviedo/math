@@ -1,0 +1,82 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:08.640
+¡Hola! Ejercicio cuatro del modelo uno: una ecuación de segundo grado que viene escondida dentro de una raíz. Hay que resolverla y verificar.
+
+2
+00:00:09.349 --> 00:00:12.399
+Pausá, intentala, y después la resolvemos juntos.
+
+3
+00:00:13.783 --> 00:00:22.469
+La ecuación: raíz de, menos dos por equis más tres al cuadrado, más tres equis al cuadrado, más diez equis, más diecinueve. Todo eso igual a cinco.
+
+4
+00:00:23.183 --> 00:00:26.701
+Para sacar la raíz, elevamos los dos miembros al cuadrado.
+
+5
+00:00:27.416 --> 00:00:30.940
+La raíz desaparece, y cinco al cuadrado es veinticinco.
+
+6
+00:00:31.650 --> 00:00:36.688
+Desarrollamos el cuadrado del binomio: equis al cuadrado, más seis equis, más nueve.
+
+7
+00:00:37.383 --> 00:00:44.512
+Distribuimos el menos dos, con cuidado con los signos: menos dos equis al cuadrado, menos doce equis, menos dieciocho.
+
+8
+00:00:45.216 --> 00:00:55.524
+Agrupamos: equis al cuadrado, menos dos equis, más uno, igual veinticinco. Pasamos el veinticinco: equis al cuadrado menos dos equis menos veinticuatro, igual cero.
+
+9
+00:00:56.916 --> 00:01:02.509
+Ahora usamos la resolvente, con a igual uno, be igual menos dos, ce igual menos veinticuatro.
+
+10
+00:01:03.216 --> 00:01:11.092
+Menos be, dos. Be al cuadrado, cuatro, menos cuatro por uno por menos veinticuatro, más noventa y seis. Raíz de cien, diez. Sobre dos.
+
+11
+00:01:11.783 --> 00:01:16.595
+Con el más: doce sobre dos, seis. Con el menos: menos ocho sobre dos, menos cuatro.
+
+12
+00:01:17.283 --> 00:01:27.271
+Un detalle: equis al cuadrado menos dos equis más uno es equis menos uno al cuadrado. Si eso da veinticinco, equis menos uno es cinco o menos cinco. Se llega a lo mismo.
+
+13
+00:01:28.683 --> 00:01:33.793
+Como hay una raíz, es muy importante verificar las dos soluciones en la ecuación original.
+
+14
+00:01:34.483 --> 00:01:48.488
+Con seis: seis más tres, nueve, al cuadrado, ochenta y uno, por menos dos, menos ciento sesenta y dos. Más tres por treinta y seis, ciento ocho. Más sesenta, más diecinueve. Da veinticinco, y raíz de veinticinco es cinco. ¡Verifica!
+
+15
+00:01:49.183 --> 00:02:01.459
+Con menos cuatro: menos cuatro más tres, menos uno, al cuadrado, uno, por menos dos, menos dos. Más tres por dieciséis, cuarenta y ocho. Menos cuarenta, más diecinueve. Veinticinco otra vez. ¡También verifica!
+
+16
+00:02:02.150 --> 00:02:05.780
+Las dos soluciones sirven: ese, igual seis y menos cuatro.
+
+17
+00:02:07.183 --> 00:02:11.325
+¡Muy bien! Las soluciones son seis y menos cuatro, y las dos verifican.
+
+18
+00:02:12.016 --> 00:02:19.294
+El camino: elevar al cuadrado para sacar la raíz, desarrollar el binomio, ordenar igualando a cero, y usar la resolvente.
+
+19
+00:02:19.983 --> 00:02:23.827
+En la evaluación, verificá siempre, sobre todo cuando hay raíces.
+
+20
+00:02:24.516 --> 00:02:26.781
+¡Nos vemos en el próximo ejercicio!
+

@@ -315,6 +315,7 @@ A: \(x = \frac{6}{5}\)
 # r1 | 4 | Modelo 1 (2024) | pdf/4-anio-2024-modelo-1.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Función lineal (2 puntos)
+V: videos/p/4/pend-4-m1-ej1.mp4 | 3 min
 T: Hallar la ecuación de la recta solicitada en cada caso:
 T: **a.** Recta que pasa por los puntos \((-1;\ -5)\) y \((2;\ 4)\).
 T: **b.** Recta paralela a la recta del ítem a) que pasa por el punto \((-1;\ 2)\).
@@ -335,6 +336,7 @@ P: Recta b): marcamos \((0;\ 5)\); avanzamos 1 y subimos 3. Trazamos la recta: c
 G: x -3..3 y -5..8 | 3:pt 0,-2 (0; -2) | 3:mv 0,-2,1,3 | 3:fn 3,-2 | 3:pt 2/3,0 | 4:pt 0,5 (0; 5) | 4:mv 0,5,1,3 | 4:fn 3,5 #2e8b57 | 4:pt -5/3,0
 A: Raíces: \(x = \frac{2}{3}\) (recta a) y \(x = -\frac{5}{3}\) (recta b). Las rectas son paralelas.
 ## Sistemas de ecuaciones (2 puntos)
+V: videos/p/4/pend-4-m1-ej2.mp4 | 2 min y medio
 T: Resolver los siguientes sistemas con el método solicitado en cada caso. Luego graficar.
 T: **a.** Método de igualación: \(\begin{cases} 2y = 2x + 6 \\ 3y + 6x = 27 \end{cases}\)
 T: **b.** Método de sustitución: \(\begin{cases} 2y = 4x - 6 \\ 3y + 3x = 18 \end{cases}\)
@@ -357,6 +359,7 @@ P: Graficamos \(y = -x + 6\): ordenada \((0;\ 6)\), avanzamos 1 y bajamos 1. Las
 G: x -2..7 y -4..7 | 5:pt 0,-3 (0; -3) | 5:mv 0,-3,1,2 | 5:fn 2,-3 | 6:pt 0,6 (0; 6) | 6:mv 0,6,1,-1 | 6:fn -1,6 #2e8b57 | 6:pt 3,3 (3; 3)
 A: \(S = (3;\ 3)\). Es un sistema compatible determinado.
 ## Función cuadrática (2,5 puntos)
+V: videos/p/4/pend-4-m1-ej3.mp4 | 3 min
 T: Dada \(f(x) = x^2 - 8x + 12\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
 T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
 E: Raíces
@@ -390,6 +393,7 @@ P: Unimos todos los puntos con una curva suave: la parábola.
 G: x -1..9 y -5..13 | 1:pt 2,0 (2; 0) | 1:pt 6,0 (6; 0) | 2:pt 4,-4 V(4; -4) | 3:vl 4 eje x = 4 | 4:pt 0,12 (0; 12) | 5:sg 0,12,8,12 | 5:pt 8,12 (8; 12) | 6:fn 1,-8,12
 A: Parábola que abre hacia arriba, con vértice \((4;\ -4)\), raíces 2 y 6 y ordenada al origen 12.
 ## Ecuaciones de segundo grado (1,5 puntos)
+V: videos/p/4/pend-4-m1-ej4.mp4 | 2 min y medio
 T: Resolver la siguiente ecuación y verificar las soluciones obtenidas: \(\sqrt{-2\cdot(x + 3)^2 + 3x^2 + 10x + 19} = 5\)
 E:
 P: Elevamos ambos miembros al cuadrado para sacar la raíz: \(-2\cdot(x + 3)^2 + 3x^2 + 10x + 19 = 25\)
@@ -404,6 +408,7 @@ P: Para \(x = 6\): \(-2\cdot 9^2 + 3\cdot 36 + 10\cdot 6 + 19 = -162 + 108 + 60 
 P: Para \(x = -4\): \(-2\cdot(-1)^2 + 3\cdot 16 + 10\cdot(-4) + 19 = -2 + 48 - 40 + 19 = 25\) y \(\sqrt{25} = 5\) ✓
 A: Las dos soluciones verifican: \(S = \{6;\ -4\}\)
 ## Números irracionales (2 puntos)
+V: videos/p/4/pend-4-m1-ej5.mp4 | 3 min
 T: Resolver hasta su mínima expresión: \((\sqrt{6} - \sqrt{2})^2 + \frac{\sqrt{24}\cdot\sqrt{6}}{\sqrt[4]{81}} - \frac{4\sqrt{3}}{\sqrt{6} + \sqrt{2}} =\)
 E:
 P: Separamos en términos y resolvemos cada uno por separado.
@@ -418,6 +423,7 @@ A: \(12 - 4\sqrt{3} - 3\sqrt{2} + \sqrt{6}\)
 # r2 | 4 | Modelo 2 (2024) | pdf/4-anio-2024-modelo-2.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Función lineal (2 puntos)
+V: videos/p/4/pend-4-m2-ej1.mp4 | 2 min
 T: Hallar la ecuación de la recta solicitada en cada caso:
 T: **a.** Recta que pasa por los puntos \((-3;\ -1)\) y \((1;\ 7)\).
 T: **b.** Recta paralela a la recta del ítem a) que pasa por el punto \((3;\ -2)\).
@@ -438,6 +444,7 @@ P: Recta b): marcamos \((0;\ -8)\); avanzamos 1 y subimos 2. Trazamos la recta: 
 G: x -4..6 y -9..9 | 3:pt 0,5 (0; 5) | 3:mv 0,5,1,2 | 3:fn 2,5 | 3:pt -5/2,0 | 4:pt 0,-8 (0; -8) | 4:mv 0,-8,1,2 | 4:fn 2,-8 #2e8b57 | 4:pt 4,0
 A: Raíces: \(x = -\frac{5}{2}\) (recta a) y \(x = 4\) (recta b). Las rectas son paralelas.
 ## Sistemas de ecuaciones (2 puntos)
+V: videos/p/4/pend-4-m2-ej2.mp4 | 2 min y medio
 T: Resolver los siguientes sistemas con el método solicitado en cada caso. Luego graficar.
 T: **a.** Método de igualación: \(\begin{cases} 3y = 3x - 3 \\ 2y + 4x = 22 \end{cases}\)
 T: **b.** Método de sustitución: \(\begin{cases} 2y = 6x + 2 \\ 2y + 2x = 18 \end{cases}\)
@@ -460,6 +467,7 @@ P: Graficamos \(y = -x + 9\): ordenada \((0;\ 9)\), avanzamos 1 y bajamos 1. Las
 G: x -3..10 y -2..10 | 5:pt 0,1 (0; 1) | 5:mv 0,1,1,3 | 5:fn 3,1 | 6:pt 0,9 (0; 9) | 6:mv 0,9,1,-1 | 6:fn -1,9 #2e8b57 | 6:pt 2,7 (2; 7)
 A: \(S = (2;\ 7)\). Es un sistema compatible determinado.
 ## Función cuadrática (2,5 puntos)
+V: videos/p/4/pend-4-m2-ej3.mp4 | 2 min y medio
 T: Dada \(f(x) = x^2 + 4x - 5\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
 T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
 E: Raíces
@@ -493,6 +501,7 @@ P: Unimos todos los puntos con una curva suave: la parábola.
 G: x -6..2 y -10..3 | 1:pt -5,0 (-5; 0) | 1:pt 1,0 (1; 0) | 2:pt -2,-9 V(-2; -9) | 3:vl -2 eje x = -2 | 4:pt 0,-5 (0; -5) | 5:sg 0,-5,-4,-5 | 5:pt -4,-5 (-4; -5) | 6:fn 1,4,-5
 A: Parábola que abre hacia arriba, con vértice \((-2;\ -9)\), raíces \(-5\) y 1 y ordenada al origen \(-5\).
 ## Ecuaciones de segundo grado (1,5 puntos)
+V: videos/p/4/pend-4-m2-ej4.mp4 | 2 min
 T: Resolver la siguiente ecuación y verificar las soluciones obtenidas: \(\sqrt{-3\cdot(x - 2)^2 + 4x^2 - 8x + 16} = 4\)
 E:
 P: Elevamos ambos miembros al cuadrado para sacar la raíz: \(-3\cdot(x - 2)^2 + 4x^2 - 8x + 16 = 16\)
@@ -507,6 +516,7 @@ P: Para \(x = 2\): \(-3\cdot 0^2 + 4\cdot 4 - 8\cdot 2 + 16 = 0 + 16 - 16 + 16 =
 P: Para \(x = -6\): \(-3\cdot(-8)^2 + 4\cdot 36 - 8\cdot(-6) + 16 = -192 + 144 + 48 + 16 = 16\) y \(\sqrt{16} = 4\) ✓
 A: Las dos soluciones verifican: \(S = \{2;\ -6\}\)
 ## Números irracionales (2 puntos)
+V: videos/p/4/pend-4-m2-ej5.mp4 | 2 min
 T: Resolver hasta su mínima expresión: \((\sqrt{10} + \sqrt{2})^2 - \frac{\sqrt{45}\cdot\sqrt{20}}{\sqrt[3]{8}} + \frac{8\sqrt{5}}{\sqrt{10} - \sqrt{2}} =\)
 E:
 P: Separamos en términos y resolvemos cada uno por separado.
@@ -521,6 +531,7 @@ A: \(-3 + 4\sqrt{5} + 5\sqrt{2} + \sqrt{10}\)
 # s1 | 5 | Modelo 1 (2025) | pdf/5-anio-2025-modelo-1.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen) y con los ejercicios **1 (Función cuadrática) y 4 (Función polinómica) aprobados**: sin alguno de esos dos, el examen no se aprueba aunque el puntaje supere el 70 %. Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Función cuadrática · obligatorio (3 puntos)
+V: videos/p/5/pend-5-m1-ej1.mp4 | 2 min
 T: Dada \(f(x) = x^2 - 6x + 5\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
 T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
 E: Raíces
@@ -554,6 +565,7 @@ P: Unimos todos los puntos con una curva suave: la parábola.
 G: x -1..7 y -5..7 | 1:pt 1,0 (1; 0) | 1:pt 5,0 (5; 0) | 2:pt 3,-4 V(3; -4) | 3:vl 3 eje x = 3 | 4:pt 0,5 (0; 5) | 5:sg 0,5,6,5 | 5:pt 6,5 (6; 5) | 6:fn 1,-6,5
 A: Parábola que abre hacia arriba, con vértice \((3;\ -4)\), raíces 1 y 5 y ordenada al origen 5.
 ## Ecuaciones de segundo grado (2 puntos)
+V: videos/p/5/pend-5-m1-ej2.mp4 | 1 min y medio
 T: Resolver:
 T: **a.** \(-3\cdot(x - 2)^2 + 27 = 0\)
 T: **b.** \(5\cdot(4x^2 - 9) = 0\)
@@ -569,6 +581,7 @@ P: Despejamos: \(4x^2 = 9 \Rightarrow x^2 = \frac{9}{4}\)
 P: Sacamos raíz cuadrada (dos posibilidades): \(x = \frac{3}{2}\) o \(x = -\frac{3}{2}\)
 A: \(x_1 = \frac{3}{2}\) y \(x_2 = -\frac{3}{2}\)
 ## Regla de Ruffini (2 puntos)
+V: videos/p/5/pend-5-m1-ej3.mp4 | 2 min y medio
 T: Resolver utilizando la Regla de Ruffini. Verificar con el Teorema del resto.
 T: **a.** \((3x^4 - 5x^3 + 2x - 4) : (x - 2) =\)
 T: **b.** \((-x^5 + 2x^4 + 3x^2 - 1) : (x + 1) =\)
@@ -585,6 +598,7 @@ P: \(C(x) = -x^4 + 3x^3 - 3x^2 + 6x - 6\) y \(R = 5\)
 P: Teorema del resto: \(P(-1) = -(-1)^5 + 2\cdot(-1)^4 + 3\cdot(-1)^2 - 1 = 1 + 2 + 3 - 1 = 5\) ✓
 A: \(C(x) = -x^4 + 3x^3 - 3x^2 + 6x - 6\) · \(R = 5\)
 ## Función polinómica · obligatorio (3 puntos)
+V: videos/p/5/pend-5-m1-ej4.mp4 | 3 min y medio
 T: Factorizar las siguientes funciones y realizar el gráfico aproximado de cada una. Luego, analizar para cada una: raíces (con su orden de multiplicidad), ordenada al origen, conjuntos de positividad y negatividad, intervalos de crecimiento y de decrecimiento.
 T: **a.** \(f(x) = x^3 - 3x - 2\)
 T: **b.** \(g(x) = x^3 + 3x^2\)
@@ -609,6 +623,7 @@ A: \(g(x) = x^2(x + 3)\) · \(C^+ = (-3;\ 0) \cup (0;\ +\infty)\) · \(C^- = (-\
 # s2 | 5 | Modelo 2 (2025) | pdf/5-anio-2025-modelo-2.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen) y con los ejercicios **1 (Función cuadrática) y 4 (Función polinómica) aprobados**: sin alguno de esos dos, el examen no se aprueba aunque el puntaje supere el 70 %. Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Función cuadrática · obligatorio (3 puntos)
+V: videos/p/5/pend-5-m2-ej1.mp4 | 2 min
 T: Dada \(f(x) = x^2 + 8x + 7\), analizar y/o hallar lo pedido (para raíces y vértice se requiere procedimiento completo; en caso contrario, los ítems serán descalificados):
 T: Dominio · Imagen · Raíces · Vértice · Eje de simetría · Ordenada al origen · Punto simétrico · Intervalo de crecimiento · Intervalo de decrecimiento · Forma canónica · Forma factorizada · Gráfico respetando TODOS los ítems anteriores
 E: Raíces
@@ -642,6 +657,7 @@ P: Unimos todos los puntos con una curva suave: la parábola.
 G: x -9..1 y -10..9 | 1:pt -7,0 (-7; 0) | 1:pt -1,0 (-1; 0) | 2:pt -4,-9 V(-4; -9) | 3:vl -4 eje x = -4 | 4:pt 0,7 (0; 7) | 5:sg 0,7,-8,7 | 5:pt -8,7 (-8; 7) | 6:fn 1,8,7
 A: Parábola que abre hacia arriba, con vértice \((-4;\ -9)\), raíces \(-7\) y \(-1\) y ordenada al origen 7.
 ## Ecuaciones de segundo grado (2 puntos)
+V: videos/p/5/pend-5-m2-ej2.mp4 | 1 min y medio
 T: Resolver:
 T: **a.** \(-2\cdot(x + 1)^2 + 50 = 0\)
 T: **b.** \(4\cdot(9x^2 - 4) = 0\)
@@ -657,6 +673,7 @@ P: Despejamos: \(9x^2 = 4 \Rightarrow x^2 = \frac{4}{9}\)
 P: Sacamos raíz cuadrada (dos posibilidades): \(x = \frac{2}{3}\) o \(x = -\frac{2}{3}\)
 A: \(x_1 = \frac{2}{3}\) y \(x_2 = -\frac{2}{3}\)
 ## Regla de Ruffini (2 puntos)
+V: videos/p/5/pend-5-m2-ej3.mp4 | 2 min
 T: Resolver utilizando la Regla de Ruffini. Verificar con el Teorema del resto.
 T: **a.** \((2x^4 + x^3 - 3x^2 + 5) : (x + 2) =\)
 T: **b.** \((x^5 - 3x^3 + 2x - 6) : (x - 2) =\)
@@ -673,6 +690,7 @@ P: \(C(x) = x^4 + 2x^3 + x^2 + 2x + 6\) y \(R = 6\)
 P: Teorema del resto: \(P(2) = 2^5 - 3\cdot 2^3 + 2\cdot 2 - 6 = 32 - 24 + 4 - 6 = 6\) ✓
 A: \(C(x) = x^4 + 2x^3 + x^2 + 2x + 6\) · \(R = 6\)
 ## Función polinómica · obligatorio (3 puntos)
+V: videos/p/5/pend-5-m2-ej4.mp4 | 3 min
 T: Factorizar las siguientes funciones y realizar el gráfico aproximado de cada una. Luego, analizar para cada una: raíces (con su orden de multiplicidad), ordenada al origen, conjuntos de positividad y negatividad, intervalos de crecimiento y de decrecimiento.
 T: **a.** \(f(x) = x^3 + 3x^2 - 4\)
 T: **b.** \(g(x) = x^3 - 6x^2 + 9x\)

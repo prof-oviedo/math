@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:06.631
+¡Hola! Ejercicio tres del modelo dos: dos divisiones con Ruffini, verificadas con el teorema del resto.
+
+2
+00:00:07.316 --> 00:00:10.578
+Pausá, intentalas, y después las resolvemos juntos.
+
+3
+00:00:11.983 --> 00:00:13.376
+Empezamos por la a.
+
+4
+00:00:14.083 --> 00:00:21.041
+Completamos: falta el término en equis, ponemos cero equis. Dividimos por equis más dos, así que usamos el menos dos.
+
+5
+00:00:21.750 --> 00:00:26.254
+Coeficientes: dos, uno, menos tres, cero, cinco. A la izquierda, menos dos.
+
+6
+00:00:26.949 --> 00:00:40.264
+Bajamos el dos. Por menos dos, menos cuatro; uno menos cuatro, menos tres. Por menos dos, seis; menos tres más seis, tres. Por menos dos, menos seis; cero menos seis, menos seis. Por menos dos, doce; cinco más doce, diecisiete.
+
+7
+00:00:40.950 --> 00:00:47.396
+Resto: diecisiete. Cociente: dos equis al cubo, menos tres equis al cuadrado, más tres equis, menos seis.
+
+8
+00:00:48.083 --> 00:00:58.300
+Teorema del resto con menos dos: dos por dieciséis, treinta y dos. Menos dos al cubo, menos ocho. Menos tres por cuatro, menos doce. Más cinco. Diecisiete. ¡Verifica!
+
+9
+00:00:59.716 --> 00:01:00.598
+Ahora la be.
+
+10
+00:01:01.283 --> 00:01:08.006
+Completamos con ceros en equis a la cuarta y equis al cuadrado. Dividimos por equis menos dos: usamos el dos.
+
+11
+00:01:08.716 --> 00:01:12.090
+Coeficientes: uno, cero, menos tres, cero, dos, menos seis.
+
+12
+00:01:12.783 --> 00:01:24.475
+Bajamos el uno. Por dos, dos; cero más dos, dos. Por dos, cuatro; menos tres más cuatro, uno. Por dos, dos; cero más dos, dos. Por dos, cuatro; dos más cuatro, seis. Por dos, doce; menos seis más doce, seis.
+
+13
+00:01:25.183 --> 00:01:31.800
+Resto: seis. Cociente: equis a la cuarta, más dos equis al cubo, más equis al cuadrado, más dos equis, más seis.
+
+14
+00:01:32.516 --> 00:01:40.557
+Teorema del resto con dos: dos a la quinta, treinta y dos. Menos tres por ocho, veinticuatro. Más cuatro, menos seis. Seis. ¡Verifica!
+
+15
+00:01:41.950 --> 00:01:44.193
+¡Muy bien! Repasemos los resultados.
+
+16
+00:01:44.883 --> 00:01:50.667
+Completar con ceros, usar el número con el signo cambiado, y verificar con el teorema del resto.
+
+17
+00:01:51.383 --> 00:01:54.523
+En la evaluación, mostrá la tabla y la verificación.
+
+18
+00:01:55.216 --> 00:01:57.481
+¡Nos vemos en el próximo ejercicio!
+
