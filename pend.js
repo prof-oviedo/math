@@ -24,6 +24,7 @@ P: Primero resolvemos lo que está dentro de la raíz: \(\sqrt{6^{2} + 8^{2}} = 
 P: Juntamos los resultados: \(5 + 10 = 15\)
 A: \(15\)
 ## Números naturales: situación problemática (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej2.mp4 | 2 min y medio
 T: Tres alarmas de una fábrica suenan cada 12, 18 y 30 minutos. Si a las 9:00 sonaron las tres juntas, ¿a qué hora vuelven a sonar juntas por primera vez?
 E:
 P: Buscamos el primer momento en que vuelven a coincidir: es un múltiplo de 12, de 18 y de 30 a la vez, el más chico. Se busca el **M.C.M.**
@@ -32,6 +33,7 @@ P: Para el M.C.M. tomamos todos los factores (comunes y no comunes) con el mayor
 P: 180 minutos son 3 horas (\(180 : 60 = 3\)). Desde las 9:00, tres horas después son las 12:00.
 A: Vuelven a sonar juntas a las **12:00**.
 ## Ecuaciones (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej3.mp4 | 2 min y medio
 T: Resolver la siguiente ecuación y verificar: \(5\cdot(x + 2) - (2^{3})^{2} : 2^{4} = 3\cdot(x + 4) + (2^{2})^{3} : 2^{5}\)
 E:
 P: Resolvemos las potencias: \((2^{3})^{2} : 2^{4} = 2^{6} : 2^{4} = 2^{2} = 4\) y \((2^{2})^{3} : 2^{5} = 2^{6} : 2^{5} = 2\)
@@ -41,6 +43,7 @@ P: \(5x - 3x = 14 - 6 \Rightarrow 2x = 8 \Rightarrow x = 8 : 2 = 4\)
 P: Verificamos: \(5\cdot(4 + 2) - 4 = 30 - 4 = 26\) y \(3\cdot(4 + 4) + 2 = 24 + 2 = 26\) ✓
 A: \(x = 4\)
 ## Sistema sexagesimal (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej4.mp4 | 4 min
 T: Resolver el siguiente cálculo combinado: (12° 25' 40" + 8° 34' 50") · 3 − 45° 18' 36" : 4 =
 E:
 P: Primero el paréntesis (suma): 12° 25' 40" + 8° 34' 50" = 20° 59' 90". Como 90" es más de 60, 90" = 1' 30": queda 20° 60' 30". Y 60' = 1°: queda **21° 0' 30"**
@@ -52,6 +55,7 @@ P: Restamos: 63° 1' 30" − 11° 19' 39". Como 30" es menos que 39" y 1' es men
 P: 62° 60' 90" − 11° 19' 39" = 51° 41' 51"
 A: **51° 41' 51"**
 ## Mediatriz y bisectriz (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej5.mp4 | 2 min
 T: Con regla y compás, trazar la mediatriz del segmento AB y la bisectriz del ángulo aÔb.
 T: {geo:470,175 | 1:sgb 30,150,210,150 | 1:pt 30,150,-6,16 A | 1:pt 210,150,6,16 B | 1:ry 330,150,450,150 | 1:ry 330,150,371,37.2 | 1:pt 330,150,-6,16 O | 1:tx 455,166 a | 1:tx 383.8,29.7 b}
 E: Mediatriz del segmento AB
@@ -69,6 +73,7 @@ P: Unimos O con el punto donde se cortan los arcos: esa semirrecta es la **bisec
 A: La bisectriz deja dos ángulos de 35° cada uno.
 G: geo 260,175 | 1:ry 40,150,248,150 | 1:ry 40,150,86.6,22 | 1:pt 40,150,-12,4 O | 1:tx 242,166 a | 1:tx 74.6,30 b | 2:ca 40,150,90,-8,78 | 3:ca 130,150,80,58.2,92.2 | 3:ca 70.8,65.4,80,-22.2,11.8 | 3:pt 150.5,72.7,10,-6  | 4:sgb 40,150,199.6,38.2 | 4:an 40,150,0,35,46,64 35° | 4:anb 40,150,35,70,56,74 35°
 ## Triángulos (1 punto)
+V: videos/p/1/pend-1-m1-ej6.mp4 | 2 min
 T: Construir el triángulo ABC, sabiendo que AB = 6 cm, el ángulo A mide 50° y el ángulo B mide 70°. Luego, calcular la medida del ángulo restante.
 E:
 P: Trazamos AB = 6 cm con la regla.
@@ -79,6 +84,7 @@ P: Los tres ángulos interiores de un triángulo suman 180°: \(\hat{c} = 180° 
 A: Triángulo ABC construido. El ángulo restante mide \(\hat{c} = 60°\).
 G: geo 208,200 | 1:sgb 30,170,168,170 | 1:pt 30,170,-10,6 A | 1:pt 168,170,10,6 B | 1:txb 99,187 6 cm | 2:ds 30,170,142.3,36.1 | 2:an 30,170,0,50,24,40 50° | 3:ds 168,170,117.7,31.8 | 3:anb 168,170,110,180,24,40 70° | 4:pt 126.3,55.3,10,-8 C | 4:sgb 30,170,126.3,55.3 | 4:sgb 168,170,126.3,55.3 | 4:ang 126.3,55.3,230,290,20,36 60°
 ## Números racionales (1,5 puntos)
+V: videos/p/1/pend-1-m1-ej7.mp4 | 2 min
 T: Resolver (expresar el resultado como fracción irreducible): \(\left(\frac{1}{2} + \frac{1}{3}\right)\cdot\frac{6}{5} + \left(\frac{2}{3}\right)^{2} : \frac{4}{9} - \frac{1}{4} =\)
 E:
 P: Separamos en términos: \(\left(\frac{1}{2} + \frac{1}{3}\right)\cdot\frac{6}{5}\) ; \(+\left(\frac{2}{3}\right)^{2} : \frac{4}{9}\) ; \(-\frac{1}{4}\)
@@ -90,6 +96,7 @@ A: \(\frac{7}{4}\)
 # n2p | 1 | Modelo 2 (2025) | pdf/1-anio-2025-modelo-2.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Los ejercicios 5 y 6 se hacen en la hoja del examen, con regla, compás y transportador; los demás, en hoja aparte y con todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Números naturales (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej1.mp4 | 3 min
 T: Resolver aplicando propiedades de la potenciación y de la radicación:
 T: **a.** \((7^{6}\cdot 7^{5}) : (7^{3})^{3} + \sqrt{3}\cdot\sqrt{27} - \sqrt[3]{128} : \sqrt[3]{16} + 9^{0} =\)
 T: **b.** \([(2^{5})^{2} : 2^{7} + 2\cdot 6] : 4 + \sqrt{5^{2} + 12^{2}} =\)
@@ -109,6 +116,7 @@ P: Primero resolvemos lo que está dentro de la raíz: \(\sqrt{5^{2} + 12^{2}} =
 P: Juntamos los resultados: \(5 + 13 = 18\)
 A: \(18\)
 ## Números naturales: situación problemática (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej2.mp4 | 2 min y medio
 T: Una florería tiene 48 rosas, 72 claveles y 60 margaritas. Quiere armar la mayor cantidad posible de ramos iguales, usando todas las flores y sin que sobre ninguna. ¿Cuántos ramos puede armar y cuántas flores de cada tipo lleva cada ramo?
 E:
 P: Hay que repartir 48, 72 y 60 en partes iguales sin que sobre nada, y en la mayor cantidad posible de ramos: buscamos el mayor número que divide a los tres. Se busca el **D.C.M.**
@@ -117,6 +125,7 @@ P: Para el D.C.M. tomamos solo los factores comunes con el menor exponente: \(2^
 P: Cada ramo lleva: \(48 : 12 = 4\) rosas, \(72 : 12 = 6\) claveles y \(60 : 12 = 5\) margaritas.
 A: Puede armar **12 ramos**, cada uno con **4 rosas, 6 claveles y 5 margaritas**.
 ## Ecuaciones (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej3.mp4 | 2 min
 T: Resolver la siguiente ecuación y verificar: \(4\cdot(x + 3) - 3^{5} : 3^{3} = 2\cdot(x + 5) + (5^{2})^{2} : 5^{3}\)
 E:
 P: Resolvemos las potencias: \(3^{5} : 3^{3} = 3^{2} = 9\) y \((5^{2})^{2} : 5^{3} = 5^{4} : 5^{3} = 5\)
@@ -126,6 +135,7 @@ P: \(4x - 2x = 15 - 3 \Rightarrow 2x = 12 \Rightarrow x = 12 : 2 = 6\)
 P: Verificamos: \(4\cdot(6 + 3) - 9 = 36 - 9 = 27\) y \(2\cdot(6 + 5) + 5 = 22 + 5 = 27\) ✓
 A: \(x = 6\)
 ## Sistema sexagesimal (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej4.mp4 | 3 min
 T: Resolver el siguiente cálculo combinado: (15° 37' 25" + 9° 48' 50") · 2 − 38° 25' 30" : 5 =
 E:
 P: Primero el paréntesis (suma): 15° 37' 25" + 9° 48' 50" = 24° 85' 75". Como 75" es más de 60, 75" = 1' 15": queda 24° 86' 15". Y 86' = 1° 26': queda **25° 26' 15"**
@@ -136,6 +146,7 @@ P: Segundos: 30 : 5 = 6. El resultado de la división es **7° 41' 6"**
 P: Restamos: 50° 52' 30" − 7° 41' 6" = 43° 11' 24" (acá no hace falta pedir prestado).
 A: **43° 11' 24"**
 ## Mediatriz y bisectriz (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej5.mp4 | 2 min
 T: Con regla y compás, trazar la mediatriz del segmento MN y la bisectriz del ángulo rP̂s.
 T: {geo:470,175 | 1:sgb 30,150,210,150 | 1:pt 30,150,-6,16 M | 1:pt 210,150,6,16 N | 1:ry 330,150,450,150 | 1:ry 330,150,270,46.1 | 1:pt 330,150,-6,16 P | 1:tx 455,166 r | 1:tx 276,39.1 s}
 E: Mediatriz del segmento MN
@@ -153,6 +164,7 @@ P: Unimos P con el punto donde se cortan los arcos: esa semirrecta es la **bisec
 A: La bisectriz deja dos ángulos de 60° cada uno.
 G: geo 300,175 | 1:ry 150,150,288,150 | 1:ry 150,150,76.1,22 | 1:pt 150,150,-12,4 P | 1:tx 282,166 r | 1:tx 64.1,30 s | 2:ca 150,150,90,-8,128 | 3:ca 240,150,115,85.7,119.7 | 3:ca 105,72.1,115,0.3,34.3 | 3:pt 214.8,37.8,10,-6  | 4:sgb 150,150,228.5,14 | 4:an 150,150,0,60,46,64 60° | 4:anb 150,150,60,120,56,74 60°
 ## Triángulos (1 punto)
+V: videos/p/1/pend-1-m2-ej6.mp4 | 1 min y medio
 T: Construir el triángulo DEF, sabiendo que DE = 7 cm, el ángulo D mide 40° y el ángulo E mide 65°. Luego, calcular la medida del ángulo restante.
 E:
 P: Trazamos DE = 7 cm con la regla.
@@ -163,6 +175,7 @@ P: Los tres ángulos interiores de un triángulo suman 180°: \(\hat{f} = 180° 
 A: Triángulo DEF construido. El ángulo restante mide \(\hat{f} = 75°\).
 G: geo 231,200 | 1:sgb 30,170,191,170 | 1:pt 30,170,-10,6 D | 1:pt 191,170,10,6 E | 1:txb 110.5,187 7 cm | 2:ds 30,170,164.9,56.8 | 2:an 30,170,0,40,24,40 40° | 3:ds 191,170,135.2,50.2 | 3:anb 191,170,115,180,24,40 65° | 4:pt 145.7,72.9,10,-8 F | 4:sgb 30,170,145.7,72.9 | 4:sgb 191,170,145.7,72.9 | 4:ang 145.7,72.9,220,295,20,36 75°
 ## Números racionales (1,5 puntos)
+V: videos/p/1/pend-1-m2-ej7.mp4 | 2 min
 T: Resolver (expresar el resultado como fracción irreducible): \(\left(\frac{3}{4} - \frac{1}{2}\right)\cdot\frac{8}{3} + \left(\frac{3}{5}\right)^{2} : \frac{9}{10} - \frac{1}{5} =\)
 E:
 P: Separamos en términos: \(\left(\frac{3}{4} - \frac{1}{2}\right)\cdot\frac{8}{3}\) ; \(+\left(\frac{3}{5}\right)^{2} : \frac{9}{10}\) ; \(-\frac{1}{5}\)

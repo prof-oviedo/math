@@ -1,0 +1,94 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:04.200
+¡Hola! Ejercicio dos del modelo dos: una situación problemática.
+
+2
+00:00:04.916 --> 00:00:09.156
+Pausá, leelo con calma e intentalo. Después lo resolvemos juntos.
+
+3
+00:00:10.550 --> 00:00:13.156
+Leamos con atención, buscando las pistas.
+
+4
+00:00:13.850 --> 00:00:30.109
+Una florería tiene cuarenta y ocho rosas, setenta y dos claveles y sesenta margaritas. Quiere armar la mayor cantidad posible de ramos iguales, usando todas las flores y sin que sobre ninguna. ¿Cuántos ramos puede armar y cuántas flores de cada tipo lleva cada ramo?
+
+5
+00:00:30.816 --> 00:00:34.006
+Pista: ramos iguales, la mayor cantidad posible.
+
+6
+00:00:34.716 --> 00:00:40.437
+Y otra: usando todas las flores, sin que sobre ninguna. Estamos repartiendo en partes iguales.
+
+7
+00:00:41.150 --> 00:00:47.041
+Repartir en partes iguales sin que sobre nada: es un problema de de ce eme, divisor común mayor.
+
+8
+00:00:47.750 --> 00:00:54.665
+Y ojo, que hay dos preguntas: cuántos ramos, y cuántas flores de cada tipo lleva cada ramo. Hay que responder las dos.
+
+9
+00:00:56.050 --> 00:00:58.805
+Descomponemos cada número en factores primos.
+
+10
+00:00:59.516 --> 00:01:06.211
+Cuarenta y ocho: dividimos por dos cuatro veces, y queda tres. Cuarenta y ocho es dos a la cuarta por tres.
+
+11
+00:01:06.916 --> 00:01:10.035
+Setenta y dos: dos al cubo por tres al cuadrado.
+
+12
+00:01:10.750 --> 00:01:13.633
+Sesenta: dos al cuadrado, por tres, por cinco.
+
+13
+00:01:14.350 --> 00:01:28.118
+Para el de ce eme tomamos solo los factores comunes, los que están en los tres, con el menor exponente. El dos está en los tres, y el menor exponente es dos. El tres también, con exponente uno. El cinco solo está en el sesenta, así que no va.
+
+14
+00:01:28.816 --> 00:01:31.743
+Dos al cuadrado por tres: cuatro por tres, doce.
+
+15
+00:01:33.150 --> 00:01:39.148
+Doce es la cantidad de ramos. Ahora, ¿qué lleva cada ramo? Dividimos cada cantidad de flores por doce.
+
+16
+00:01:39.850 --> 00:01:43.623
+Cuarenta y ocho rosas dividido doce, cuatro rosas por ramo.
+
+17
+00:01:44.316 --> 00:01:47.669
+Setenta y dos claveles dividido doce, seis claveles.
+
+18
+00:01:48.383 --> 00:01:51.757
+Sesenta margaritas dividido doce, cinco margaritas.
+
+19
+00:01:52.450 --> 00:01:58.917
+Respuesta completa: puede armar doce ramos, cada uno con cuatro rosas, seis claveles y cinco margaritas.
+
+20
+00:02:00.316 --> 00:02:01.747
+¡Muy bien! Repasemos.
+
+21
+00:02:02.450 --> 00:02:10.837
+Las pistas, repartir en partes iguales sin que sobre nada, nos llevaron al de ce eme: doce ramos. Y dividiendo, encontramos qué lleva cada uno.
+
+22
+00:02:11.550 --> 00:02:16.524
+En la evaluación, leé bien qué te preguntan y respondé todo, con oraciones completas.
+
+23
+00:02:17.216 --> 00:02:19.481
+¡Nos vemos en el próximo ejercicio!
+
