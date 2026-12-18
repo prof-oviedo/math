@@ -187,6 +187,7 @@ A: \(\frac{13}{15}\)
 # k1 | 2 | Modelo 1 (2024) | pdf/2-anio-2024-modelo-1.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Números naturales (2 puntos)
+V: videos/p/2/pend-2-m1-ej1.mp4 | 2 min
 T: Resolver aplicando las propiedades de la potenciación: \((3^{12}\cdot 3^{5}) : (3^{4})^{4} + (5^{3})^{2} : 5^{4}\cdot 2 - \sqrt{7^{2} + 51} + 4^{0} =\)
 E:
 P: Separamos en términos: \((3^{12}\cdot 3^{5}) : (3^{4})^{4}\) ; \(+\,(5^{3})^{2} : 5^{4}\cdot 2\) ; \(-\sqrt{7^{2} + 51}\) ; \(+\,4^{0}\)
@@ -197,6 +198,7 @@ P: Cuarto término. Todo número (distinto de 0) elevado a la 0 da 1: \(4^{0} = 
 P: Juntamos los resultados: \(3 + 50 - 10 + 1 = 44\)
 A: \(44\)
 ## Números enteros (2 puntos)
+V: videos/p/2/pend-2-m1-ej2.mp4 | 2 min
 T: Resolver aplicando las propiedades de la potenciación y de la radicación: \((-2)^{5}\cdot(-2)^{3} : (-2)^{6} - \sqrt[3]{-8}\cdot\sqrt[3]{-27} + \sqrt{\sqrt{256}} + [(-3)^{2}]^{3} : (-3)^{5} - 5\cdot(-2) =\)
 E:
 P: Igual base: \((-2)^{5}\cdot(-2)^{3} : (-2)^{6} = (-2)^{5 + 3 - 6} = (-2)^{2} = 4\) (exponente par: da positivo)
@@ -207,6 +209,7 @@ P: Regla de los signos: \(-5\cdot(-2) = +10\)
 P: Juntamos los resultados: \(4 - 6 + 4 - 3 + 10 = 9\)
 A: \(9\)
 ## Ecuaciones en ℤ (2 puntos: 1 punto cada una)
+V: videos/p/2/pend-2-m1-ej3.mp4 | 2 min y medio
 T: Resolver las siguientes ecuaciones y verificar:
 T: **a.** \((x - 4)^{2} - x^{2} = (-2)^{3}\)
 T: **b.** \(-3\cdot(2x - 5) + 4 = 2\cdot(x + 4) - 3\cdot(x - 7)\)
@@ -223,6 +226,7 @@ P: \(-6x + x = 29 - 19 \Rightarrow -5x = 10 \Rightarrow x = 10 : (-5) = -2\)
 P: Verificamos: \(-3\cdot(-4 - 5) + 4 = -3\cdot(-9) + 4 = 31\) y \(2\cdot(-2 + 4) - 3\cdot(-2 - 7) = 4 + 27 = 31\) ✓
 A: \(x = -2\)
 ## Números racionales (2 puntos)
+V: videos/p/2/pend-2-m1-ej4.mp4 | 2 min
 T: Resolver aplicando propiedades (expresar el resultado como fracción irreducible): \(\left[0,5 + \left(\frac{2}{3}\right)^{2}\right] : \frac{17}{9} - \sqrt{\frac{16}{25}}\cdot\frac{5}{8} + \left(\frac{3}{4}\right)^{5}\cdot\left(\frac{3}{4}\right)^{-3} : \left(\frac{3}{4}\right)^{4} =\)
 E:
 P: Pasamos el decimal a fracción: \(0,5 = \frac{5}{10} = \frac{1}{2}\)
@@ -234,6 +238,7 @@ P: Exponente negativo: invertimos la base y el exponente pasa a positivo: \(\lef
 P: Juntamos los resultados: \(\frac{1}{2} - \frac{1}{2} + \frac{16}{9} = \frac{16}{9}\)
 A: \(\frac{16}{9}\)
 ## Ecuaciones en ℚ (2 puntos)
+V: videos/p/2/pend-2-m1-ej5.mp4 | 1 min y medio
 T: Resolver la siguiente ecuación y verificar: \(\frac{2}{3}x - 0,5 = (-0,5)^{2} + \sqrt{\frac{9}{16}}\)
 E:
 P: Pasamos los decimales a fracción: \(0,5 = \frac{1}{2}\) y \((-0,5)^{2} = \left(-\frac{1}{2}\right)^{2} = \frac{1}{4}\)
@@ -246,6 +251,7 @@ A: \(x = \frac{9}{4}\)
 # k2 | 2 | Modelo 2 (2024) | pdf/2-anio-2024-modelo-2.pdf
 > Aprobás con **más de 7 puntos sobre 10** (más del 70 % del examen). Resolvé en hoja aparte y mostrá todo el procedimiento: los resultados sin desarrollo no se tienen en cuenta.
 ## Números naturales (2 puntos)
+V: videos/p/2/pend-2-m2-ej1.mp4 | 1 min y medio
 T: Resolver aplicando las propiedades de la potenciación: \((2^{9}\cdot 2^{6}) : (2^{3})^{4} + (4^{2})^{3} : 4^{4}\cdot 3 - \sqrt{8^{2} + 36} + 9^{0} =\)
 E:
 P: Separamos en términos: \((2^{9}\cdot 2^{6}) : (2^{3})^{4}\) ; \(+\,(4^{2})^{3} : 4^{4}\cdot 3\) ; \(-\sqrt{8^{2} + 36}\) ; \(+\,9^{0}\)
@@ -256,6 +262,7 @@ P: Cuarto término. Todo número (distinto de 0) elevado a la 0 da 1: \(9^{0} = 
 P: Juntamos los resultados: \(8 + 48 - 10 + 1 = 47\)
 A: \(47\)
 ## Números enteros (2 puntos)
+V: videos/p/2/pend-2-m2-ej2.mp4 | 2 min
 T: Resolver aplicando las propiedades de la potenciación y de la radicación: \((-3)^{4}\cdot(-3)^{3} : (-3)^{5} - \sqrt[3]{-4}\cdot\sqrt[3]{-16} + \sqrt{\sqrt{81}} + [(-2)^{3}]^{2} : (-2)^{5} - 4\cdot(-3) =\)
 E:
 P: Igual base: \((-3)^{4}\cdot(-3)^{3} : (-3)^{5} = (-3)^{4 + 3 - 5} = (-3)^{2} = 9\) (exponente par: da positivo)
@@ -266,6 +273,7 @@ P: Regla de los signos: \(-4\cdot(-3) = +12\)
 P: Juntamos los resultados: \(9 - 4 + 3 - 2 + 12 = 18\)
 A: \(18\)
 ## Ecuaciones en ℤ (2 puntos: 1 punto cada una)
+V: videos/p/2/pend-2-m2-ej3.mp4 | 2 min
 T: Resolver las siguientes ecuaciones y verificar:
 T: **a.** \((x + 5)^{2} - x^{2} = -3\cdot 5\)
 T: **b.** \(4\cdot(3x - 2) - 5 = -2\cdot(x - 6) + 3\cdot(x - 1)\)
@@ -282,6 +290,7 @@ P: \(12x - x = 9 + 13 \Rightarrow 11x = 22 \Rightarrow x = 22 : 11 = 2\)
 P: Verificamos: \(4\cdot(6 - 2) - 5 = 16 - 5 = 11\) y \(-2\cdot(2 - 6) + 3\cdot(2 - 1) = 8 + 3 = 11\) ✓
 A: \(x = 2\)
 ## Números racionales (2 puntos)
+V: videos/p/2/pend-2-m2-ej4.mp4 | 2 min
 T: Resolver aplicando propiedades (expresar el resultado como fracción irreducible): \(\left[0,2 + \left(\frac{1}{2}\right)^{2}\right] : \frac{9}{10} - \sqrt{\frac{9}{49}}\cdot\frac{7}{6} + \left(\frac{2}{5}\right)^{4}\cdot\left(\frac{2}{5}\right)^{-1} : \left(\frac{2}{5}\right)^{5} =\)
 E:
 P: Pasamos el decimal a fracción: \(0,2 = \frac{2}{10} = \frac{1}{5}\)
@@ -293,6 +302,7 @@ P: Exponente negativo: invertimos la base y el exponente pasa a positivo: \(\lef
 P: Juntamos los resultados: \(\frac{1}{2} - \frac{1}{2} + \frac{25}{4} = \frac{25}{4}\)
 A: \(\frac{25}{4}\)
 ## Ecuaciones en ℚ (2 puntos)
+V: videos/p/2/pend-2-m2-ej5.mp4 | 1 min y medio
 T: Resolver la siguiente ecuación y verificar: \(\frac{3}{4}x - 0,25 = (-0,5)^{2} + \sqrt{\frac{4}{25}}\)
 E:
 P: Pasamos los decimales a fracción: \(0,25 = \frac{25}{100} = \frac{1}{4}\) y \((-0,5)^{2} = \left(-\frac{1}{2}\right)^{2} = \frac{1}{4}\)

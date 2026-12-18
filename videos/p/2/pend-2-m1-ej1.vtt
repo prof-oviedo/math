@@ -1,0 +1,74 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:09.706
+¡Hola! Vamos a resolver juntos el ejercicio uno del modelo uno de segundo año: un cálculo con números naturales, usando las propiedades de la potenciación.
+
+2
+00:00:10.416 --> 00:00:14.062
+Pausá, intentalo vos primero, y después lo miramos juntos.
+
+3
+00:00:15.449 --> 00:00:17.579
+Primer paso: separar en términos.
+
+4
+00:00:18.283 --> 00:00:19.654
+Este es el cálculo.
+
+5
+00:00:20.349 --> 00:00:27.060
+Primer término: tres a la doce por tres a la quinta, entre paréntesis, dividido tres a la cuarta, a la cuarta.
+
+6
+00:00:27.750 --> 00:00:32.703
+Segundo término: cinco al cubo, al cuadrado, dividido cinco a la cuarta, por dos.
+
+7
+00:00:33.416 --> 00:00:37.237
+Tercer término: raíz de siete al cuadrado más cincuenta y uno.
+
+8
+00:00:37.949 --> 00:00:39.706
+Y el cuarto: cuatro a la cero.
+
+9
+00:00:41.116 --> 00:00:43.658
+Vamos uno por uno, usando las propiedades.
+
+10
+00:00:44.349 --> 00:00:58.509
+Primer término. Producto de igual base, se suman los exponentes: doce más cinco, diecisiete. Potencia de potencia, se multiplican: cuatro por cuatro, dieciséis. Y tres a la diecisiete dividido tres a la dieciséis: tres a la uno, tres.
+
+11
+00:00:59.216 --> 00:01:11.806
+Segundo término. Cinco al cubo al cuadrado, cinco a la sexta. Dividido cinco a la cuarta, cinco al cuadrado, veinticinco. Por dos, cincuenta. Ojo: el dos no tiene la misma base, así que se multiplica al final.
+
+12
+00:01:12.516 --> 00:01:23.030
+Tercer término. La raíz tiene una suma adentro, así que primero resolvemos lo de adentro: siete al cuadrado, cuarenta y nueve, más cincuenta y uno, cien. Raíz de cien, diez.
+
+13
+00:01:23.716 --> 00:01:26.041
+Cuarto término: cuatro a la cero, uno.
+
+14
+00:01:26.750 --> 00:01:33.195
+Juntamos: tres más cincuenta, cincuenta y tres. Menos diez, cuarenta y tres. Más uno, cuarenta y cuatro.
+
+15
+00:01:34.583 --> 00:01:37.232
+¡Muy bien! El resultado es cuarenta y cuatro.
+
+16
+00:01:37.916 --> 00:01:43.936
+Separar en términos, usar las propiedades de igual base, y resolver primero lo de adentro de la raíz.
+
+17
+00:01:44.649 --> 00:01:50.136
+En la evaluación, escribí cada paso. Los resultados sin desarrollo no se tienen en cuenta.
+
+18
+00:01:50.849 --> 00:01:53.115
+¡Nos vemos en el próximo ejercicio!
+
